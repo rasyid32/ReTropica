@@ -1,0 +1,113 @@
+ReTropica | Phase 3A | Unity Play Mode dan Game View
+Unity MCP job ae00432731844d6582728192499e2df1
+27 passed · 0 failed · 0 skipped · 70.978 s
+
+Phase 2A
+  AscendsRestsAndDescendsTheTwelveDegreeRamp - Passed
+    Ramp height 0.423 m, landing 1.017 m, idle drift 0.0000 m
+  ContinuousMovementCannotCrossTheThinWallOrTreeTrunk - Passed
+    Blocked at local Z = -1.335 m (wall), 2.645 m (tree)
+  DiagonalAndCardinalShareTopSpeed - Passed
+    Steady speed: cardinal 3.500 m/s, diagonal 3.500 m/s
+  MovementTimestepDoesNotChangeSteadyVelocity - Passed
+    Simulated 30 Hz movement timestep: 3.500 m/s
+    Simulated 60 Hz movement timestep: 3.500 m/s
+    Simulated 120 Hz movement timestep: 3.500 m/s
+  NarrowLaneRemainsTraversableAndGravityFindsGround - Passed
+    Narrow lane local X/Z = 3.750/2.773 m, landing height 0.035 m
+  PrefabHasIndependentVisualAnchorsAndCollision - Passed
+  StartsImmediatelyReversesAndSettlesWithoutIdleDrift - Passed
+    First frame 0.0067 m, reversal turn 12.0°, release distance 0.163 m
+  UncapturedFramePacingDoesNotChangeSteadyVelocity - Passed
+    Requested 30 fps, observed 29.9 fps, speed 3.500 m/s
+    Requested 60 fps, observed 60.0 fps, speed 3.500 m/s
+    Requested 120 fps, observed 118.4 fps, speed 3.500 m/s
+  WasdAndArrowsMoveInAllFourCameraDirections - Passed
+    8 key directions, minimum camera alignment dot = 1.0000
+
+Phase 2B
+  ComparisonLensesKeepASimilarCharacterScaleInOpenFraming - Passed
+    Perspective silhouette 9.89 %, center top 55.35 %; orthographic silhouette 9.90 %, center top 55.33 %.
+  DampingMatchesAtThirtySixtyAndOneTwentyHertz - Passed
+    30 Hz at 0.30 s: camera Δx 1.9364 m, Δy 0.6901 m, Δz -1.1757 m.
+    60 Hz at 0.30 s: camera Δx 1.9364 m, Δy 0.6901 m, Δz -1.1757 m.
+    120 Hz at 0.30 s: camera Δx 1.9364 m, Δy 0.6901 m, Δz -1.1757 m.
+  FollowsEightKeyboardDirectionsAndPreservesCameraRelativeControl - Passed
+    8 directions; movement and camera dot 1.0000/1.0000.
+    Anchor viewport X 0.467–0.533, Y from top 0.505–0.618.
+  InitialPoseSnapsToPhase2AAnchorWithTheBaselineLens - Passed
+    Enable snaps to the anchor; subsequent startup displacement 0.0000 m.
+  ReversalAndStopKeepRotationFixedAndSettleWithoutDrift - Passed
+    Reversal moved camera back 0.575 m; peak step 0.0533 m/frame, settle residual 0.0002 m, idle drift 0.0002 m.
+  TracksAscentAndDescentWithVerticalDamping - Passed
+    Ramp 12°; player rise 1.013 m, camera rise 1.013 m, maximum vertical step 0.0123 m/frame.
+
+Phase 2C
+  ExploresAllFiveApproachesAndReturnsThroughTheEastBoardwalk - Passed
+    46 visits, 187.8 m traversed, height -0.03–1.85 m.
+    Anchor X 46.3 %–53.7 %, Y from top 48.6 %–63.7 %; max camera step 0.0592 m.
+  FiveFutureTargetsHaveReachableSightLinesAndThreeClearWorkAreas - Passed
+    01 Healthy Seedbed: 2.02 m with clear line.
+    02 Healthy Riverbank: 3.38 m with clear line.
+    03 Damaged Bridge: 4.18 m with clear line.
+    04 Blocked Culvert: 3.16 m with clear line.
+    05 Blocked Mangrove Channel: 2.84 m with clear line.
+    Culvert blocked position: 5.47 m, first hit Signal Obstruction Boulder.
+    03 Damaged Bridge: 4.0 × 4.0 m obstacle clearance.
+    04 Blocked Culvert: 4.5 × 4.0 m obstacle clearance.
+    05 Blocked Mangrove Channel: 4.0 × 4.0 m obstacle clearance.
+  RiverCoastBridgeEdgesTreesAndBuildingsBlockTraversal - Passed
+    river edge: stop local (8.375, 0.247, 0.645), residual 0.0168 m.
+    shoreline: shore offset 1.231 m, lateral motion 0.429 m along bank.
+    main bridge rail: stop local (-1.901, 0.400, 1.416), residual 0.0000 m.
+    storehouse wall: stop local (5.196, 0.105, -16.793), residual 0.0000 m.
+    Phase 1D tree trunk: stop local (2.850, 0.112, -5.527), residual 0.0000 m.
+    south limit: stop local (0.000, 0.220, -25.195), residual 0.0000 m.
+  UsesTheApprovedPlayerAndFixedPerspectiveRig - Passed
+
+Phase 3A
+  AuthoredApproachesScanAllFiveSitesAndPreserveTheApprovedRig - Passed
+    seedbed-01: 1.816 m, Scanned.
+    riverbank-02: 3.165 m, Scanned.
+    bridge-03: 3.971 m, Scanned.
+    culvert-04: 2.999 m, Scanned.
+    mangrove-05: 2.603 m, Scanned.
+  CulvertIsBlockedThenScansSuccessfullyAfterWalkingAroundTheBoulder - Passed
+    Culvert blocked 5.260 m (Signal Obstruction Boulder); walked 6.492 m to scan at 3.204 m.
+  DrawsFocusBracketsShowsResultAndEndsTheMintPulse - Passed
+    Brackets, result card and expanding 130-vertex/128-triangle pulse; duration 0.40 s.
+  FocusPrioritizesFacingResistsSmallChangesAndBreaksTiesByIdentifier - Passed
+    Facing priority, distance contribution, switch margin, and ordinal identifier tie-break verified.
+  HoldingEOnlyScansOnceAndMovementContinuesThroughThePulse - Passed
+    0.65 s E hold: one result and 2.107 m of movement; two re-presses made two additional results.
+  MeasuresExactRadiusAndShowsAnOutOfRangeFocusWithoutScanningBeyondIt - Passed
+    Distance setup 5.95 m: Scanned.
+    Distance setup 6.00 m: Scanned.
+    Distance setup 6.01 m: OutOfRange.
+    Distance setup 7.50 m: OutOfRange.
+    Distance setup 8.10 m: NoTarget.
+  NoTargetShowsFeedbackAndIgnoresObjectsWithoutAScanTarget - Passed
+    NoTarget feedback and fallback pulse, despite a collider in front.
+  ObstructionFiltersOwnershipTriggersAndDefaultLayerThenFindsNearestBlocker - Passed
+    Ignored trigger, decoration, player, and 18 owned colliders; preserved nearest obstruction and scanner contact.
+
+Game View metadata
+Unity_Scan_Ready_1080p | 1920x1080 | Ready | seedbed-01 | 1.816 m | none
+Unity_Scan_NoTarget_1080p | 1920x1080 | NoTarget | none | 0.000 m | none
+Unity_Scan_OutOfRange_1080p | 1920x1080 | OutOfRange | seedbed-01 | 7.127 m | none
+Unity_Scan_Blocked_1080p | 1920x1080 | Blocked | culvert-04 | 5.260 m | Signal Obstruction Boulder
+Unity_Scan_Scanned_1080p | 1920x1080 | Scanned | culvert-04 | 2.999 m | none
+Unity_Scan_Scanned_720p | 1280x720 | Scanned | seedbed-01 | 1.816 m | none
+
+Perf, same pose at 1080p, uncapped, five seconds per mode
+hardware | AMD Ryzen 5 5600H with Radeon Graphics  | AMD Radeon(TM) Graphics | Direct3D11
+Baseline tanpa scan | 1920x1080 | n=273 | fps=54.5 | mean=18.35 | p95=22.66 | draws=923.0
+Pulsa berulang 2 kali/s | 1920x1080 | n=272 | fps=54.0 | mean=18.50 | p95=22.92 | draws=923.8
+Activation | n=5 | mean=0.2211ms | p95=0.2496ms
+Mesh | n=278 | mean=0.0379ms | p95=0.0548ms
+Scanned in active sample | 10
+
+GIF simulation and live Input System events
+0.27s | Blocked | culvert-04 | 5.260m | Signal Obstruction Boulder
+4.60s | Scanned | culvert-04 | 3.146m | none
+frames=66 | final=(-11.717, 0.143, 8.646)

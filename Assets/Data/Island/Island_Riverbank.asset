@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c540aac677fe17b4387ef8dbb1462633, type: 3}
+  m_Name: Island_Riverbank
+  m_EditorClassIdentifier: ReTropica.Diagnosis::ReTropica.Diagnosis.DiagnosisProfile
+  environmentCategory: Bantaran sungai
+  entries:
+  - severity: 0
+    statusLabel: 
+    assessment: Tepian sungai stabil dan bebas gangguan.
+    impact: Vegetasi tepian membantu menjaga tanah di tepi aliran.
+    recommendation: Tidak diperlukan restorasi.
+  - severity: 1
+    statusLabel: 
+    assessment: Sedikit ranting dan sampah tersangkut di tepi.
+    impact: Gangguan dapat bertambah jika dibiarkan.
+    recommendation: Konfirmasi Repair agar warga dapat bekerja.
+  - severity: 2
+    statusLabel: 
+    assessment: Kayu hanyut dan sampah menghambat arus lokal.
+    impact: Gangguan dapat bertambah jika dibiarkan.
+    recommendation: Konfirmasi Repair agar warga dapat bekerja.
+  - severity: 3
+    statusLabel: 
+    assessment: Sumbatan menumpuk dan air meluap ke bantaran.
+    impact: Gangguan dapat bertambah jika dibiarkan.
+    recommendation: Konfirmasi Repair agar warga dapat bekerja.

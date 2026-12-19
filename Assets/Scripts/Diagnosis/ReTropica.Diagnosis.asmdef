@@ -1,0 +1,5 @@
+{
+    "name": "ReTropica.Diagnosis",
+    "rootNamespace": "ReTropica.Diagnosis",
+    "references": ["ReTropica.Scan", "UnityEngine.UI"]
+}

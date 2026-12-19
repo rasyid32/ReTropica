@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c540aac677fe17b4387ef8dbb1462633, type: 3}
+  m_Name: hillside-erosion-18
+  m_EditorClassIdentifier: ReTropica.Diagnosis::ReTropica.Diagnosis.DiagnosisProfile
+  environmentCategory: Tanah dan vegetasi lereng
+  entries:
+  - severity: 0
+    statusLabel: Lingkungan sehat
+    assessment: Penutup tanah terlihat rapat di sisi lereng.
+    impact: Kondisi setempat mendukung habitat hutan.
+    recommendation: Tidak diperlukan restorasi.
+  - severity: 1
+    statusLabel: Kerusakan ringan
+    assessment: Ada sedikit endapan tanah di permukaan.
+    impact: Tanah terbuka lebih mudah terbawa air ke tempat yang lebih rendah.
+    recommendation: Warga merapikan limpasan dan menanam penutup tanah di sisi lereng.
+  - severity: 2
+    statusLabel: Kerusakan sedang
+    assessment: Tanah terbuka melebar dengan serpihan di bawahnya.
+    impact: Tanah terbuka lebih mudah terbawa air ke tempat yang lebih rendah.
+    recommendation: Warga merapikan limpasan dan menanam penutup tanah di sisi lereng.
+  - severity: 3
+    statusLabel: Kerusakan parah
+    assessment: Erosi meninggalkan tanah terbuka dan endapan yang luas.
+    impact: Tanah terbuka lebih mudah terbawa air ke tempat yang lebih rendah.
+    recommendation: Warga merapikan limpasan dan menanam penutup tanah di sisi lereng.

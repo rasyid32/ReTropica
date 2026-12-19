@@ -1,0 +1,13 @@
+{
+    "name": "ReTropica.CharacterAnimation.PlayModeTests",
+    "rootNamespace": "ReTropica.Tests",
+    "references": [
+        "ReTropica.CharacterAnimation",
+        "ReTropica.Player",
+        "ReTropica.Community",
+        "ReTropica.Restoration",
+        "ReTropica.Scan",
+        "ReTropica.ScanUI"
+    ],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

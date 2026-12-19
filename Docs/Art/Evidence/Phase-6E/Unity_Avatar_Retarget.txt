@@ -1,0 +1,9 @@
+RETARGET | Player/RT6E_Player | Player/Player_Walk | 0.667s | LeftFoot=0.612m | RightHand=0.214m | second bone rotation=80.9deg | root=0m
+RETARGET | Player/RT6E_Player | Player/Player_Scan | 1.600s | RightHand=0.412m | Head=0.025m | second bone rotation=8.6deg | root=0m
+RETARGET | RestorationWorkers/RT6E_Worker01 | Workers/Worker_Hammering | 1.500s | RightHand=0.409m | LeftLowerArm=0.093m | second bone rotation=38.0deg | root=0m
+RETARGET | RestorationWorkers/RT6E_Worker01 | Workers/Worker_Raking | 2.200s | LeftHand=0.106m | RightHand=0.122m | second bone rotation=38.5deg | root=0m
+RETARGET | FemaleVillagers/RT6E_Villager02 | Villagers/Villager_SitDown | 1.300s | Hips=0.235m | LeftLowerLeg=0.086m | second bone rotation=34.9deg | root=0m
+RETARGET | Children/RT6E_Child01 | Children/Child_Run | 0.633s | RightFoot=0.402m | LeftHand=0.317m | second bone rotation=92.3deg | root=0m
+RETARGET | RestorationWorkers/RT6E_Worker03 | Workers/Worker_Raking | 2.200s | LeftHand=0.121m | RightHand=0.121m | second bone rotation=38.4deg | root=0m
+RETARGET | FemaleVillagers/RT6E_Villager04 | Villagers/Villager_SitDown | 1.300s | Hips=0.227m | LeftLowerLeg=0.081m | second bone rotation=35.2deg | root=0m
+RETARGET | Children/RT6E_Child02 | Children/Child_Run | 0.633s | RightFoot=0.377m | LeftHand=0.315m | second bone rotation=92.1deg | root=0m

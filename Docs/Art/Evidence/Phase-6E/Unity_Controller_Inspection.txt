@@ -1,0 +1,42 @@
+CONTROLLER | Player | 4 states | 3 parameters | IK=False
+CONTROLLER | Worker | 7 states | 2 parameters | IK=True
+CONTROLLER | Villager | 6 states | 2 parameters | IK=False
+CONTROLLER | Child | 6 states | 2 parameters | IK=False
+PREFAB | RT6E_Child01_Animated | Child | avatar=True | culling=CullUpdateTransforms | rootMotion=False
+PREFAB | RT6E_Child02_Animated | Child | avatar=True | culling=CullUpdateTransforms | rootMotion=False
+PREFAB | RT6E_Villager01_Animated | Villager | avatar=True | culling=CullUpdateTransforms | rootMotion=False
+PREFAB | RT6E_Villager02_Animated | Villager | avatar=True | culling=CullUpdateTransforms | rootMotion=False
+PREFAB | RT6E_Villager03_Animated | Villager | avatar=True | culling=CullUpdateTransforms | rootMotion=False
+PREFAB | RT6E_Villager04_Animated | Villager | avatar=True | culling=CullUpdateTransforms | rootMotion=False
+PREFAB | RT6E_Player_Animated | Player | avatar=True | culling=CullUpdateTransforms | rootMotion=False
+PREFAB | RT6E_Worker01_Animated | Worker | avatar=True | culling=CullUpdateTransforms | rootMotion=False
+PREFAB | RT6E_Worker02_Animated | Worker | avatar=True | culling=CullUpdateTransforms | rootMotion=False
+PREFAB | RT6E_Worker03_Animated | Worker | avatar=True | culling=CullUpdateTransforms | rootMotion=False
+PREFAB | RT6E_Worker04_Animated | Worker | avatar=True | culling=CullUpdateTransforms | rootMotion=False
+RUNTIME CLIP | Child_Idle | ea1ac93a1a79cc84ba1ec7453175c163 | 7400000 | 2.7667
+RUNTIME CLIP | Child_Laugh | 0000a4ad950eeee469cec0b777f05988 | 7400000 | 1.7000
+RUNTIME CLIP | Child_PlayfulJump | 1127e22244c9e534894045b1a57b2283 | 7400000 | 1.5000
+RUNTIME CLIP | Child_Playing | 27d3893d0e1e37c4da06fec1f34ab0b5 | 7400000 | 3.4667
+RUNTIME CLIP | Child_Run | 6603de27fb5c32647bffa70bafc8603f | 7400000 | 0.6333
+RUNTIME CLIP | Child_Walk | afba5ede459c4154cae2963fe2e3586e | 7400000 | 0.8667
+RUNTIME CLIP | Child_Wave | f821d8aae3e195d49b3f42ce50bcebce | 7400000 | 1.5667
+RUNTIME CLIP | Player_HoldingScanner | 63545e1a7ea4a744baf2e50a1f306fda | 7400000 | 2.2667
+RUNTIME CLIP | Player_Idle | ca61baaf283f2f34bb79e1479a89bbfa | 7400000 | 2.8000
+RUNTIME CLIP | Player_LookAround | ac7d430f5f1454e4e9cb8af1455f321a | 7400000 | 3.0000
+RUNTIME CLIP | Player_Scan | 1825f6d2d287bd4409de17025fdfb629 | 7400000 | 1.6000
+RUNTIME CLIP | Player_Walk | c95e069949e1c504eaedfa68b3f680e8 | 7400000 | 0.6667
+RUNTIME CLIP | Villager_Idle | c38b0fac22354ac429dc8b89f45ca706 | 7400000 | 3.6667
+RUNTIME CLIP | Villager_LookAround | 0830671adfaf9ba46b96bd9e94b7166c | 7400000 | 2.9000
+RUNTIME CLIP | Villager_SitDown | 2d53a522c76c9c142a3e512cc189be49 | 7400000 | 1.3000
+RUNTIME CLIP | Villager_SittingIdle | 14e61ded32186634cbafb30d1a90d4ab | 7400000 | 3.8000
+RUNTIME CLIP | Villager_StandUp | c0b4c268a1feea74980fd6ee96ac47ba | 7400000 | 1.3667
+RUNTIME CLIP | Villager_Walk | 0a1e65a18fb3cd0458ff6c9fe95670fb | 7400000 | 1.1000
+RUNTIME CLIP | Villager_Wave | 92d66e669e477ba468827ee554a9d107 | 7400000 | 2.0667
+RUNTIME CLIP | Worker_CarryTools | 2272f5f27b7787c439cfd501a713dc4b | 7400000 | 1.0000
+RUNTIME CLIP | Worker_Celebration | ea7a926a5779a8b4a95ebf2e37bcb666 | 7400000 | 1.9000
+RUNTIME CLIP | Worker_Hammering | 2a1bf80481d98e54c8bedbb937c427be | 7400000 | 1.5000
+RUNTIME CLIP | Worker_Idle | 59e2f50ae1801db4ab680cca030bc521 | 7400000 | 3.1333
+RUNTIME CLIP | Worker_Lifting | 78e6a9db5c15b424cba1e73c5cfc12ad | 7400000 | 2.1667
+RUNTIME CLIP | Worker_PickingDebris | 597853e87b5b15b499e1f78369a6ca61 | 7400000 | 2.6000
+RUNTIME CLIP | Worker_Raking | 868f19f2b4d5bd24dbc63aa2023b2c2f | 7400000 | 2.2000
+RUNTIME CLIP | Worker_Walk | 39fe6c6e73c71e1488d852ea2e944320 | 7400000 | 0.9333

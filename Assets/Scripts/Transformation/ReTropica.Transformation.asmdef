@@ -1,0 +1,5 @@
+{
+    "name": "ReTropica.Transformation",
+    "rootNamespace": "ReTropica.Transformation",
+    "references": ["ReTropica.Community", "ReTropica.Diagnosis", "ReTropica.Restoration", "ReTropica.Scan", "ReTropica.ScanUI"]
+}

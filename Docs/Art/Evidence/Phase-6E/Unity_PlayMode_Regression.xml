@@ -1,0 +1,890 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="83" result="Passed" total="83" passed="83" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-26 10:39:15Z" end-time="2026-11-26 10:45:42Z" duration="386.8134086">
+  <test-suite type="TestSuite" id="1131" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="83" result="Passed" start-time="2026-11-26 10:39:15Z" end-time="2026-11-26 10:45:42Z" duration="386.813409" total="83" passed="83" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1008" name="ReTropica.Camera.PlayModeTests.dll" fullname="C:/gamedev/ReTropica/Library/ScriptAssemblies/ReTropica.Camera.PlayModeTests.dll" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-26 10:39:15Z" end-time="2026-11-26 10:39:32Z" duration="17.159889" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5188" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1009" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-26 10:39:15Z" end-time="2026-11-26 10:39:32Z" duration="17.157860" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1010" name="Tests" fullname="ReTropica.Tests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-26 10:39:15Z" end-time="2026-11-26 10:39:32Z" duration="17.154463" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="FixedAngleCameraPlayModeTests" fullname="ReTropica.Tests.FixedAngleCameraPlayModeTests" classname="ReTropica.Tests.FixedAngleCameraPlayModeTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-26 10:39:15Z" end-time="2026-11-26 10:39:32Z" duration="17.149556" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1007" name="ComparisonLensesKeepASimilarCharacterScaleInOpenFraming" fullname="ReTropica.Tests.FixedAngleCameraPlayModeTests.ComparisonLensesKeepASimilarCharacterScaleInOpenFraming" methodname="ComparisonLensesKeepASimilarCharacterScaleInOpenFraming" classname="ReTropica.Tests.FixedAngleCameraPlayModeTests" runstate="Runnable" seed="1747684489" result="Passed" start-time="2026-11-26 10:39:15Z" end-time="2026-11-26 10:39:16Z" duration="0.689995" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Perspective silhouette 9.89 %, center top 55.35 %; orthographic silhouette 9.90 %, center top 55.33 %.
+]]></output>
+            </test-case>
+            <test-case id="1006" name="DampingMatchesAtThirtySixtyAndOneTwentyHertz" fullname="ReTropica.Tests.FixedAngleCameraPlayModeTests.DampingMatchesAtThirtySixtyAndOneTwentyHertz" methodname="DampingMatchesAtThirtySixtyAndOneTwentyHertz" classname="ReTropica.Tests.FixedAngleCameraPlayModeTests" runstate="Runnable" seed="1003018287" result="Passed" start-time="2026-11-26 10:39:16Z" end-time="2026-11-26 10:39:17Z" duration="1.470014" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[30 Hz at 0.30 s: camera Δx 1.9364 m, Δy 0.6901 m, Δz -1.1757 m.
+60 Hz at 0.30 s: camera Δx 1.9364 m, Δy 0.6901 m, Δz -1.1757 m.
+120 Hz at 0.30 s: camera Δx 1.9364 m, Δy 0.6901 m, Δz -1.1757 m.
+]]></output>
+            </test-case>
+            <test-case id="1003" name="FollowsEightKeyboardDirectionsAndPreservesCameraRelativeControl" fullname="ReTropica.Tests.FixedAngleCameraPlayModeTests.FollowsEightKeyboardDirectionsAndPreservesCameraRelativeControl" methodname="FollowsEightKeyboardDirectionsAndPreservesCameraRelativeControl" classname="ReTropica.Tests.FixedAngleCameraPlayModeTests" runstate="Runnable" seed="1174198661" result="Passed" start-time="2026-11-26 10:39:17Z" end-time="2026-11-26 10:39:21Z" duration="3.841796" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[8 directions; movement and camera dot 1.0000/1.0000.
+Anchor viewport X 0.458–0.542, Y from top 0.505–0.618.
+]]></output>
+            </test-case>
+            <test-case id="1002" name="InitialPoseSnapsToPhase2AAnchorWithTheBaselineLens" fullname="ReTropica.Tests.FixedAngleCameraPlayModeTests.InitialPoseSnapsToPhase2AAnchorWithTheBaselineLens" methodname="InitialPoseSnapsToPhase2AAnchorWithTheBaselineLens" classname="ReTropica.Tests.FixedAngleCameraPlayModeTests" runstate="Runnable" seed="1565411988" result="Passed" start-time="2026-11-26 10:39:21Z" end-time="2026-11-26 10:39:22Z" duration="0.688571" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Enable snaps to the anchor; subsequent startup displacement 0.0000 m.
+]]></output>
+            </test-case>
+            <test-case id="1004" name="ReversalAndStopKeepRotationFixedAndSettleWithoutDrift" fullname="ReTropica.Tests.FixedAngleCameraPlayModeTests.ReversalAndStopKeepRotationFixedAndSettleWithoutDrift" methodname="ReversalAndStopKeepRotationFixedAndSettleWithoutDrift" classname="ReTropica.Tests.FixedAngleCameraPlayModeTests" runstate="Runnable" seed="66859933" result="Passed" start-time="2026-11-26 10:39:22Z" end-time="2026-11-26 10:39:25Z" duration="3.489212" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Reversal moved camera back 0.575 m; peak step 0.0533 m/frame, settle residual 0.0002 m, idle drift 0.0002 m.
+]]></output>
+            </test-case>
+            <test-case id="1005" name="TracksAscentAndDescentWithVerticalDamping" fullname="ReTropica.Tests.FixedAngleCameraPlayModeTests.TracksAscentAndDescentWithVerticalDamping" methodname="TracksAscentAndDescentWithVerticalDamping" classname="ReTropica.Tests.FixedAngleCameraPlayModeTests" runstate="Runnable" seed="175604380" result="Passed" start-time="2026-11-26 10:39:25Z" end-time="2026-11-26 10:39:32Z" duration="6.891297" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Ramp 12°; player rise 1.013 m, camera rise 1.013 m, maximum vertical step 0.0123 m/frame.
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1016" name="ReTropica.CharacterAnimation.PlayModeTests.dll" fullname="C:/gamedev/ReTropica/Library/ScriptAssemblies/ReTropica.CharacterAnimation.PlayModeTests.dll" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-26 10:39:32Z" end-time="2026-11-26 10:39:35Z" duration="2.968580" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5188" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1017" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-26 10:39:32Z" end-time="2026-11-26 10:39:35Z" duration="2.960222" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1018" name="Tests" fullname="ReTropica.Tests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-26 10:39:32Z" end-time="2026-11-26 10:39:35Z" duration="2.946321" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1011" name="CharacterAnimationPlayModeTests" fullname="ReTropica.Tests.CharacterAnimationPlayModeTests" classname="ReTropica.Tests.CharacterAnimationPlayModeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-26 10:39:32Z" end-time="2026-11-26 10:39:35Z" duration="2.932682" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1012" name="ElevenOutdoorActorsUseHumanoidAvatarsWithoutRootMotion" fullname="ReTropica.Tests.CharacterAnimationPlayModeTests.ElevenOutdoorActorsUseHumanoidAvatarsWithoutRootMotion" methodname="ElevenOutdoorActorsUseHumanoidAvatarsWithoutRootMotion" classname="ReTropica.Tests.CharacterAnimationPlayModeTests" runstate="Runnable" seed="388930068" result="Passed" start-time="2026-11-26 10:39:32Z" end-time="2026-11-26 10:39:33Z" duration="1.191634" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1013" name="RakeGripSurvivesCullingAndReentry" fullname="ReTropica.Tests.CharacterAnimationPlayModeTests.RakeGripSurvivesCullingAndReentry" methodname="RakeGripSurvivesCullingAndReentry" classname="ReTropica.Tests.CharacterAnimationPlayModeTests" runstate="Runnable" seed="2104870868" result="Passed" start-time="2026-11-26 10:39:33Z" end-time="2026-11-26 10:39:34Z" duration="0.844856" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1014" name="RestorationPresentationKeepsTwoAgentsReadinessDriversAndScanner" fullname="ReTropica.Tests.CharacterAnimationPlayModeTests.RestorationPresentationKeepsTwoAgentsReadinessDriversAndScanner" methodname="RestorationPresentationKeepsTwoAgentsReadinessDriversAndScanner" classname="ReTropica.Tests.CharacterAnimationPlayModeTests" runstate="Runnable" seed="1332486524" result="Passed" start-time="2026-11-26 10:39:34Z" end-time="2026-11-26 10:39:35Z" duration="0.854871" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="WorksitePresentationUsesAuthoredTools" fullname="ReTropica.Tests.CharacterAnimationPlayModeTests.WorksitePresentationUsesAuthoredTools" methodname="WorksitePresentationUsesAuthoredTools" classname="ReTropica.Tests.CharacterAnimationPlayModeTests" runstate="Runnable" seed="1313596272" result="Passed" start-time="2026-11-26 10:39:35Z" end-time="2026-11-26 10:39:35Z" duration="0.003304" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1033" name="ReTropica.Community.PlayModeTests.dll" fullname="C:/gamedev/ReTropica/Library/ScriptAssemblies/ReTropica.Community.PlayModeTests.dll" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-11-26 10:39:35Z" end-time="2026-11-26 10:40:23Z" duration="47.511474" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5188" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1034" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-11-26 10:39:35Z" end-time="2026-11-26 10:40:23Z" duration="47.504172" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1035" name="Tests" fullname="ReTropica.Tests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-11-26 10:39:35Z" end-time="2026-11-26 10:40:23Z" duration="47.484404" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1019" name="CommunityValidationPlayModeTests" fullname="ReTropica.Tests.CommunityValidationPlayModeTests" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-11-26 10:39:35Z" end-time="2026-11-26 10:40:23Z" duration="47.464875" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1026" name="AnUnreachableWorkPositionIsRejectedThenTheSameTargetCanBeRetried" fullname="ReTropica.Tests.CommunityValidationPlayModeTests.AnUnreachableWorkPositionIsRejectedThenTheSameTargetCanBeRetried" methodname="AnUnreachableWorkPositionIsRejectedThenTheSameTargetCanBeRetried" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" seed="1991735987" result="Passed" start-time="2026-11-26 10:39:35Z" end-time="2026-11-26 10:39:42Z" duration="7.275317" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1031" name="AStalledAgentTimesOutAfterRepathAndAlternateInsteadOfSoftlocking" fullname="ReTropica.Tests.CommunityValidationPlayModeTests.AStalledAgentTimesOutAfterRepathAndAlternateInsteadOfSoftlocking" methodname="AStalledAgentTimesOutAfterRepathAndAlternateInsteadOfSoftlocking" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" seed="541092201" result="Passed" start-time="2026-11-26 10:39:42Z" end-time="2026-11-26 10:39:48Z" duration="5.448168" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1022" name="BothVillagersUseMainBridgeAndGoAroundTheCulvertBoulder" fullname="ReTropica.Tests.CommunityValidationPlayModeTests.BothVillagersUseMainBridgeAndGoAroundTheCulvertBoulder" methodname="BothVillagersUseMainBridgeAndGoAroundTheCulvertBoulder" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" seed="27747761" result="Passed" start-time="2026-11-26 10:39:48Z" end-time="2026-11-26 10:39:53Z" duration="4.999700" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[culvert-04 | ready after 18.58 simulated seconds | main=True boardwalk=False | min boulder clearance=1.20 m.
+]]></output>
+            </test-case>
+            <test-case id="1023" name="BothVillagersUseTheEastBoardwalkToReachMangrove" fullname="ReTropica.Tests.CommunityValidationPlayModeTests.BothVillagersUseTheEastBoardwalkToReachMangrove" methodname="BothVillagersUseTheEastBoardwalkToReachMangrove" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" seed="2018692213" result="Passed" start-time="2026-11-26 10:39:53Z" end-time="2026-11-26 10:39:58Z" duration="4.961968" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[mangrove-05 | ready after 18.98 simulated seconds | main=False boardwalk=True | min boulder clearance=21.74 m.
+]]></output>
+            </test-case>
+            <test-case id="1029" name="DisabledTargetAbortsTheTripAndBothVillagersReturnBeforeRetry" fullname="ReTropica.Tests.CommunityValidationPlayModeTests.DisabledTargetAbortsTheTripAndBothVillagersReturnBeforeRetry" methodname="DisabledTargetAbortsTheTripAndBothVillagersReturnBeforeRetry" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" seed="189290828" result="Passed" start-time="2026-11-26 10:39:58Z" end-time="2026-11-26 10:40:00Z" duration="1.830247" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1024" name="DuplicateAndBusyRequestsDoNotReplaceAnAssignment" fullname="ReTropica.Tests.CommunityValidationPlayModeTests.DuplicateAndBusyRequestsDoNotReplaceAnAssignment" methodname="DuplicateAndBusyRequestsDoNotReplaceAnAssignment" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" seed="397015024" result="Passed" start-time="2026-11-26 10:40:00Z" end-time="2026-11-26 10:40:01Z" duration="1.200557" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1025" name="HealthyScanLeavesTheTeamInItsDailyRoutine" fullname="ReTropica.Tests.CommunityValidationPlayModeTests.HealthyScanLeavesTheTeamInItsDailyRoutine" methodname="HealthyScanLeavesTheTeamInItsDailyRoutine" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" seed="1985684493" result="Passed" start-time="2026-11-26 10:40:01Z" end-time="2026-11-26 10:40:02Z" duration="0.702429" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1030" name="InactiveAgentFailsSafelyAndRecoversWhenReenabled" fullname="ReTropica.Tests.CommunityValidationPlayModeTests.InactiveAgentFailsSafelyAndRecoversWhenReenabled" methodname="InactiveAgentFailsSafelyAndRecoversWhenReenabled" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" seed="1262496087" result="Passed" start-time="2026-11-26 10:40:02Z" end-time="2026-11-26 10:40:03Z" duration="1.795711" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1028" name="PartialPathToAnIsolatedNavMeshIslandIsRejected" fullname="ReTropica.Tests.CommunityValidationPlayModeTests.PartialPathToAnIsolatedNavMeshIslandIsRejected" methodname="PartialPathToAnIsolatedNavMeshIslandIsRejected" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" seed="1277621367" result="Passed" start-time="2026-11-26 10:40:03Z" end-time="2026-11-26 10:40:04Z" duration="0.853555" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1032" name="PlayerMovesAndScansWhileTheTeamIsTraveling" fullname="ReTropica.Tests.CommunityValidationPlayModeTests.PlayerMovesAndScansWhileTheTeamIsTraveling" methodname="PlayerMovesAndScansWhileTheTeamIsTraveling" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" seed="1387839404" result="Passed" start-time="2026-11-26 10:40:04Z" end-time="2026-11-26 10:40:05Z" duration="1.109489" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1021" name="TwoVillagersReachDifferentBridgeWorkPositions" fullname="ReTropica.Tests.CommunityValidationPlayModeTests.TwoVillagersReachDifferentBridgeWorkPositions" methodname="TwoVillagersReachDifferentBridgeWorkPositions" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" seed="1624710415" result="Passed" start-time="2026-11-26 10:40:05Z" end-time="2026-11-26 10:40:08Z" duration="2.221325" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[bridge-03 | ready after 6.78 simulated seconds | main=False boardwalk=False | min boulder clearance=16.34 m.
+]]></output>
+            </test-case>
+            <test-case id="1027" name="UnreachablePrimaryApproachUsesTheAuthoredAlternate" fullname="ReTropica.Tests.CommunityValidationPlayModeTests.UnreachablePrimaryApproachUsesTheAuthoredAlternate" methodname="UnreachablePrimaryApproachUsesTheAuthoredAlternate" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" seed="410635718" result="Passed" start-time="2026-11-26 10:40:08Z" end-time="2026-11-26 10:40:10Z" duration="2.047069" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1020" name="VillagersAlreadyLiveInTheVillageAndSurfaceExcludesWater" fullname="ReTropica.Tests.CommunityValidationPlayModeTests.VillagersAlreadyLiveInTheVillageAndSurfaceExcludesWater" methodname="VillagersAlreadyLiveInTheVillageAndSurfaceExcludesWater" classname="ReTropica.Tests.CommunityValidationPlayModeTests" runstate="Runnable" seed="109853062" result="Passed" start-time="2026-11-26 10:40:10Z" end-time="2026-11-26 10:40:23Z" duration="12.882809" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Dry NavMesh: 830 triangles, minimum Y -0.060 m.
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1045" name="ReTropica.Diagnosis.PlayModeTests.dll" fullname="C:/gamedev/ReTropica/Library/ScriptAssemblies/ReTropica.Diagnosis.PlayModeTests.dll" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-26 10:40:23Z" end-time="2026-11-26 10:40:30Z" duration="7.078235" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5188" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1046" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-26 10:40:23Z" end-time="2026-11-26 10:40:30Z" duration="7.065219" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1047" name="Tests" fullname="ReTropica.Tests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-26 10:40:23Z" end-time="2026-11-26 10:40:30Z" duration="7.049582" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1036" name="DiagnosisValidationPlayModeTests" fullname="ReTropica.Tests.DiagnosisValidationPlayModeTests" classname="ReTropica.Tests.DiagnosisValidationPlayModeTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-26 10:40:23Z" end-time="2026-11-26 10:40:30Z" duration="7.030911" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1041" name="BlockedOutOfRangeAndNoTargetClearPreviousDiagnosis" fullname="ReTropica.Tests.DiagnosisValidationPlayModeTests.BlockedOutOfRangeAndNoTargetClearPreviousDiagnosis" methodname="BlockedOutOfRangeAndNoTargetClearPreviousDiagnosis" classname="ReTropica.Tests.DiagnosisValidationPlayModeTests" runstate="Runnable" seed="1520155399" result="Passed" start-time="2026-11-26 10:40:23Z" end-time="2026-11-26 10:40:24Z" duration="1.334245" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1039" name="BridgeGivesMediumDiagnosisAndTwentySecondsOfWork" fullname="ReTropica.Tests.DiagnosisValidationPlayModeTests.BridgeGivesMediumDiagnosisAndTwentySecondsOfWork" methodname="BridgeGivesMediumDiagnosisAndTwentySecondsOfWork" classname="ReTropica.Tests.DiagnosisValidationPlayModeTests" runstate="Runnable" seed="1977592659" result="Passed" start-time="2026-11-26 10:40:24Z" end-time="2026-11-26 10:40:25Z" duration="0.784225" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[bridge-03 | Medium | 20 s | eligible=True
+]]></output>
+            </test-case>
+            <test-case id="1038" name="CulvertGivesLightDiagnosisAndTenSecondsOfWork" fullname="ReTropica.Tests.DiagnosisValidationPlayModeTests.CulvertGivesLightDiagnosisAndTenSecondsOfWork" methodname="CulvertGivesLightDiagnosisAndTenSecondsOfWork" classname="ReTropica.Tests.DiagnosisValidationPlayModeTests" runstate="Runnable" seed="556762411" result="Passed" start-time="2026-11-26 10:40:25Z" end-time="2026-11-26 10:40:25Z" duration="0.679990" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[culvert-04 | Light | 10 s | eligible=True
+]]></output>
+            </test-case>
+            <test-case id="1043" name="FocusChangeDoesNotReplaceLastScanIdentity" fullname="ReTropica.Tests.DiagnosisValidationPlayModeTests.FocusChangeDoesNotReplaceLastScanIdentity" methodname="FocusChangeDoesNotReplaceLastScanIdentity" classname="ReTropica.Tests.DiagnosisValidationPlayModeTests" runstate="Runnable" seed="1846915037" result="Passed" start-time="2026-11-26 10:40:25Z" end-time="2026-11-26 10:40:26Z" duration="0.705926" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1037" name="HealthySitesGiveStableIdentityAndNoRestoration" fullname="ReTropica.Tests.DiagnosisValidationPlayModeTests.HealthySitesGiveStableIdentityAndNoRestoration" methodname="HealthySitesGiveStableIdentityAndNoRestoration" classname="ReTropica.Tests.DiagnosisValidationPlayModeTests" runstate="Runnable" seed="1402581238" result="Passed" start-time="2026-11-26 10:40:27Z" end-time="2026-11-26 10:40:27Z" duration="0.716727" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[seedbed-01 | Healthy | 0 s | eligible=False
+riverbank-02 | Healthy | 0 s | eligible=False
+]]></output>
+            </test-case>
+            <test-case id="1042" name="HoldingScanEmitsOnceAndRescanReadsRuntimeWithoutMutatingTheProfile" fullname="ReTropica.Tests.DiagnosisValidationPlayModeTests.HoldingScanEmitsOnceAndRescanReadsRuntimeWithoutMutatingTheProfile" methodname="HoldingScanEmitsOnceAndRescanReadsRuntimeWithoutMutatingTheProfile" classname="ReTropica.Tests.DiagnosisValidationPlayModeTests" runstate="Runnable" seed="1898790687" result="Passed" start-time="2026-11-26 10:40:27Z" end-time="2026-11-26 10:40:28Z" duration="0.837740" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1040" name="MangroveGivesSevereDiagnosisAndThirtySecondsOfCleanup" fullname="ReTropica.Tests.DiagnosisValidationPlayModeTests.MangroveGivesSevereDiagnosisAndThirtySecondsOfCleanup" methodname="MangroveGivesSevereDiagnosisAndThirtySecondsOfCleanup" classname="ReTropica.Tests.DiagnosisValidationPlayModeTests" runstate="Runnable" seed="2106468763" result="Passed" start-time="2026-11-26 10:40:28Z" end-time="2026-11-26 10:40:29Z" duration="0.675676" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[mangrove-05 | Severe | 30 s | eligible=True
+]]></output>
+            </test-case>
+            <test-case id="1044" name="MissingDataAndInactiveOrDestroyedTargetsNeverGiveADiagnosis" fullname="ReTropica.Tests.DiagnosisValidationPlayModeTests.MissingDataAndInactiveOrDestroyedTargetsNeverGiveADiagnosis" methodname="MissingDataAndInactiveOrDestroyedTargetsNeverGiveADiagnosis" classname="ReTropica.Tests.DiagnosisValidationPlayModeTests" runstate="Runnable" seed="2077122178" result="Passed" start-time="2026-11-26 10:40:29Z" end-time="2026-11-26 10:40:30Z" duration="0.821096" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1053" name="ReTropica.Exploration.PlayModeTests.dll" fullname="C:/gamedev/ReTropica/Library/ScriptAssemblies/ReTropica.Exploration.PlayModeTests.dll" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-26 10:40:30Z" end-time="2026-11-26 10:41:31Z" duration="61.627478" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5188" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1054" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-26 10:40:30Z" end-time="2026-11-26 10:41:31Z" duration="61.619422" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1055" name="Tests" fullname="ReTropica.Tests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-26 10:40:30Z" end-time="2026-11-26 10:41:31Z" duration="61.606488" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1048" name="ExplorationValidationPlayModeTests" fullname="ReTropica.Tests.ExplorationValidationPlayModeTests" classname="ReTropica.Tests.ExplorationValidationPlayModeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-26 10:40:30Z" end-time="2026-11-26 10:41:31Z" duration="61.592194" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1050" name="ExploresAllFiveApproachesAndReturnsThroughTheEastBoardwalk" fullname="ReTropica.Tests.ExplorationValidationPlayModeTests.ExploresAllFiveApproachesAndReturnsThroughTheEastBoardwalk" methodname="ExploresAllFiveApproachesAndReturnsThroughTheEastBoardwalk" classname="ReTropica.Tests.ExplorationValidationPlayModeTests" runstate="Runnable" seed="686353923" result="Passed" start-time="2026-11-26 10:40:30Z" end-time="2026-11-26 10:41:19Z" duration="49.420624" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[46 visits, 187.8 m traversed, height -0.03–1.85 m.
+Anchor X 45.3 %–54.6 %, Y from top 48.6 %–63.7 %; max camera step 0.0592 m.
+]]></output>
+            </test-case>
+            <test-case id="1052" name="FiveFutureTargetsHaveReachableSightLinesAndThreeClearWorkAreas" fullname="ReTropica.Tests.ExplorationValidationPlayModeTests.FiveFutureTargetsHaveReachableSightLinesAndThreeClearWorkAreas" methodname="FiveFutureTargetsHaveReachableSightLinesAndThreeClearWorkAreas" classname="ReTropica.Tests.ExplorationValidationPlayModeTests" runstate="Runnable" seed="1915932861" result="Passed" start-time="2026-11-26 10:41:19Z" end-time="2026-11-26 10:41:20Z" duration="0.599397" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[01 Healthy Seedbed: 2.02 m with clear line.
+02 Healthy Riverbank: 3.38 m with clear line.
+03 Damaged Bridge: 4.18 m with clear line.
+04 Blocked Culvert: 3.16 m with clear line.
+05 Blocked Mangrove Channel: 2.84 m with clear line.
+Culvert blocked position: 5.47 m, first hit Signal Obstruction Boulder.
+03 Damaged Bridge: 4.0 × 4.0 m obstacle clearance.
+04 Blocked Culvert: 4.5 × 4.0 m obstacle clearance.
+05 Blocked Mangrove Channel: 4.0 × 4.0 m obstacle clearance.
+]]></output>
+            </test-case>
+            <test-case id="1051" name="RiverCoastBridgeEdgesTreesAndBuildingsBlockTraversal" fullname="ReTropica.Tests.ExplorationValidationPlayModeTests.RiverCoastBridgeEdgesTreesAndBuildingsBlockTraversal" methodname="RiverCoastBridgeEdgesTreesAndBuildingsBlockTraversal" classname="ReTropica.Tests.ExplorationValidationPlayModeTests" runstate="Runnable" seed="1819209734" result="Passed" start-time="2026-11-26 10:41:20Z" end-time="2026-11-26 10:41:31Z" duration="10.972645" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[river edge: stop local (8.375, 0.247, 0.645), residual 0.0168 m.
+shoreline: shore offset 1.231 m, lateral motion 0.429 m along bank.
+main bridge rail: stop local (-1.901, 0.400, 1.416), residual 0.0000 m.
+storehouse wall: stop local (5.196, 0.105, -16.793), residual 0.0000 m.
+Phase 1D tree trunk: stop local (2.850, 0.112, -5.527), residual 0.0000 m.
+south limit: stop local (0.000, 0.220, -25.195), residual 0.0000 m.
+]]></output>
+            </test-case>
+            <test-case id="1049" name="UsesTheApprovedPlayerAndFixedPerspectiveRig" fullname="ReTropica.Tests.ExplorationValidationPlayModeTests.UsesTheApprovedPlayerAndFixedPerspectiveRig" methodname="UsesTheApprovedPlayerAndFixedPerspectiveRig" classname="ReTropica.Tests.ExplorationValidationPlayModeTests" runstate="Runnable" seed="2063410151" result="Passed" start-time="2026-11-26 10:41:31Z" end-time="2026-11-26 10:41:31Z" duration="0.542457" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1066" name="ReTropica.Player.PlayModeTests.dll" fullname="C:/gamedev/ReTropica/Library/ScriptAssemblies/ReTropica.Player.PlayModeTests.dll" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-26 10:41:31Z" end-time="2026-11-26 10:41:54Z" duration="22.907970" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5188" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1067" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-26 10:41:31Z" end-time="2026-11-26 10:41:54Z" duration="22.893394" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1068" name="Tests" fullname="ReTropica.Tests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-26 10:41:31Z" end-time="2026-11-26 10:41:54Z" duration="22.874637" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1056" name="PlayerMovementPlayModeTests" fullname="ReTropica.Tests.PlayerMovementPlayModeTests" classname="ReTropica.Tests.PlayerMovementPlayModeTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-26 10:41:31Z" end-time="2026-11-26 10:41:54Z" duration="22.857107" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1061" name="AscendsRestsAndDescendsTheTwelveDegreeRamp" fullname="ReTropica.Tests.PlayerMovementPlayModeTests.AscendsRestsAndDescendsTheTwelveDegreeRamp" methodname="AscendsRestsAndDescendsTheTwelveDegreeRamp" classname="ReTropica.Tests.PlayerMovementPlayModeTests" runstate="Runnable" seed="1209046312" result="Passed" start-time="2026-11-26 10:41:31Z" end-time="2026-11-26 10:41:36Z" duration="5.080801" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Ramp height 0.423 m, landing 1.017 m, idle drift 0.0000 m
+]]></output>
+            </test-case>
+            <test-case id="1062" name="ContinuousMovementCannotCrossTheThinWallOrTreeTrunk" fullname="ReTropica.Tests.PlayerMovementPlayModeTests.ContinuousMovementCannotCrossTheThinWallOrTreeTrunk" methodname="ContinuousMovementCannotCrossTheThinWallOrTreeTrunk" classname="ReTropica.Tests.PlayerMovementPlayModeTests" runstate="Runnable" seed="1428779328" result="Passed" start-time="2026-11-26 10:41:36Z" end-time="2026-11-26 10:41:40Z" duration="3.264757" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Blocked at local Z = -1.335 m (wall), 2.645 m (tree)
+]]></output>
+            </test-case>
+            <test-case id="1059" name="DiagonalAndCardinalShareTopSpeed" fullname="ReTropica.Tests.PlayerMovementPlayModeTests.DiagonalAndCardinalShareTopSpeed" methodname="DiagonalAndCardinalShareTopSpeed" classname="ReTropica.Tests.PlayerMovementPlayModeTests" runstate="Runnable" seed="2096020035" result="Passed" start-time="2026-11-26 10:41:40Z" end-time="2026-11-26 10:41:41Z" duration="1.557228" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Steady speed: cardinal 3.500 m/s, diagonal 3.500 m/s
+]]></output>
+            </test-case>
+            <test-case id="1064" name="MovementTimestepDoesNotChangeSteadyVelocity" fullname="ReTropica.Tests.PlayerMovementPlayModeTests.MovementTimestepDoesNotChangeSteadyVelocity" methodname="MovementTimestepDoesNotChangeSteadyVelocity" classname="ReTropica.Tests.PlayerMovementPlayModeTests" runstate="Runnable" seed="779275939" result="Passed" start-time="2026-11-26 10:41:41Z" end-time="2026-11-26 10:41:44Z" duration="2.408102" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Simulated 30 Hz movement timestep: 3.500 m/s
+Simulated 60 Hz movement timestep: 3.500 m/s
+Simulated 120 Hz movement timestep: 3.500 m/s
+]]></output>
+            </test-case>
+            <test-case id="1063" name="NarrowLaneRemainsTraversableAndGravityFindsGround" fullname="ReTropica.Tests.PlayerMovementPlayModeTests.NarrowLaneRemainsTraversableAndGravityFindsGround" methodname="NarrowLaneRemainsTraversableAndGravityFindsGround" classname="ReTropica.Tests.PlayerMovementPlayModeTests" runstate="Runnable" seed="1049337945" result="Passed" start-time="2026-11-26 10:41:44Z" end-time="2026-11-26 10:41:46Z" duration="2.030948" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Narrow lane local X/Z = 3.750/2.773 m, landing height 0.035 m
+]]></output>
+            </test-case>
+            <test-case id="1057" name="PrefabHasIndependentVisualAnchorsAndCollision" fullname="ReTropica.Tests.PlayerMovementPlayModeTests.PrefabHasIndependentVisualAnchorsAndCollision" methodname="PrefabHasIndependentVisualAnchorsAndCollision" classname="ReTropica.Tests.PlayerMovementPlayModeTests" runstate="Runnable" seed="547852548" result="Passed" start-time="2026-11-26 10:41:46Z" end-time="2026-11-26 10:41:46Z" duration="0.524691" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1060" name="StartsImmediatelyReversesAndSettlesWithoutIdleDrift" fullname="ReTropica.Tests.PlayerMovementPlayModeTests.StartsImmediatelyReversesAndSettlesWithoutIdleDrift" methodname="StartsImmediatelyReversesAndSettlesWithoutIdleDrift" classname="ReTropica.Tests.PlayerMovementPlayModeTests" runstate="Runnable" seed="884289273" result="Passed" start-time="2026-11-26 10:41:46Z" end-time="2026-11-26 10:41:48Z" duration="1.557522" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[First frame 0.0067 m, reversal turn 12.0°, release distance 0.163 m
+]]></output>
+            </test-case>
+            <test-case id="1065" name="UncapturedFramePacingDoesNotChangeSteadyVelocity" fullname="ReTropica.Tests.PlayerMovementPlayModeTests.UncapturedFramePacingDoesNotChangeSteadyVelocity" methodname="UncapturedFramePacingDoesNotChangeSteadyVelocity" classname="ReTropica.Tests.PlayerMovementPlayModeTests" runstate="Runnable" seed="1356369014" result="Passed" start-time="2026-11-26 10:41:48Z" end-time="2026-11-26 10:41:51Z" duration="3.132751" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Requested 30 fps, observed 30.0 fps, speed 3.500 m/s
+Requested 60 fps, observed 57.5 fps, speed 3.500 m/s
+Requested 120 fps, observed 82.3 fps, speed 3.500 m/s
+]]></output>
+            </test-case>
+            <test-case id="1058" name="WasdAndArrowsMoveInAllFourCameraDirections" fullname="ReTropica.Tests.PlayerMovementPlayModeTests.WasdAndArrowsMoveInAllFourCameraDirections" methodname="WasdAndArrowsMoveInAllFourCameraDirections" classname="ReTropica.Tests.PlayerMovementPlayModeTests" runstate="Runnable" seed="374125061" result="Passed" start-time="2026-11-26 10:41:51Z" end-time="2026-11-26 10:41:54Z" duration="3.179375" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[8 key directions, minimum camera alignment dot = 1.0000
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1073" name="ReTropica.Progression.PlayModeTests.dll" fullname="C:/gamedev/ReTropica/Library/ScriptAssemblies/ReTropica.Progression.PlayModeTests.dll" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-26 10:41:54Z" end-time="2026-11-26 10:42:34Z" duration="39.624940" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5188" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1074" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-26 10:41:54Z" end-time="2026-11-26 10:42:34Z" duration="39.619091" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1075" name="Tests" fullname="ReTropica.Tests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-26 10:41:54Z" end-time="2026-11-26 10:42:34Z" duration="39.608965" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1069" name="ProgressionValidationPlayModeTests" fullname="ReTropica.Tests.ProgressionValidationPlayModeTests" classname="ReTropica.Tests.ProgressionValidationPlayModeTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-26 10:41:54Z" end-time="2026-11-26 10:42:34Z" duration="39.596866" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1070" name="BlocksBothCrossingsAndTheStormCutAndRejectsAnEarlyDownstreamScanAndRequest" fullname="ReTropica.Tests.ProgressionValidationPlayModeTests.BlocksBothCrossingsAndTheStormCutAndRejectsAnEarlyDownstreamScanAndRequest" methodname="BlocksBothCrossingsAndTheStormCutAndRejectsAnEarlyDownstreamScanAndRequest" classname="ReTropica.Tests.ProgressionValidationPlayModeTests" runstate="Runnable" seed="1872900889" result="Passed" start-time="2026-11-26 10:41:54Z" end-time="2026-11-26 10:41:57Z" duration="2.562199" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1072" name="FailedBridgeLeavesRoutesClosedAndCanBeRetried" fullname="ReTropica.Tests.ProgressionValidationPlayModeTests.FailedBridgeLeavesRoutesClosedAndCanBeRetried" methodname="FailedBridgeLeavesRoutesClosedAndCanBeRetried" classname="ReTropica.Tests.ProgressionValidationPlayModeTests" runstate="Runnable" seed="828716392" result="Passed" start-time="2026-11-26 10:41:57Z" end-time="2026-11-26 10:42:07Z" duration="10.284424" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1071" name="OneTeamOpensTheChainAndRestartsFromTheCompletionScreen" fullname="ReTropica.Tests.ProgressionValidationPlayModeTests.OneTeamOpensTheChainAndRestartsFromTheCompletionScreen" methodname="OneTeamOpensTheChainAndRestartsFromTheCompletionScreen" classname="ReTropica.Tests.ProgressionValidationPlayModeTests" runstate="Runnable" seed="1351581171" result="Passed" start-time="2026-11-26 10:42:07Z" end-time="2026-11-26 10:42:34Z" duration="26.714494" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1085" name="ReTropica.Restoration.PlayModeTests.dll" fullname="C:/gamedev/ReTropica/Library/ScriptAssemblies/ReTropica.Restoration.PlayModeTests.dll" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-26 10:42:34Z" end-time="2026-11-26 10:43:48Z" duration="73.866822" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5188" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1086" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-26 10:42:34Z" end-time="2026-11-26 10:43:48Z" duration="73.859100" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1087" name="Tests" fullname="ReTropica.Tests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-26 10:42:34Z" end-time="2026-11-26 10:43:48Z" duration="73.830758" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1076" name="RestorationValidationPlayModeTests" fullname="ReTropica.Tests.RestorationValidationPlayModeTests" classname="ReTropica.Tests.RestorationValidationPlayModeTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-26 10:42:34Z" end-time="2026-11-26 10:43:48Z" duration="73.824237" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1084" name="DestroyedTargetAndSceneReloadDoNotCarryAWorkingReservationIntoTheNewScene" fullname="ReTropica.Tests.RestorationValidationPlayModeTests.DestroyedTargetAndSceneReloadDoNotCarryAWorkingReservationIntoTheNewScene" methodname="DestroyedTargetAndSceneReloadDoNotCarryAWorkingReservationIntoTheNewScene" classname="ReTropica.Tests.RestorationValidationPlayModeTests" runstate="Runnable" seed="1426230298" result="Passed" start-time="2026-11-26 10:42:34Z" end-time="2026-11-26 10:42:41Z" duration="7.057417" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1080" name="DisabledTargetCancelsWorkAndCanBeRetriedAfterRecovery" fullname="ReTropica.Tests.RestorationValidationPlayModeTests.DisabledTargetCancelsWorkAndCanBeRetriedAfterRecovery" methodname="DisabledTargetCancelsWorkAndCanBeRetriedAfterRecovery" classname="ReTropica.Tests.RestorationValidationPlayModeTests" runstate="Runnable" seed="341523416" result="Passed" start-time="2026-11-26 10:42:41Z" end-time="2026-11-26 10:42:45Z" duration="3.539649" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1078" name="DuplicateReadyAndScanCannotStartAnotherTimerWhileExplorationContinues" fullname="ReTropica.Tests.RestorationValidationPlayModeTests.DuplicateReadyAndScanCannotStartAnotherTimerWhileExplorationContinues" methodname="DuplicateReadyAndScanCannotStartAnotherTimerWhileExplorationContinues" classname="ReTropica.Tests.RestorationValidationPlayModeTests" runstate="Runnable" seed="44741880" result="Passed" start-time="2026-11-26 10:42:45Z" end-time="2026-11-26 10:42:51Z" duration="6.001937" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1081" name="InactiveWorkerCancelsWorkAndRejoinsTheTeamAfterBeingEnabled" fullname="ReTropica.Tests.RestorationValidationPlayModeTests.InactiveWorkerCancelsWorkAndRejoinsTheTeamAfterBeingEnabled" methodname="InactiveWorkerCancelsWorkAndRejoinsTheTeamAfterBeingEnabled" classname="ReTropica.Tests.RestorationValidationPlayModeTests" runstate="Runnable" seed="1044349314" result="Passed" start-time="2026-11-26 10:42:51Z" end-time="2026-11-26 10:42:54Z" duration="3.685505" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1082" name="InvalidWorkerPositionAndUnavailableWorksiteCancelTheirJobs" fullname="ReTropica.Tests.RestorationValidationPlayModeTests.InvalidWorkerPositionAndUnavailableWorksiteCancelTheirJobs" methodname="InvalidWorkerPositionAndUnavailableWorksiteCancelTheirJobs" classname="ReTropica.Tests.RestorationValidationPlayModeTests" runstate="Runnable" seed="1370689100" result="Passed" start-time="2026-11-26 10:42:54Z" end-time="2026-11-26 10:43:01Z" duration="6.457661" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1083" name="NoHomePathUsesTheVillageFallbackWithoutUndoingCompletion" fullname="ReTropica.Tests.RestorationValidationPlayModeTests.NoHomePathUsesTheVillageFallbackWithoutUndoingCompletion" methodname="NoHomePathUsesTheVillageFallbackWithoutUndoingCompletion" classname="ReTropica.Tests.RestorationValidationPlayModeTests" runstate="Runnable" seed="1010399698" result="Passed" start-time="2026-11-26 10:43:01Z" end-time="2026-11-26 10:43:09Z" duration="7.978514" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1077" name="OneTeamCompletesLightMediumAndSevereInOneSessionWithoutChangingTheSites" fullname="ReTropica.Tests.RestorationValidationPlayModeTests.OneTeamCompletesLightMediumAndSevereInOneSessionWithoutChangingTheSites" methodname="OneTeamCompletesLightMediumAndSevereInOneSessionWithoutChangingTheSites" classname="ReTropica.Tests.RestorationValidationPlayModeTests" runstate="Runnable" seed="1150641698" result="Passed" start-time="2026-11-26 10:43:09Z" end-time="2026-11-26 10:43:42Z" duration="32.836351" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[SEQUENCE | culvert-04 | travel=15.600s | work=10.000s | return=13.733s | frames at endpoint=0.0667s
+SEQUENCE | bridge-03 | travel=6.400s | work=20.000s | return=5.867s | frames at endpoint=0.0667s
+SEQUENCE | mangrove-05 | travel=19.600s | work=30.000s | return=19.000s | frames at endpoint=0.0667s
+]]></output>
+            </test-case>
+            <test-case id="1079" name="TimerPausesAndRemainsStableAcrossCaptureTimesteps" fullname="ReTropica.Tests.RestorationValidationPlayModeTests.TimerPausesAndRemainsStableAcrossCaptureTimesteps" methodname="TimerPausesAndRemainsStableAcrossCaptureTimesteps" classname="ReTropica.Tests.RestorationValidationPlayModeTests" runstate="Runnable" seed="1045657549" result="Passed" start-time="2026-11-26 10:43:42Z" end-time="2026-11-26 10:43:48Z" duration="6.155773" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1097" name="ReTropica.Scan.PlayModeTests.dll" fullname="C:/gamedev/ReTropica/Library/ScriptAssemblies/ReTropica.Scan.PlayModeTests.dll" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-26 10:43:48Z" end-time="2026-11-26 10:43:58Z" duration="10.744688" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5188" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1098" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-26 10:43:48Z" end-time="2026-11-26 10:43:58Z" duration="10.736594" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1099" name="Tests" fullname="ReTropica.Tests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-26 10:43:48Z" end-time="2026-11-26 10:43:58Z" duration="10.723295" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1088" name="ScanValidationPlayModeTests" fullname="ReTropica.Tests.ScanValidationPlayModeTests" classname="ReTropica.Tests.ScanValidationPlayModeTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-26 10:43:48Z" end-time="2026-11-26 10:43:58Z" duration="10.702186" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1090" name="AuthoredApproachesScanAllFiveSitesAndPreserveTheApprovedRig" fullname="ReTropica.Tests.ScanValidationPlayModeTests.AuthoredApproachesScanAllFiveSitesAndPreserveTheApprovedRig" methodname="AuthoredApproachesScanAllFiveSitesAndPreserveTheApprovedRig" classname="ReTropica.Tests.ScanValidationPlayModeTests" runstate="Runnable" seed="1739223334" result="Passed" start-time="2026-11-26 10:43:48Z" end-time="2026-11-26 10:43:49Z" duration="1.143100" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[seedbed-01: 1.816 m, Scanned.
+riverbank-02: 3.165 m, Scanned.
+bridge-03: 3.971 m, Scanned.
+culvert-04: 2.999 m, Scanned.
+mangrove-05: 2.603 m, Scanned.
+]]></output>
+            </test-case>
+            <test-case id="1092" name="CulvertIsBlockedThenScansSuccessfullyAfterWalkingAroundTheBoulder" fullname="ReTropica.Tests.ScanValidationPlayModeTests.CulvertIsBlockedThenScansSuccessfullyAfterWalkingAroundTheBoulder" methodname="CulvertIsBlockedThenScansSuccessfullyAfterWalkingAroundTheBoulder" classname="ReTropica.Tests.ScanValidationPlayModeTests" runstate="Runnable" seed="1159682375" result="Passed" start-time="2026-11-26 10:43:49Z" end-time="2026-11-26 10:43:53Z" duration="3.637176" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Culvert blocked 5.260 m (Signal Obstruction Boulder); walked 6.492 m to scan at 3.204 m.
+]]></output>
+            </test-case>
+            <test-case id="1096" name="DrawsFocusBracketsShowsResultAndEndsTheMintPulse" fullname="ReTropica.Tests.ScanValidationPlayModeTests.DrawsFocusBracketsShowsResultAndEndsTheMintPulse" methodname="DrawsFocusBracketsShowsResultAndEndsTheMintPulse" classname="ReTropica.Tests.ScanValidationPlayModeTests" runstate="Runnable" seed="252300042" result="Passed" start-time="2026-11-26 10:43:53Z" end-time="2026-11-26 10:43:54Z" duration="1.073310" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Brackets, result card and expanding 130-vertex/128-triangle pulse; duration 0.40 s.
+]]></output>
+            </test-case>
+            <test-case id="1093" name="FocusPrioritizesFacingResistsSmallChangesAndBreaksTiesByIdentifier" fullname="ReTropica.Tests.ScanValidationPlayModeTests.FocusPrioritizesFacingResistsSmallChangesAndBreaksTiesByIdentifier" methodname="FocusPrioritizesFacingResistsSmallChangesAndBreaksTiesByIdentifier" classname="ReTropica.Tests.ScanValidationPlayModeTests" runstate="Runnable" seed="76277394" result="Passed" start-time="2026-11-26 10:43:54Z" end-time="2026-11-26 10:43:55Z" duration="0.838585" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Facing priority, distance contribution, switch margin, and ordinal identifier tie-break verified.
+]]></output>
+            </test-case>
+            <test-case id="1095" name="HoldingEOnlyScansOnceAndMovementContinuesThroughThePulse" fullname="ReTropica.Tests.ScanValidationPlayModeTests.HoldingEOnlyScansOnceAndMovementContinuesThroughThePulse" methodname="HoldingEOnlyScansOnceAndMovementContinuesThroughThePulse" classname="ReTropica.Tests.ScanValidationPlayModeTests" runstate="Runnable" seed="376659768" result="Passed" start-time="2026-11-26 10:43:55Z" end-time="2026-11-26 10:43:56Z" duration="1.449855" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[0.65 s E hold: one result and 2.107 m of movement; two re-presses made two additional results.
+]]></output>
+            </test-case>
+            <test-case id="1091" name="MeasuresExactRadiusAndShowsAnOutOfRangeFocusWithoutScanningBeyondIt" fullname="ReTropica.Tests.ScanValidationPlayModeTests.MeasuresExactRadiusAndShowsAnOutOfRangeFocusWithoutScanningBeyondIt" methodname="MeasuresExactRadiusAndShowsAnOutOfRangeFocusWithoutScanningBeyondIt" classname="ReTropica.Tests.ScanValidationPlayModeTests" runstate="Runnable" seed="616986058" result="Passed" start-time="2026-11-26 10:43:56Z" end-time="2026-11-26 10:43:57Z" duration="1.038633" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Distance setup 5.95 m: Scanned.
+Distance setup 6.00 m: Scanned.
+Distance setup 6.01 m: OutOfRange.
+Distance setup 7.50 m: OutOfRange.
+Distance setup 8.10 m: NoTarget.
+]]></output>
+            </test-case>
+            <test-case id="1089" name="NoTargetShowsFeedbackAndIgnoresObjectsWithoutAScanTarget" fullname="ReTropica.Tests.ScanValidationPlayModeTests.NoTargetShowsFeedbackAndIgnoresObjectsWithoutAScanTarget" methodname="NoTargetShowsFeedbackAndIgnoresObjectsWithoutAScanTarget" classname="ReTropica.Tests.ScanValidationPlayModeTests" runstate="Runnable" seed="1448639648" result="Passed" start-time="2026-11-26 10:43:57Z" end-time="2026-11-26 10:43:58Z" duration="0.632165" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[NoTarget feedback and fallback pulse, despite a collider in front.
+]]></output>
+            </test-case>
+            <test-case id="1094" name="ObstructionFiltersOwnershipTriggersAndDefaultLayerThenFindsNearestBlocker" fullname="ReTropica.Tests.ScanValidationPlayModeTests.ObstructionFiltersOwnershipTriggersAndDefaultLayerThenFindsNearestBlocker" methodname="ObstructionFiltersOwnershipTriggersAndDefaultLayerThenFindsNearestBlocker" classname="ReTropica.Tests.ScanValidationPlayModeTests" runstate="Runnable" seed="775177721" result="Passed" start-time="2026-11-26 10:43:58Z" end-time="2026-11-26 10:43:58Z" duration="0.792997" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Ignored trigger, decoration, player, and 18 owned colliders; preserved nearest obstruction and scanner contact.
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1116" name="ReTropica.ScanUI.PlayModeTests.dll" fullname="C:/gamedev/ReTropica/Library/ScriptAssemblies/ReTropica.ScanUI.PlayModeTests.dll" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-11-26 10:43:58Z" end-time="2026-11-26 10:44:13Z" duration="14.731582" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5188" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1117" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-11-26 10:43:58Z" end-time="2026-11-26 10:44:13Z" duration="14.714530" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1118" name="Tests" fullname="ReTropica.Tests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-11-26 10:43:58Z" end-time="2026-11-26 10:44:13Z" duration="14.698320" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1100" name="ScanUIValidationPlayModeTests" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-11-26 10:43:59Z" end-time="2026-11-26 10:44:13Z" duration="14.681560" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1113" name="ArrowMovementContinuesWhileThePanelStaysOpen" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.ArrowMovementContinuesWhileThePanelStaysOpen" methodname="ArrowMovementContinuesWhileThePanelStaysOpen" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="882021920" result="Passed" start-time="2026-11-26 10:43:59Z" end-time="2026-11-26 10:44:00Z" duration="1.355978" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1114" name="ChangedFocusStillConfirmsTheExactDisplayedTarget" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.ChangedFocusStillConfirmsTheExactDisplayedTarget" methodname="ChangedFocusStillConfirmsTheExactDisplayedTarget" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="763485355" result="Passed" start-time="2026-11-26 10:44:00Z" end-time="2026-11-26 10:44:01Z" duration="0.800486" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1112" name="CloseButtonAndEscapeDismissThePanelThroughInputSystem" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.CloseButtonAndEscapeDismissThePanelThroughInputSystem" methodname="CloseButtonAndEscapeDismissThePanelThroughInputSystem" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="1463483973" result="Passed" start-time="2026-11-26 10:44:01Z" end-time="2026-11-26 10:44:02Z" duration="0.938843" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1107" name="DisabledTargetIsRejectedAtConfirmationBeforeTheNextPoll" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.DisabledTargetIsRejectedAtConfirmationBeforeTheNextPoll" methodname="DisabledTargetIsRejectedAtConfirmationBeforeTheNextPoll" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="1334329857" result="Passed" start-time="2026-11-26 10:44:02Z" end-time="2026-11-26 10:44:02Z" duration="0.701365" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1102" name="DisplaysAllDamageProfilesAndTheirAuthoredWorkDuration" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.DisplaysAllDamageProfilesAndTheirAuthoredWorkDuration" methodname="DisplaysAllDamageProfilesAndTheirAuthoredWorkDuration" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="2091278674" result="Passed" start-time="2026-11-26 10:44:02Z" end-time="2026-11-26 10:44:03Z" duration="0.956484" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[culvert-04 | Kerusakan ringan | 10 s | Repair focused.
+bridge-03 | Kerusakan sedang | 20 s | Repair focused.
+mangrove-05 | Kerusakan parah | 30 s | Repair focused.
+]]></output>
+            </test-case>
+            <test-case id="1104" name="EnterHeldAndRepeatedDoesNotResendOrCloseReceipt" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.EnterHeldAndRepeatedDoesNotResendOrCloseReceipt" methodname="EnterHeldAndRepeatedDoesNotResendOrCloseReceipt" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="1200585301" result="Passed" start-time="2026-11-26 10:44:03Z" end-time="2026-11-26 10:44:04Z" duration="1.140251" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1111" name="FailedScansReplaceAnOpenDiagnosis" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.FailedScansReplaceAnOpenDiagnosis" methodname="FailedScansReplaceAnOpenDiagnosis" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="1840429677" result="Passed" start-time="2026-11-26 10:44:04Z" end-time="2026-11-26 10:44:05Z" duration="1.012825" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1106" name="FreshScanTakesPrecedenceOverConfirmationQueuedInTheSameFrame" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.FreshScanTakesPrecedenceOverConfirmationQueuedInTheSameFrame" methodname="FreshScanTakesPrecedenceOverConfirmationQueuedInTheSameFrame" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="1598556270" result="Passed" start-time="2026-11-26 10:44:05Z" end-time="2026-11-26 10:44:06Z" duration="0.758252" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1101" name="HealthyShowsConditionAndExpiresWithoutRepair" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.HealthyShowsConditionAndExpiresWithoutRepair" methodname="HealthyShowsConditionAndExpiresWithoutRepair" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="832153244" result="Passed" start-time="2026-11-26 10:44:06Z" end-time="2026-11-26 10:44:08Z" duration="1.386679" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1110" name="LineOfSightChangeIsCheckedAgainOnEnter" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.LineOfSightChangeIsCheckedAgainOnEnter" methodname="LineOfSightChangeIsCheckedAgainOnEnter" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="1127783852" result="Passed" start-time="2026-11-26 10:44:08Z" end-time="2026-11-26 10:44:09Z" duration="0.968167" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1115" name="LongDiagnosisScrollsWithoutClippingTheShellOrActions" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.LongDiagnosisScrollsWithoutClippingTheShellOrActions" methodname="LongDiagnosisScrollsWithoutClippingTheShellOrActions" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="632103453" result="Passed" start-time="2026-11-26 10:44:09Z" end-time="2026-11-26 10:44:09Z" duration="0.752048" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1103" name="MouseDoubleClickDeliversOneRequestWithoutChangingTheEnvironment" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.MouseDoubleClickDeliversOneRequestWithoutChangingTheEnvironment" methodname="MouseDoubleClickDeliversOneRequestWithoutChangingTheEnvironment" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="849849549" result="Passed" start-time="2026-11-26 10:44:09Z" end-time="2026-11-26 10:44:10Z" duration="0.901542" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mouse double click | delivered=1 | bridge-03 | 3.971 m.
+]]></output>
+            </test-case>
+            <test-case id="1109" name="MovingOutOfRangeDisablesRepairAndReturningRestoresAvailability" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.MovingOutOfRangeDisablesRepairAndReturningRestoresAvailability" methodname="MovingOutOfRangeDisablesRepairAndReturningRestoresAvailability" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="1437023878" result="Passed" start-time="2026-11-26 10:44:10Z" end-time="2026-11-26 10:44:11Z" duration="1.179676" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1105" name="RepeatedFreshScanCannotBeAcceptedTwiceByTheValidationReceiver" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.RepeatedFreshScanCannotBeAcceptedTwiceByTheValidationReceiver" methodname="RepeatedFreshScanCannotBeAcceptedTwiceByTheValidationReceiver" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="236167366" result="Passed" start-time="2026-11-26 10:44:12Z" end-time="2026-11-26 10:44:12Z" duration="0.861210" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1108" name="RuntimeSeverityChangeRequiresARescan" fullname="ReTropica.Tests.ScanUIValidationPlayModeTests.RuntimeSeverityChangeRequiresARescan" methodname="RuntimeSeverityChangeRequiresARescan" classname="ReTropica.Tests.ScanUIValidationPlayModeTests" runstate="Runnable" seed="959460113" result="Passed" start-time="2026-11-26 10:44:12Z" end-time="2026-11-26 10:44:13Z" duration="0.814131" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1125" name="ReTropica.Transformation.PlayModeTests.dll" fullname="C:/gamedev/ReTropica/Library/ScriptAssemblies/ReTropica.Transformation.PlayModeTests.dll" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-26 10:44:13Z" end-time="2026-11-26 10:45:42Z" duration="88.570181" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5188" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1126" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-26 10:44:13Z" end-time="2026-11-26 10:45:42Z" duration="88.558871" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1127" name="Tests" fullname="ReTropica.Tests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-26 10:44:13Z" end-time="2026-11-26 10:45:42Z" duration="88.541802" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1119" name="EnvironmentalTransformationPlayModeTests" fullname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests" classname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-26 10:44:13Z" end-time="2026-11-26 10:45:42Z" duration="88.524001" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1123" name="BridgeFinishesOffCameraWhileThePlayerWalksAndScansAndKeepsCollisionAndReturnPath" fullname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests.BridgeFinishesOffCameraWhileThePlayerWalksAndScansAndKeepsCollisionAndReturnPath" methodname="BridgeFinishesOffCameraWhileThePlayerWalksAndScansAndKeepsCollisionAndReturnPath" classname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests" runstate="Runnable" seed="561663839" result="Passed" start-time="2026-11-26 10:44:13Z" end-time="2026-11-26 10:44:23Z" duration="9.435891" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[BRIDGE | deck=Continuous Walk Surface | NavMesh=830 triangles | complete path before and after | player crossed and stopped at rail, lateral 1.099m
+]]></output>
+            </test-case>
+            <test-case id="1121" name="DisabledWorkerRollsBackVisibleChangesAndTheSameTargetCanBeRepairedAgain" fullname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests.DisabledWorkerRollsBackVisibleChangesAndTheSameTargetCanBeRepairedAgain" methodname="DisabledWorkerRollsBackVisibleChangesAndTheSameTargetCanBeRepairedAgain" classname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests" runstate="Runnable" seed="1103496701" result="Passed" start-time="2026-11-26 10:44:23Z" end-time="2026-11-26 10:44:36Z" duration="13.566509" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1120" name="OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession" fullname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests.OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession" methodname="OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession" classname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests" runstate="Runnable" seed="956008950" result="Passed" start-time="2026-11-26 10:44:36Z" end-time="2026-11-26 10:45:16Z" duration="40.141757" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[TRANSFORM | culvert-04 | travel=15.600s | work=10.000s | return=13.733s
+TRANSFORM | bridge-03 | travel=6.400s | work=20.000s | return=5.867s
+TRANSFORM | mangrove-05 | travel=19.600s | work=30.000s | return=19.000s
+]]></output>
+            </test-case>
+            <test-case id="1124" name="ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession" fullname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests.ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession" methodname="ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession" classname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests" runstate="Runnable" seed="814298091" result="Passed" start-time="2026-11-26 10:45:16Z" end-time="2026-11-26 10:45:25Z" duration="8.609918" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1122" name="UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry" fullname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests.UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry" methodname="UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry" classname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests" runstate="Runnable" seed="1026467537" result="Passed" start-time="2026-11-26 10:45:25Z" end-time="2026-11-26 10:45:42Z" duration="16.701519" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/ReTropica\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

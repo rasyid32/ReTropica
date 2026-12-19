@@ -1,0 +1,295 @@
+UNITY MCP PLAY MODE aa120238465d460eae6aefe11fffa5b8
+{"total": 79, "passed": 79, "failed": 0, "skipped": 0}
+0 Console entries, warnings/errors combined.
+
+Previous Unity and Blender scope: 1304 SHA-256 matches.
+
+Native screenshot, route and profile evidence
+DEVICE | AMD Ryzen 5 5600H with Radeon Graphics  | AMD Radeon(TM) Graphics | Direct3D11 | shadow=50 | SRP Batcher=True
+SCENE | architecture=11 | props=15 | vegetation=143 | FOV=34
+STEP | Walk Entrance_Serambi | 1.561
+SHOT | Unity_01_Entrance_Serambi | 1920x1080 | player=(-8.707, 0.033, -13.544) | camera=(-14.916, 14.213, -23.481)
+MOVE | Entrance_Serambi | grounded=True | distance=0.00
+STEP | Capture Entrance_Serambi | 2.327
+STEP | Walk Muara_Crossing | 5.238
+SHOT | Unity_02_Muara_Crossing | 1920x1080 | player=(-2.783, 0.022, -6.445) | camera=(-8.994, 14.202, -16.384)
+MOVE | Muara_Crossing | grounded=True | distance=8.40
+STEP | Capture Muara_Crossing | 6.003
+STEP | Walk Balai_Square | 8.624
+SHOT | Unity_03_Balai_Square | 1920x1080 | player=(1.005, 0.067, 0.580) | camera=(-5.205, 14.247, -9.358)
+MOVE | Balai_Square | grounded=True | distance=16.17
+STEP | Capture Balai_Square | 9.389
+STEP | Walk Bibit_Bend | 11.798
+SHOT | Unity_04_Bibit_Bend | 1920x1080 | player=(2.964, 0.092, 7.625) | camera=(-3.245, 14.272, -2.313)
+MOVE | Bibit_Bend | grounded=True | distance=23.33
+STEP | Capture Bibit_Bend | 12.555
+STEP | Walk Gudang_Lane | 14.688
+SHOT | Unity_05_Gudang_Lane | 1920x1080 | player=(5.274, 0.059, 12.870) | camera=(-0.935, 14.239, 2.932)
+MOVE | Gudang_Lane | grounded=True | distance=28.68
+STEP | Capture Gudang_Lane | 15.443
+STEP | Walk Upper_Hamlet | 17.778
+SHOT | Unity_06_Upper_Hamlet | 1920x1080 | player=(11.300, -0.019, 17.404) | camera=(5.089, 14.161, 7.465)
+MOVE | Upper_Hamlet | grounded=True | distance=35.10
+STEP | Capture Upper_Hamlet | 18.547
+STEP | Set up real stair walk | 18.732
+STEP | Walk steps via CharacterController | 19.708
+STAIR | grounded=True | porch rise=1.163m | by Gamepad and CharacterController
+SHOT | Unity_07_Stilt_Terrace | 1920x1080 | player=(1.520, 1.129, -6.913) | camera=(-4.700, 15.288, -16.850)
+STEP | Walkable terrace proof | 20.408
+STEP | Set up real wall collision | 20.604
+WALL_MOVE | gameplay input | stopped local z=1.930 | facade depth=1.535
+STEP | Push into solid rear facade | 22.075
+SCAN | seedbed-01=Scanned profile=Seedbed | house=Blocked | blocker=box collider 1 | basket collider=False
+STEP | Healthy nursery and compound wall obstruction | 22.143
+NAV | entrance-to-nursery=PathComplete | corners=4 | temporary physics sources=96
+STEP | Check traversal corridor with temporary NavMesh | 22.214
+STEP | Profile actual village | 22.292
+PROFILE | Showcase | b=11 | p=15 | v=143 | samples=100 | frameMS=17.801 | p95MS=19.164 | cpuMS=17.777 | gpuMS=16.752 | draws=360.0 | tris=627952 | setPass=25.0 | fps=56.2
+SHOT | Unity_Profile_Showcase | 1920x1080 | player=(-11.941, -0.019, -4.407) | camera=(-5.641, 14.361, -10.044)
+STEP | Sample actual village | 24.759
+STEP | Isolate Balai for camera LOD | 24.962
+LOD | Near | bias=2.00 | distance=13.80 | renderers=RT_Pavilion_Balai_Roof_LOD0,RT_Pavilion_Balai_Structure_LOD0
+SHOT | Unity_LOD_Near | 1920x1080 | player=(-11.941, -0.019, -4.407) | camera=(-3.942, 12.324, -7.326)
+STEP | Observe natural LOD0 | 25.585
+STEP | Move to far LOD | 25.765
+LOD | Far | bias=2.00 | distance=84.00 | renderers=RT_Pavilion_Balai_Roof_LOD1,RT_Pavilion_Balai_Structure_LOD1
+SHOT | Unity_LOD_Far | 1920x1080 | player=(-11.941, -0.019, -4.407) | camera=(-29.313, 63.665, -47.927)
+STEP | Observe natural LOD1 | 26.381
+STEP | Prepare stress 50 | 26.507
+PROFILE | 50 | b=4 | p=0 | v=46 | samples=100 | frameMS=17.933 | p95MS=20.012 | cpuMS=17.887 | gpuMS=16.187 | draws=189.0 | tris=338930 | setPass=24.0 | fps=55.8
+SHOT | Unity_Profile_50 | 1920x1080 | player=(-11.941, -0.019, -4.407) | camera=(-5.641, 14.361, -10.044)
+STEP | Sample stress 50 | 28.985
+STEP | Prepare stress 100 | 29.187
+PROFILE | 100 | b=8 | p=0 | v=92 | samples=100 | frameMS=20.348 | p95MS=22.652 | cpuMS=20.338 | gpuMS=18.912 | draws=369.0 | tris=675288 | setPass=24.0 | fps=49.1
+SHOT | Unity_Profile_100 | 1920x1080 | player=(-11.941, -0.019, -4.407) | camera=(-5.641, 14.361, -10.044)
+STEP | Sample stress 100 | 32.123
+STEP | Prepare stress 250 | 32.342
+PROFILE | 250 | b=11 | p=0 | v=239 | samples=100 | frameMS=22.764 | p95MS=26.423 | cpuMS=22.688 | gpuMS=22.042 | draws=840.0 | tris=1413910 | setPass=25.0 | fps=43.9
+SHOT | Unity_Profile_250 | 1920x1080 | player=(-11.941, -0.019, -4.407) | camera=(-5.641, 14.361, -10.044)
+STEP | Sample stress 250 | 35.617
+WALK | distance=35.10m | clip frames=37
+
+Production files (including Unity metas):
+ArtSource/Blender/Architecture/Phase-6B/ReTropica_Village_6B.blend
+ArtSource/Blender/Architecture/Phase-6B/Village_Atlas.png
+Assets/Materials/Architecture.meta
+Assets/Materials/Architecture/Phase-6B.meta
+Assets/Materials/Architecture/Phase-6B/RT_Village_URP.mat
+Assets/Materials/Architecture/Phase-6B/RT_Village_URP.mat.meta
+Assets/Materials/Architecture/Phase-6B/Village_Ground.mat
+Assets/Materials/Architecture/Phase-6B/Village_Ground.mat.meta
+Assets/Models/Architecture.meta
+Assets/Models/Architecture/Phase-6B.meta
+Assets/Models/Architecture/Phase-6B/RT_Basket_Anyam.fbx
+Assets/Models/Architecture/Phase-6B/RT_Basket_Anyam.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_Bench_Rendah.fbx
+Assets/Models/Architecture/Phase-6B/RT_Bench_Rendah.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_Bench_Serambi.fbx
+Assets/Models/Architecture/Phase-6B/RT_Bench_Serambi.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_Fence_Corner.fbx
+Assets/Models/Architecture/Phase-6B/RT_Fence_Corner.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_Fence_End.fbx
+Assets/Models/Architecture/Phase-6B/RT_Fence_End.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_Fence_Straight.fbx
+Assets/Models/Architecture/Phase-6B/RT_Fence_Straight.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_House_Medium_Kebun.fbx
+Assets/Models/Architecture/Phase-6B/RT_House_Medium_Kebun.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_House_Medium_Saung.fbx
+Assets/Models/Architecture/Phase-6B/RT_House_Medium_Saung.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_House_Small_Rumbia.fbx
+Assets/Models/Architecture/Phase-6B/RT_House_Small_Rumbia.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_House_Small_Serambi.fbx
+Assets/Models/Architecture/Phase-6B/RT_House_Small_Serambi.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_House_Stilt_Bantaran.fbx
+Assets/Models/Architecture/Phase-6B/RT_House_Stilt_Bantaran.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_House_Stilt_Muara.fbx
+Assets/Models/Architecture/Phase-6B/RT_House_Stilt_Muara.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_Nursery_Bibit.fbx
+Assets/Models/Architecture/Phase-6B/RT_Nursery_Bibit.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_Pavilion_Balai.fbx
+Assets/Models/Architecture/Phase-6B/RT_Pavilion_Balai.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_Sign_Balai.fbx
+Assets/Models/Architecture/Phase-6B/RT_Sign_Balai.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_Sign_Jalur.fbx
+Assets/Models/Architecture/Phase-6B/RT_Sign_Jalur.fbx.meta
+Assets/Models/Architecture/Phase-6B/RT_Store_Gudang.fbx
+Assets/Models/Architecture/Phase-6B/RT_Store_Gudang.fbx.meta
+Assets/Models/Architecture/Phase-6B/Village_Landform.asset
+Assets/Models/Architecture/Phase-6B/Village_Landform.asset.meta
+Assets/Prefabs/Architecture.meta
+Assets/Prefabs/Architecture/Phase-6B.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_Basket_Anyam.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_Basket_Anyam.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_Bench_Rendah.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_Bench_Rendah.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_Bench_Serambi.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_Bench_Serambi.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_Fence_Corner.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_Fence_Corner.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_Fence_End.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_Fence_End.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_Fence_Straight.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_Fence_Straight.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_House_Medium_Kebun.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_House_Medium_Kebun.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_House_Medium_Saung.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_House_Medium_Saung.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_House_Small_Rumbia.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_House_Small_Rumbia.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_House_Small_Serambi.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_House_Small_Serambi.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_House_Stilt_Bantaran.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_House_Stilt_Bantaran.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_House_Stilt_Muara.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_House_Stilt_Muara.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_Nursery_Bibit.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_Nursery_Bibit.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_Pavilion_Balai.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_Pavilion_Balai.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_Sign_Balai.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_Sign_Balai.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_Sign_Jalur.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_Sign_Jalur.prefab.meta
+Assets/Prefabs/Architecture/Phase-6B/RT_Store_Gudang.prefab
+Assets/Prefabs/Architecture/Phase-6B/RT_Store_Gudang.prefab.meta
+Assets/Scenes/Validation/Village_Showcase.unity
+Assets/Scenes/Validation/Village_Showcase.unity.meta
+Assets/Textures/Architecture.meta
+Assets/Textures/Architecture/Phase-6B.meta
+Assets/Textures/Architecture/Phase-6B/Village_Atlas.png
+Assets/Textures/Architecture/Phase-6B/Village_Atlas.png.meta
+Assets/Textures/Architecture/Phase-6B/Village_Ground.png
+Assets/Textures/Architecture/Phase-6B/Village_Ground.png.meta
+
+Regression cases:
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.ComparisonLensesKeepASimilarCharacterScaleInOpenFraming
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.DampingMatchesAtThirtySixtyAndOneTwentyHertz
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.FollowsEightKeyboardDirectionsAndPreservesCameraRelativeControl
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.InitialPoseSnapsToPhase2AAnchorWithTheBaselineLens
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.ReversalAndStopKeepRotationFixedAndSettleWithoutDrift
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.TracksAscentAndDescentWithVerticalDamping
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.AnUnreachableWorkPositionIsRejectedThenTheSameTargetCanBeRetried
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.AStalledAgentTimesOutAfterRepathAndAlternateInsteadOfSoftlocking
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.BothVillagersUseMainBridgeAndGoAroundTheCulvertBoulder
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.BothVillagersUseTheEastBoardwalkToReachMangrove
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.DisabledTargetAbortsTheTripAndBothVillagersReturnBeforeRetry
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.DuplicateAndBusyRequestsDoNotReplaceAnAssignment
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.HealthyScanLeavesTheTeamInItsDailyRoutine
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.InactiveAgentFailsSafelyAndRecoversWhenReenabled
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.PartialPathToAnIsolatedNavMeshIslandIsRejected
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.PlayerMovesAndScansWhileTheTeamIsTraveling
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.TwoVillagersReachDifferentBridgeWorkPositions
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.UnreachablePrimaryApproachUsesTheAuthoredAlternate
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.VillagersAlreadyLiveInTheVillageAndSurfaceExcludesWater
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.BlockedOutOfRangeAndNoTargetClearPreviousDiagnosis
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.BridgeGivesMediumDiagnosisAndTwentySecondsOfWork
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.CulvertGivesLightDiagnosisAndTenSecondsOfWork
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.FocusChangeDoesNotReplaceLastScanIdentity
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.HealthySitesGiveStableIdentityAndNoRestoration
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.HoldingScanEmitsOnceAndRescanReadsRuntimeWithoutMutatingTheProfile
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.MangroveGivesSevereDiagnosisAndThirtySecondsOfCleanup
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.MissingDataAndInactiveOrDestroyedTargetsNeverGiveADiagnosis
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.ExploresAllFiveApproachesAndReturnsThroughTheEastBoardwalk
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.FiveFutureTargetsHaveReachableSightLinesAndThreeClearWorkAreas
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.RiverCoastBridgeEdgesTreesAndBuildingsBlockTraversal
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.UsesTheApprovedPlayerAndFixedPerspectiveRig
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.AscendsRestsAndDescendsTheTwelveDegreeRamp
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.ContinuousMovementCannotCrossTheThinWallOrTreeTrunk
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.DiagonalAndCardinalShareTopSpeed
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.MovementTimestepDoesNotChangeSteadyVelocity
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.NarrowLaneRemainsTraversableAndGravityFindsGround
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.PrefabHasIndependentVisualAnchorsAndCollision
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.StartsImmediatelyReversesAndSettlesWithoutIdleDrift
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.UncapturedFramePacingDoesNotChangeSteadyVelocity
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.WasdAndArrowsMoveInAllFourCameraDirections
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.BlocksBothCrossingsAndTheStormCutAndRejectsAnEarlyDownstreamScanAndRequest
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.FailedBridgeLeavesRoutesClosedAndCanBeRetried
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.OneTeamOpensTheChainAndRestartsFromTheCompletionScreen
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DestroyedTargetAndSceneReloadDoNotCarryAWorkingReservationIntoTheNewScene
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DisabledTargetCancelsWorkAndCanBeRetriedAfterRecovery
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DuplicateReadyAndScanCannotStartAnotherTimerWhileExplorationContinues
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.InactiveWorkerCancelsWorkAndRejoinsTheTeamAfterBeingEnabled
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.InvalidWorkerPositionAndUnavailableWorksiteCancelTheirJobs
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.NoHomePathUsesTheVillageFallbackWithoutUndoingCompletion
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.OneTeamCompletesLightMediumAndSevereInOneSessionWithoutChangingTheSites
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.TimerPausesAndRemainsStableAcrossCaptureTimesteps
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.AuthoredApproachesScanAllFiveSitesAndPreserveTheApprovedRig
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.CulvertIsBlockedThenScansSuccessfullyAfterWalkingAroundTheBoulder
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.DrawsFocusBracketsShowsResultAndEndsTheMintPulse
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.FocusPrioritizesFacingResistsSmallChangesAndBreaksTiesByIdentifier
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.HoldingEOnlyScansOnceAndMovementContinuesThroughThePulse
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.MeasuresExactRadiusAndShowsAnOutOfRangeFocusWithoutScanningBeyondIt
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.NoTargetShowsFeedbackAndIgnoresObjectsWithoutAScanTarget
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.ObstructionFiltersOwnershipTriggersAndDefaultLayerThenFindsNearestBlocker
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.ArrowMovementContinuesWhileThePanelStaysOpen
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.ChangedFocusStillConfirmsTheExactDisplayedTarget
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.CloseButtonAndEscapeDismissThePanelThroughInputSystem
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.DisabledTargetIsRejectedAtConfirmationBeforeTheNextPoll
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.DisplaysAllDamageProfilesAndTheirAuthoredWorkDuration
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.EnterHeldAndRepeatedDoesNotResendOrCloseReceipt
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.FailedScansReplaceAnOpenDiagnosis
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.FreshScanTakesPrecedenceOverConfirmationQueuedInTheSameFrame
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.HealthyShowsConditionAndExpiresWithoutRepair
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.LineOfSightChangeIsCheckedAgainOnEnter
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.LongDiagnosisScrollsWithoutClippingTheShellOrActions
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.MouseDoubleClickDeliversOneRequestWithoutChangingTheEnvironment
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.MovingOutOfRangeDisablesRepairAndReturningRestoresAvailability
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.RepeatedFreshScanCannotBeAcceptedTwiceByTheValidationReceiver
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.RuntimeSeverityChangeRequiresARescan
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.BridgeFinishesOffCameraWhileThePlayerWalksAndScansAndKeepsCollisionAndReturnPath
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.DisabledWorkerRollsBackVisibleChangesAndTheSameTargetCanBeRepairedAgain
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry
+
+Documentation, original evidence, and verification files:
+Docs/Art/Evidence/Phase-6B/Blender_01_House_Small_Serambi.png
+Docs/Art/Evidence/Phase-6B/Blender_02_House_Small_Rumbia.png
+Docs/Art/Evidence/Phase-6B/Blender_03_House_Stilt_Muara.png
+Docs/Art/Evidence/Phase-6B/Blender_04_House_Stilt_Bantaran.png
+Docs/Art/Evidence/Phase-6B/Blender_05_House_Medium_Kebun.png
+Docs/Art/Evidence/Phase-6B/Blender_06_House_Medium_Saung.png
+Docs/Art/Evidence/Phase-6B/Blender_07_Pavilion_Balai.png
+Docs/Art/Evidence/Phase-6B/Blender_08_Nursery_Bibit.png
+Docs/Art/Evidence/Phase-6B/Blender_09_Store_Gudang.png
+Docs/Art/Evidence/Phase-6B/Blender_10_Bench_Serambi.png
+Docs/Art/Evidence/Phase-6B/Blender_11_Bench_Rendah.png
+Docs/Art/Evidence/Phase-6B/Blender_12_Sign_Balai.png
+Docs/Art/Evidence/Phase-6B/Blender_13_Sign_Jalur.png
+Docs/Art/Evidence/Phase-6B/Blender_14_Fence_Corner.png
+Docs/Art/Evidence/Phase-6B/Blender_15_Basket_Anyam.png
+Docs/Art/Evidence/Phase-6B/Blender_16_Muara_front.png
+Docs/Art/Evidence/Phase-6B/Blender_17_Muara_side.png
+Docs/Art/Evidence/Phase-6B/Blender_18_Muara_rear.png
+Docs/Art/Evidence/Phase-6B/Blender_19_Muara_top.png
+Docs/Art/Evidence/Phase-6B/Blender_20_Muara_wire.png
+Docs/Art/Evidence/Phase-6B/Blender_21_Serambi_wire.png
+Docs/Art/Evidence/Phase-6B/Blender_22_Balai_wire.png
+Docs/Art/Evidence/Phase-6B/Blender_Unity_Asset_Inspection.json
+Docs/Art/Evidence/Phase-6B/Pilot_01_Serambi.png
+Docs/Art/Evidence/Phase-6B/Pilot_02_Muara.png
+Docs/Art/Evidence/Phase-6B/Pilot_03_Balai.png
+Docs/Art/Evidence/Phase-6B/Unity_01_Entrance_Serambi.png
+Docs/Art/Evidence/Phase-6B/Unity_02_Muara_Crossing.png
+Docs/Art/Evidence/Phase-6B/Unity_03_Balai_Square.png
+Docs/Art/Evidence/Phase-6B/Unity_04_Bibit_Bend.png
+Docs/Art/Evidence/Phase-6B/Unity_05_Gudang_Lane.png
+Docs/Art/Evidence/Phase-6B/Unity_06_Upper_Hamlet.png
+Docs/Art/Evidence/Phase-6B/Unity_07_Stilt_Terrace.png
+Docs/Art/Evidence/Phase-6B/Unity_LOD_Far.png
+Docs/Art/Evidence/Phase-6B/Unity_LOD_Near.png
+Docs/Art/Evidence/Phase-6B/Unity_PlayMode_Regression.xml
+Docs/Art/Evidence/Phase-6B/Unity_Profile_100.png
+Docs/Art/Evidence/Phase-6B/Unity_Profile_250.png
+Docs/Art/Evidence/Phase-6B/Unity_Profile_50.png
+Docs/Art/Evidence/Phase-6B/Unity_Profile_Showcase.png
+Docs/Art/Evidence/Phase-6B/Unity_Village_Exploration.gif
+Docs/Art/Evidence/Phase-6B/Unity_Village_Validation.cs.txt
+Docs/Art/Evidence/Phase-6B/Unity_Village_Validation.txt
+Docs/Art/References/Phase-6B/ReTropica-Phase-6B-Visual-Board.png
+Docs/Art/References/Phase-6B/Referensi-Visual.md
+Docs/Art/References/Phase-6B/User-Bangku-Kayu.png
+Docs/Art/References/Phase-6B/User-Papan-Arah.png
+Docs/Art/References/Phase-6B/User-Permukiman-Tropis.png
+Docs/Art/ReTropica-Laporan-Phase-6B.pdf
+Docs/Art/ReTropica-Village-Production.md

@@ -1,0 +1,5 @@
+{
+    "name": "ReTropica.Progression",
+    "rootNamespace": "ReTropica.Progression",
+    "references": ["ReTropica.Diagnosis", "ReTropica.Restoration", "ReTropica.Scan", "ReTropica.ScanUI", "ReTropica.Transformation", "UnityEngine.UI"]
+}

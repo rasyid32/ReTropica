@@ -1,0 +1,3469 @@
+{
+  "source": {
+    "file": "C:\\gamedev\\ReTropica\\ArtSource\\Blender\\Coastal\\Phase-6C\\ReTropica_Coastal_6C.blend",
+    "bytes": 1026965,
+    "scene": "Coastal Assembly | Phase 6C",
+    "collections": [
+      "RT_Coast_Bakau_Arches",
+      "RT_Coast_Bakau_Muara",
+      "RT_Coast_Bakau_Rakit",
+      "RT_Coast_Boat_Cadik",
+      "RT_Coast_Boat_Selat",
+      "RT_Coast_Bridge_Core",
+      "RT_Coast_Bridge_Damaged",
+      "RT_Coast_Bridge_PatchBroken",
+      "RT_Coast_Bridge_PatchNew",
+      "RT_Coast_Bridge_Rail",
+      "RT_Coast_Bridge_Restored",
+      "RT_Coast_Culvert",
+      "RT_Coast_Debris_Bottle",
+      "RT_Coast_Debris_Branch",
+      "RT_Coast_Debris_Can",
+      "RT_Coast_Debris_Driftwood",
+      "RT_Coast_Debris_Silt",
+      "RT_Coast_Debris_Twine",
+      "RT_Coast_Debris_Wrapper",
+      "RT_Coast_Pier_Corner",
+      "RT_Coast_Pier_End",
+      "RT_Coast_Pier_Straight",
+      "RT_Coast_River_Bench",
+      "RT_Coast_River_Cairn",
+      "RT_Coast_River_Split",
+      "RT_Coast_Shore_Round",
+      "RT_Coast_Shore_Slab",
+      "RT_Coast_Shore_Stack",
+      "RT_Coast_TidalBank",
+      "RT_Coast_Titian_Bend",
+      "RT_Coast_Titian_Straight",
+      "RT_Coast_Titian_Transition"
+    ],
+    "objects": 50,
+    "meshes": {
+      "RT_Coast_Bakau_Arches_Roots_LOD0": {
+        "tris": 1234,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bakau_Arches_Canopy_LOD0": {
+        "tris": 4788,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bakau_Arches_Roots_LOD1": {
+        "tris": 598,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bakau_Arches_Canopy_LOD1": {
+        "tris": 1632,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bakau_Rakit_Roots_LOD0": {
+        "tris": 1158,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bakau_Rakit_Canopy_LOD0": {
+        "tris": 3420,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bakau_Rakit_Roots_LOD1": {
+        "tris": 546,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bakau_Rakit_Canopy_LOD1": {
+        "tris": 1088,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bakau_Muara_Roots_LOD0": {
+        "tris": 1196,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bakau_Muara_Canopy_LOD0": {
+        "tris": 4104,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bakau_Muara_Roots_LOD1": {
+        "tris": 572,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bakau_Muara_Canopy_LOD1": {
+        "tris": 1360,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_River_Split_Stone_LOD0": {
+        "tris": 318,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_River_Split_Stone_LOD1": {
+        "tris": 88,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_River_Bench_Stone_LOD0": {
+        "tris": 424,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_River_Bench_Stone_LOD1": {
+        "tris": 132,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Shore_Slab_Stone_LOD0": {
+        "tris": 318,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Shore_Slab_Stone_LOD1": {
+        "tris": 88,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Shore_Round_Stone_LOD0": {
+        "tris": 318,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Shore_Round_Stone_LOD1": {
+        "tris": 88,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Shore_Stack_Stone_LOD0": {
+        "tris": 318,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Shore_Stack_Stone_LOD1": {
+        "tris": 88,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Pier_Straight_Timber_LOD0": {
+        "tris": 812,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Pier_Corner_Timber_LOD0": {
+        "tris": 1512,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Pier_End_Timber_LOD0": {
+        "tris": 980,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Titian_Straight_Timber_LOD0": {
+        "tris": 1008,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Titian_Bend_Timber_LOD0": {
+        "tris": 1568,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Titian_Transition_Timber_LOD0": {
+        "tris": 1036,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Boat_Cadik_Hull_LOD0": {
+        "tris": 1884,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Boat_Cadik_Hull_LOD1": {
+        "tris": 1268,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Boat_Selat_Hull_LOD0": {
+        "tris": 1324,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Boat_Selat_Hull_LOD1": {
+        "tris": 708,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Debris_Branch_Prop_LOD0": {
+        "tris": 116,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Debris_Driftwood_Prop_LOD0": {
+        "tris": 120,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Debris_Silt_Prop_LOD0": {
+        "tris": 212,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Debris_Bottle_Bottle_LOD0": {
+        "tris": 132,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Debris_Bottle_Label_LOD0": {
+        "tris": 28,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Debris_Can_Prop_LOD0": {
+        "tris": 112,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Debris_Wrapper_Prop_LOD0": {
+        "tris": 40,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Debris_Twine_Prop_LOD0": {
+        "tris": 376,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "Vegetation Atlas",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bridge_Core_Bridge_LOD0": {
+        "tris": 1960,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bridge_Damaged_Bridge_LOD0": {
+        "tris": 2280,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bridge_Restored_Bridge_LOD0": {
+        "tris": 2268,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bridge_PatchBroken_Bridge_LOD0": {
+        "tris": 60,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bridge_PatchNew_Bridge_LOD0": {
+        "tris": 84,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Bridge_Rail_Bridge_LOD0": {
+        "tris": 28,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_Culvert_Masonry_LOD0": {
+        "tris": 620,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_TidalBank_Bank_LOD0": {
+        "tris": 1590,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_River_Cairn_Stone_LOD0": {
+        "tris": 324,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Coast_River_Cairn_Stone_LOD1": {
+        "tris": 92,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "packed_atlas": "RT_Coastal_Atlas_6C",
+    "packed_size": [
+      2048,
+      2048
+    ],
+    "packed_bytes": 437249,
+    "dirty": false,
+    "saved": "2026-11-26T15:07:20.125808+07:00",
+    "sha256": "2322cbac51284a43698f2165178455a7d1a9599e1f2481a2dd066bf1c6e3eaeb",
+    "version": "5.3.0"
+  },
+  "assets": {
+    "RT_Coast_Bakau_Arches": {
+      "family": "Mangrove",
+      "tris0": 6022,
+      "tris1": 2230,
+      "mesh0": 2,
+      "materials": 2,
+      "dims": [
+        5.7857,
+        5.683800000000001,
+        4.917400000000001
+      ],
+      "colliders": 1
+    },
+    "RT_Coast_Bakau_Rakit": {
+      "family": "Mangrove",
+      "tris0": 4578,
+      "tris1": 1634,
+      "mesh0": 2,
+      "materials": 2,
+      "dims": [
+        5.755599999999999,
+        4.8332999999999995,
+        4.3043
+      ],
+      "colliders": 1
+    },
+    "RT_Coast_Bakau_Muara": {
+      "family": "Mangrove",
+      "tris0": 5300,
+      "tris1": 1932,
+      "mesh0": 2,
+      "materials": 2,
+      "dims": [
+        5.1152999999999995,
+        6.2861,
+        4.5394000000000005
+      ],
+      "colliders": 1
+    },
+    "RT_Coast_River_Split": {
+      "family": "Rock",
+      "tris0": 318,
+      "tris1": 88,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        3.2634999999999996,
+        1.3546,
+        2.0035
+      ],
+      "colliders": 1
+    },
+    "RT_Coast_River_Bench": {
+      "family": "Rock",
+      "tris0": 424,
+      "tris1": 132,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        3.9774,
+        0.9135000000000001,
+        1.7997999999999998
+      ],
+      "colliders": 1
+    },
+    "RT_Coast_River_Cairn": {
+      "family": "Rock",
+      "tris0": 324,
+      "tris1": 92,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        2.3683,
+        1.8802,
+        2.149
+      ],
+      "colliders": 1
+    },
+    "RT_Coast_Shore_Slab": {
+      "family": "Rock",
+      "tris0": 318,
+      "tris1": 88,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        4.3049,
+        0.7696000000000001,
+        1.6878000000000002
+      ],
+      "colliders": 1
+    },
+    "RT_Coast_Shore_Round": {
+      "family": "Rock",
+      "tris0": 318,
+      "tris1": 88,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        2.3125,
+        1.0211,
+        2.2028
+      ],
+      "colliders": 1
+    },
+    "RT_Coast_Shore_Stack": {
+      "family": "Rock",
+      "tris0": 318,
+      "tris1": 88,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        2.7184999999999997,
+        1.9022000000000001,
+        2.3193
+      ],
+      "colliders": 1
+    },
+    "RT_Coast_Pier_Straight": {
+      "family": "Deck",
+      "tris0": 812,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        2.4638,
+        1.286,
+        2.578
+      ],
+      "colliders": 1
+    },
+    "RT_Coast_Pier_Corner": {
+      "family": "Deck",
+      "tris0": 1512,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        3.9749,
+        1.36,
+        2.4586
+      ],
+      "colliders": 2
+    },
+    "RT_Coast_Pier_End": {
+      "family": "Deck",
+      "tris0": 980,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        2.8529999999999998,
+        1.814,
+        2.2462999999999997
+      ],
+      "colliders": 1
+    },
+    "RT_Coast_Titian_Straight": {
+      "family": "Deck",
+      "tris0": 1008,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        1.9438,
+        2.033,
+        2.158
+      ],
+      "colliders": 3
+    },
+    "RT_Coast_Titian_Bend": {
+      "family": "Deck",
+      "tris0": 1568,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        3.1174,
+        2.033,
+        1.9385999999999999
+      ],
+      "colliders": 3
+    },
+    "RT_Coast_Titian_Transition": {
+      "family": "Deck",
+      "tris0": 1036,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        1.9438,
+        2.033,
+        2.2338
+      ],
+      "colliders": 3
+    },
+    "RT_Coast_Boat_Cadik": {
+      "family": "Boat",
+      "tris0": 1884,
+      "tris1": 1268,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        3.3032,
+        1.1738,
+        4.5746
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_Boat_Selat": {
+      "family": "Boat",
+      "tris0": 1324,
+      "tris1": 708,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        1.598,
+        1.2642,
+        4.181
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_Debris_Branch": {
+      "family": "Prop",
+      "tris0": 116,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        1.1598,
+        0.3199,
+        0.6552
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_Debris_Driftwood": {
+      "family": "Prop",
+      "tris0": 120,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        1.4799,
+        0.39339999999999997,
+        0.6980999999999999
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_Debris_Silt": {
+      "family": "Prop",
+      "tris0": 212,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        2.0742000000000003,
+        0.4002,
+        1.4464000000000001
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_Debris_Bottle": {
+      "family": "Prop",
+      "tris0": 160,
+      "tris1": 0,
+      "mesh0": 2,
+      "materials": 1,
+      "dims": [
+        0.6692,
+        0.2216,
+        0.2042
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_Debris_Can": {
+      "family": "Prop",
+      "tris0": 112,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        0.3831,
+        0.2177,
+        0.2215
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_Debris_Wrapper": {
+      "family": "Prop",
+      "tris0": 40,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        0.62,
+        0.173,
+        0.43
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_Debris_Twine": {
+      "family": "Prop",
+      "tris0": 376,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        0.8588,
+        0.1324,
+        0.4638
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_Bridge_Core": {
+      "family": "Bridge",
+      "tris0": 1960,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        3.1950000000000003,
+        2.4085,
+        6.641
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_Bridge_Damaged": {
+      "family": "Bridge",
+      "tris0": 2280,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        3.3183,
+        2.4085,
+        6.641
+      ],
+      "colliders": 1
+    },
+    "RT_Coast_Bridge_Restored": {
+      "family": "Bridge",
+      "tris0": 2268,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        3.1950000000000003,
+        2.4085,
+        6.641
+      ],
+      "colliders": 3
+    },
+    "RT_Coast_Bridge_PatchBroken": {
+      "family": "Bridge",
+      "tris0": 60,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        2.98,
+        0.22699999999999998,
+        0.3381
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_Bridge_PatchNew": {
+      "family": "Bridge",
+      "tris0": 84,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        3.12,
+        0.14900000000000002,
+        0.328
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_Bridge_Rail": {
+      "family": "Bridge",
+      "tris0": 28,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        0.158,
+        0.147,
+        1.0
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_Culvert": {
+      "family": "Culvert",
+      "tris0": 620,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        2.272,
+        1.1699,
+        1.595
+      ],
+      "colliders": 0
+    },
+    "RT_Coast_TidalBank": {
+      "family": "Tidal",
+      "tris0": 1590,
+      "tris1": 0,
+      "mesh0": 1,
+      "materials": 1,
+      "dims": [
+        4.5351,
+        0.3188,
+        2.8599
+      ],
+      "colliders": 0
+    }
+  },
+  "reimport_count": 6,
+  "changed_fbx": [
+    "Assets/Models/Coastal/Phase-6C/RT_Coast_Bakau_Arches.fbx",
+    "Assets/Models/Coastal/Phase-6C/RT_Coast_Boat_Cadik.fbx",
+    "Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_Damaged.fbx",
+    "Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_Restored.fbx",
+    "Assets/Models/Coastal/Phase-6C/RT_Coast_Pier_Straight.fbx",
+    "Assets/Models/Coastal/Phase-6C/RT_Coast_River_Split.fbx"
+  ],
+  "blender": {
+    "RT_Coast_Bakau_Arches": {
+      "family": "Mangrove",
+      "meshes": [
+        {
+          "name": "RT_Coast_Bakau_Arches_Roots_LOD0",
+          "lod": 0,
+          "tris": 1234,
+          "vertices": 665,
+          "bounds": [
+            [
+              -1.9619,
+              -2.4315,
+              -0.1214
+            ],
+            [
+              1.9303,
+              2.0598,
+              4.9188
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_Bakau_Arches_Canopy_LOD0",
+          "lod": 0,
+          "tris": 4788,
+          "vertices": 3794,
+          "bounds": [
+            [
+              -3.0881,
+              -2.3241,
+              3.0466
+            ],
+            [
+              2.6976,
+              2.4859,
+              5.5624
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "leaf"
+        },
+        {
+          "name": "RT_Coast_Bakau_Arches_Roots_LOD1",
+          "lod": 1,
+          "tris": 598,
+          "vertices": 327,
+          "bounds": [
+            [
+              -1.9619,
+              -2.1371,
+              -0.1214
+            ],
+            [
+              1.9299,
+              1.815,
+              4.9186
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_Bakau_Arches_Canopy_LOD1",
+          "lod": 1,
+          "tris": 1632,
+          "vertices": 1218,
+          "bounds": [
+            [
+              -3.006,
+              -1.6553,
+              3.1441
+            ],
+            [
+              2.6537,
+              2.4356,
+              5.6623
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "leaf"
+        }
+      ]
+    },
+    "RT_Coast_Bakau_Rakit": {
+      "family": "Mangrove",
+      "meshes": [
+        {
+          "name": "RT_Coast_Bakau_Rakit_Roots_LOD0",
+          "lod": 0,
+          "tris": 1158,
+          "vertices": 623,
+          "bounds": [
+            [
+              -1.7634,
+              -2.2121,
+              -0.1197
+            ],
+            [
+              1.7301,
+              1.8671,
+              4.081
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_Bakau_Rakit_Canopy_LOD0",
+          "lod": 0,
+          "tris": 3420,
+          "vertices": 2710,
+          "bounds": [
+            [
+              -2.8853,
+              -1.9631,
+              2.4878
+            ],
+            [
+              2.8703,
+              2.0922,
+              4.7136
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "leaf"
+        },
+        {
+          "name": "RT_Coast_Bakau_Rakit_Roots_LOD1",
+          "lod": 1,
+          "tris": 546,
+          "vertices": 297,
+          "bounds": [
+            [
+              -1.7634,
+              -1.9183,
+              -0.1197
+            ],
+            [
+              1.7293,
+              1.6226,
+              4.081
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_Bakau_Rakit_Canopy_LOD1",
+          "lod": 1,
+          "tris": 1088,
+          "vertices": 812,
+          "bounds": [
+            [
+              -2.917,
+              -1.9127,
+              2.581
+            ],
+            [
+              2.8326,
+              1.8913,
+              4.4678
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "leaf"
+        }
+      ]
+    },
+    "RT_Coast_Bakau_Muara": {
+      "family": "Mangrove",
+      "meshes": [
+        {
+          "name": "RT_Coast_Bakau_Muara_Roots_LOD0",
+          "lod": 0,
+          "tris": 1196,
+          "vertices": 644,
+          "bounds": [
+            [
+              -1.6191,
+              -2.0527,
+              -0.1184
+            ],
+            [
+              1.8048,
+              1.7271,
+              5.5332
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_Bakau_Muara_Canopy_LOD0",
+          "lod": 0,
+          "tris": 4104,
+          "vertices": 3252,
+          "bounds": [
+            [
+              -2.0678,
+              -1.6684,
+              3.3334
+            ],
+            [
+              3.0475,
+              2.4867,
+              6.1677
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "leaf"
+        },
+        {
+          "name": "RT_Coast_Bakau_Muara_Roots_LOD1",
+          "lod": 1,
+          "tris": 572,
+          "vertices": 312,
+          "bounds": [
+            [
+              -1.6191,
+              -1.7591,
+              -0.1184
+            ],
+            [
+              1.8022,
+              1.4826,
+              5.5317
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_Bakau_Muara_Canopy_LOD1",
+          "lod": 1,
+          "tris": 1360,
+          "vertices": 1015,
+          "bounds": [
+            [
+              -2.0368,
+              -1.6171,
+              3.4223
+            ],
+            [
+              3.0124,
+              2.3189,
+              6.2623
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "leaf"
+        }
+      ]
+    },
+    "RT_Coast_River_Split": {
+      "family": "Rock",
+      "meshes": [
+        {
+          "name": "RT_Coast_River_Split_Stone_LOD0",
+          "lod": 0,
+          "tris": 318,
+          "vertices": 165,
+          "bounds": [
+            [
+              -1.5327,
+              -0.8889,
+              -0.05
+            ],
+            [
+              1.7308,
+              1.1146,
+              1.3046
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_River_Split_Stone_LOD1",
+          "lod": 1,
+          "tris": 88,
+          "vertices": 48,
+          "bounds": [
+            [
+              -1.4507,
+              -0.8763,
+              -0.05
+            ],
+            [
+              1.718,
+              1.0199,
+              1.1008
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_River_Bench": {
+      "family": "Rock",
+      "meshes": [
+        {
+          "name": "RT_Coast_River_Bench_Stone_LOD0",
+          "lod": 0,
+          "tris": 424,
+          "vertices": 220,
+          "bounds": [
+            [
+              -1.8598,
+              -0.8451,
+              -0.05
+            ],
+            [
+              2.1176,
+              0.9547,
+              0.8635
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_River_Bench_Stone_LOD1",
+          "lod": 1,
+          "tris": 132,
+          "vertices": 72,
+          "bounds": [
+            [
+              -1.7295,
+              -0.8478,
+              -0.05
+            ],
+            [
+              2.1015,
+              0.8812,
+              0.7226
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_River_Cairn": {
+      "family": "Rock",
+      "meshes": [
+        {
+          "name": "RT_Coast_River_Cairn_Stone_LOD0",
+          "lod": 0,
+          "tris": 324,
+          "vertices": 168,
+          "bounds": [
+            [
+              -1.1127,
+              -0.8356,
+              -0.05
+            ],
+            [
+              1.2556,
+              1.3134,
+              1.8302
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_River_Cairn_Stone_LOD1",
+          "lod": 1,
+          "tris": 92,
+          "vertices": 50,
+          "bounds": [
+            [
+              -1.0676,
+              -0.8255,
+              -0.05
+            ],
+            [
+              1.2463,
+              1.2687,
+              1.5537
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Shore_Slab": {
+      "family": "Rock",
+      "meshes": [
+        {
+          "name": "RT_Coast_Shore_Slab_Stone_LOD0",
+          "lod": 0,
+          "tris": 318,
+          "vertices": 165,
+          "bounds": [
+            [
+              -2.0097,
+              -0.794,
+              -0.05
+            ],
+            [
+              2.2952,
+              0.8938,
+              0.7196
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_Shore_Slab_Stone_LOD1",
+          "lod": 1,
+          "tris": 88,
+          "vertices": 48,
+          "bounds": [
+            [
+              -1.8639,
+              -0.7733,
+              -0.05
+            ],
+            [
+              2.2776,
+              0.8265,
+              0.605
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Shore_Round": {
+      "family": "Rock",
+      "meshes": [
+        {
+          "name": "RT_Coast_Shore_Round_Stone_LOD0",
+          "lod": 0,
+          "tris": 318,
+          "vertices": 165,
+          "bounds": [
+            [
+              -1.156,
+              -1.0071,
+              -0.05
+            ],
+            [
+              1.1565,
+              1.1957,
+              0.9711
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_Shore_Round_Stone_LOD1",
+          "lod": 1,
+          "tris": 88,
+          "vertices": 48,
+          "bounds": [
+            [
+              -1.1379,
+              -0.9839,
+              -0.05
+            ],
+            [
+              1.1329,
+              1.1,
+              0.8046
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Shore_Stack": {
+      "family": "Rock",
+      "meshes": [
+        {
+          "name": "RT_Coast_Shore_Stack_Stone_LOD0",
+          "lod": 0,
+          "tris": 318,
+          "vertices": 165,
+          "bounds": [
+            [
+              -1.2965,
+              -1.0696,
+              -0.05
+            ],
+            [
+              1.422,
+              1.2497,
+              1.8522
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_Shore_Stack_Stone_LOD1",
+          "lod": 1,
+          "tris": 88,
+          "vertices": 48,
+          "bounds": [
+            [
+              -1.2874,
+              -1.0138,
+              -0.05
+            ],
+            [
+              1.4114,
+              1.1477,
+              1.5444
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Pier_Straight": {
+      "family": "Deck",
+      "meshes": [
+        {
+          "name": "RT_Coast_Pier_Straight_Timber_LOD0",
+          "lod": 0,
+          "tris": 812,
+          "vertices": 464,
+          "bounds": [
+            [
+              -1.2233,
+              0.0139,
+              -1.274
+            ],
+            [
+              1.2405,
+              2.5919,
+              0.012
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Pier_Corner": {
+      "family": "Deck",
+      "meshes": [
+        {
+          "name": "RT_Coast_Pier_Corner_Timber_LOD0",
+          "lod": 0,
+          "tris": 1512,
+          "vertices": 864,
+          "bounds": [
+            [
+              -1.2233,
+              -0.0405,
+              -1.274
+            ],
+            [
+              2.7516,
+              2.4181,
+              0.086
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Pier_End": {
+      "family": "Deck",
+      "meshes": [
+        {
+          "name": "RT_Coast_Pier_End_Timber_LOD0",
+          "lod": 0,
+          "tris": 980,
+          "vertices": 560,
+          "bounds": [
+            [
+              -1.4274,
+              0.0137,
+              -1.274
+            ],
+            [
+              1.4256,
+              2.26,
+              0.54
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Titian_Straight": {
+      "family": "Deck",
+      "meshes": [
+        {
+          "name": "RT_Coast_Titian_Straight_Timber_LOD0",
+          "lod": 0,
+          "tris": 1008,
+          "vertices": 576,
+          "bounds": [
+            [
+              -0.9633,
+              0.0137,
+              -1.274
+            ],
+            [
+              0.9805,
+              2.1717,
+              0.759
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Titian_Bend": {
+      "family": "Deck",
+      "meshes": [
+        {
+          "name": "RT_Coast_Titian_Bend_Timber_LOD0",
+          "lod": 0,
+          "tris": 1568,
+          "vertices": 896,
+          "bounds": [
+            [
+              -0.9633,
+              -0.0405,
+              -1.274
+            ],
+            [
+              2.1541,
+              1.8981,
+              0.759
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Titian_Transition": {
+      "family": "Deck",
+      "meshes": [
+        {
+          "name": "RT_Coast_Titian_Transition_Timber_LOD0",
+          "lod": 0,
+          "tris": 1036,
+          "vertices": 592,
+          "bounds": [
+            [
+              -0.9633,
+              0.0137,
+              -1.274
+            ],
+            [
+              0.9805,
+              2.2475,
+              0.759
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Boat_Cadik": {
+      "family": "Boat",
+      "meshes": [
+        {
+          "name": "RT_Coast_Boat_Cadik_Hull_LOD0",
+          "lod": 0,
+          "tris": 1884,
+          "vertices": 1054,
+          "bounds": [
+            [
+              -1.6516,
+              -2.2873,
+              0.052
+            ],
+            [
+              1.6516,
+              2.2873,
+              1.2258
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_Boat_Cadik_Hull_LOD1",
+          "lod": 1,
+          "tris": 1268,
+          "vertices": 714,
+          "bounds": [
+            [
+              -1.6516,
+              -2.286,
+              0.052
+            ],
+            [
+              1.6516,
+              2.286,
+              1.2259
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Boat_Selat": {
+      "family": "Boat",
+      "meshes": [
+        {
+          "name": "RT_Coast_Boat_Selat_Hull_LOD0",
+          "lod": 0,
+          "tris": 1324,
+          "vertices": 734,
+          "bounds": [
+            [
+              -0.799,
+              -2.0905,
+              0.0596
+            ],
+            [
+              0.799,
+              2.0905,
+              1.3238
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_Boat_Selat_Hull_LOD1",
+          "lod": 1,
+          "tris": 708,
+          "vertices": 394,
+          "bounds": [
+            [
+              -0.7989,
+              -2.0893,
+              0.0596
+            ],
+            [
+              0.7989,
+              2.0893,
+              1.3238
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Debris_Branch": {
+      "family": "Prop",
+      "meshes": [
+        {
+          "name": "RT_Coast_Debris_Branch_Prop_LOD0",
+          "lod": 0,
+          "tris": 116,
+          "vertices": 64,
+          "bounds": [
+            [
+              -0.601,
+              -0.4325,
+              -0.0106
+            ],
+            [
+              0.5588,
+              0.2227,
+              0.3093
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Debris_Driftwood": {
+      "family": "Prop",
+      "meshes": [
+        {
+          "name": "RT_Coast_Debris_Driftwood_Prop_LOD0",
+          "lod": 0,
+          "tris": 120,
+          "vertices": 64,
+          "bounds": [
+            [
+              -0.8122,
+              -0.251,
+              0.0048
+            ],
+            [
+              0.6677,
+              0.4471,
+              0.3982
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Debris_Silt": {
+      "family": "Prop",
+      "meshes": [
+        {
+          "name": "RT_Coast_Debris_Silt_Prop_LOD0",
+          "lod": 0,
+          "tris": 212,
+          "vertices": 110,
+          "bounds": [
+            [
+              -0.9699,
+              -0.6732,
+              -0.02
+            ],
+            [
+              1.1043,
+              0.7732,
+              0.3802
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Debris_Bottle": {
+      "family": "Prop",
+      "meshes": [
+        {
+          "name": "RT_Coast_Debris_Bottle_Bottle_LOD0",
+          "lod": 0,
+          "tris": 132,
+          "vertices": 70,
+          "bounds": [
+            [
+              -0.2952,
+              -0.103,
+              0.0138
+            ],
+            [
+              0.374,
+              0.1012,
+              0.2354
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        },
+        {
+          "name": "RT_Coast_Debris_Bottle_Label_LOD0",
+          "lod": 0,
+          "tris": 28,
+          "vertices": 16,
+          "bounds": [
+            [
+              -0.0975,
+              -0.064,
+              0.198
+            ],
+            [
+              0.0175,
+              0.064,
+              0.222
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Debris_Can": {
+      "family": "Prop",
+      "meshes": [
+        {
+          "name": "RT_Coast_Debris_Can_Prop_LOD0",
+          "lod": 0,
+          "tris": 112,
+          "vertices": 60,
+          "bounds": [
+            [
+              -0.188,
+              -0.1072,
+              0.0032
+            ],
+            [
+              0.1951,
+              0.1143,
+              0.2209
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Debris_Wrapper": {
+      "family": "Prop",
+      "meshes": [
+        {
+          "name": "RT_Coast_Debris_Wrapper_Prop_LOD0",
+          "lod": 0,
+          "tris": 40,
+          "vertices": 24,
+          "bounds": [
+            [
+              -0.31,
+              -0.24,
+              0.007
+            ],
+            [
+              0.31,
+              0.19,
+              0.18
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Debris_Twine": {
+      "family": "Prop",
+      "meshes": [
+        {
+          "name": "RT_Coast_Debris_Twine_Prop_LOD0",
+          "lod": 0,
+          "tris": 376,
+          "vertices": 192,
+          "bounds": [
+            [
+              -0.6002,
+              -0.1869,
+              0.0072
+            ],
+            [
+              0.2586,
+              0.2769,
+              0.1396
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Bridge_Core": {
+      "family": "Bridge",
+      "meshes": [
+        {
+          "name": "RT_Coast_Bridge_Core_Bridge_LOD0",
+          "lod": 0,
+          "tris": 1960,
+          "vertices": 1120,
+          "bounds": [
+            [
+              -1.603,
+              -3.3205,
+              -1.203
+            ],
+            [
+              1.592,
+              3.3205,
+              1.2055
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Bridge_Damaged": {
+      "family": "Bridge",
+      "meshes": [
+        {
+          "name": "RT_Coast_Bridge_Damaged_Bridge_LOD0",
+          "lod": 0,
+          "tris": 2280,
+          "vertices": 1308,
+          "bounds": [
+            [
+              -1.603,
+              -3.3205,
+              -1.203
+            ],
+            [
+              1.7153,
+              3.3205,
+              1.2055
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Bridge_Restored": {
+      "family": "Bridge",
+      "meshes": [
+        {
+          "name": "RT_Coast_Bridge_Restored_Bridge_LOD0",
+          "lod": 0,
+          "tris": 2268,
+          "vertices": 1296,
+          "bounds": [
+            [
+              -1.603,
+              -3.3205,
+              -1.203
+            ],
+            [
+              1.592,
+              3.3205,
+              1.2055
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Bridge_PatchBroken": {
+      "family": "Bridge",
+      "meshes": [
+        {
+          "name": "RT_Coast_Bridge_PatchBroken_Bridge_LOD0",
+          "lod": 0,
+          "tris": 60,
+          "vertices": 36,
+          "bounds": [
+            [
+              -1.56,
+              -0.161,
+              -0.125
+            ],
+            [
+              1.42,
+              0.1771,
+              0.102
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Bridge_PatchNew": {
+      "family": "Bridge",
+      "meshes": [
+        {
+          "name": "RT_Coast_Bridge_PatchNew_Bridge_LOD0",
+          "lod": 0,
+          "tris": 84,
+          "vertices": 48,
+          "bounds": [
+            [
+              -1.56,
+              -0.164,
+              -0.065
+            ],
+            [
+              1.56,
+              0.164,
+              0.084
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Bridge_Rail": {
+      "family": "Bridge",
+      "meshes": [
+        {
+          "name": "RT_Coast_Bridge_Rail_Bridge_LOD0",
+          "lod": 0,
+          "tris": 28,
+          "vertices": 16,
+          "bounds": [
+            [
+              -0.079,
+              -0.5,
+              -0.0735
+            ],
+            [
+              0.079,
+              0.5,
+              0.0735
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_Culvert": {
+      "family": "Culvert",
+      "meshes": [
+        {
+          "name": "RT_Coast_Culvert_Masonry_LOD0",
+          "lod": 0,
+          "tris": 620,
+          "vertices": 368,
+          "bounds": [
+            [
+              -1.136,
+              -1.185,
+              -0.004
+            ],
+            [
+              1.136,
+              0.41,
+              1.1659
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    },
+    "RT_Coast_TidalBank": {
+      "family": "Tidal",
+      "meshes": [
+        {
+          "name": "RT_Coast_TidalBank_Bank_LOD0",
+          "lod": 0,
+          "tris": 1590,
+          "vertices": 825,
+          "bounds": [
+            [
+              -2.403,
+              -1.3587,
+              -0.095
+            ],
+            [
+              2.1321,
+              1.5012,
+              0.2238
+            ]
+          ],
+          "uv0": true,
+          "degenerate": 0,
+          "bad_edges": 0,
+          "material": "solid"
+        }
+      ]
+    }
+  },
+  "unity": {
+    "RT_Coast_Bakau_Arches": {
+      "guid": "ceaebc9ccead9a74ba4cdeb429c97614",
+      "prefab": "206596347ab369040be92934f251f388",
+      "colliders": 1,
+      "meshes": {
+        "RT_Coast_Bakau_Arches_Canopy_LOD0": {
+          "local_id": "5457232516505781852",
+          "vertices": 4088,
+          "tris": 4788,
+          "min": [
+            -3.088,
+            3.047,
+            -2.324
+          ],
+          "max": [
+            2.698,
+            5.562,
+            2.486
+          ],
+          "material": "RT_Bakau_Foliage_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Bakau_Arches_Canopy_LOD1": {
+          "local_id": "7372902592114201239",
+          "vertices": 1422,
+          "tris": 1632,
+          "min": [
+            -3.006,
+            3.144,
+            -1.655
+          ],
+          "max": [
+            2.654,
+            5.662,
+            2.436
+          ],
+          "material": "RT_Bakau_Foliage_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Bakau_Arches_Roots_LOD0": {
+          "local_id": "-8690756063975224103",
+          "vertices": 1096,
+          "tris": 1234,
+          "min": [
+            -1.962,
+            -0.121,
+            -2.431
+          ],
+          "max": [
+            1.93,
+            4.919,
+            2.06
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Bakau_Arches_Roots_LOD1": {
+          "local_id": "-6221942076527459047",
+          "vertices": 540,
+          "tris": 598,
+          "min": [
+            -1.962,
+            -0.121,
+            -2.137
+          ],
+          "max": [
+            1.93,
+            4.919,
+            1.815
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Bakau_Muara": {
+      "guid": "371ed521d669c4749964c59dab58d501",
+      "prefab": "e42fe14bb68a11a4cac308720c6e405b",
+      "colliders": 1,
+      "meshes": {
+        "RT_Coast_Bakau_Muara_Canopy_LOD0": {
+          "local_id": "2311712678751682181",
+          "vertices": 3504,
+          "tris": 4104,
+          "min": [
+            -2.068,
+            3.333,
+            -1.668
+          ],
+          "max": [
+            3.048,
+            6.168,
+            2.487
+          ],
+          "material": "RT_Bakau_Foliage_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Bakau_Muara_Canopy_LOD1": {
+          "local_id": "2232267269277475726",
+          "vertices": 1185,
+          "tris": 1360,
+          "min": [
+            -2.037,
+            3.422,
+            -1.617
+          ],
+          "max": [
+            3.012,
+            6.262,
+            2.319
+          ],
+          "material": "RT_Bakau_Foliage_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Bakau_Muara_Roots_LOD0": {
+          "local_id": "2733620505333536226",
+          "vertices": 1058,
+          "tris": 1196,
+          "min": [
+            -1.619,
+            -0.118,
+            -2.053
+          ],
+          "max": [
+            1.805,
+            5.533,
+            1.727
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Bakau_Muara_Roots_LOD1": {
+          "local_id": "3949952162605134260",
+          "vertices": 512,
+          "tris": 572,
+          "min": [
+            -1.619,
+            -0.118,
+            -1.759
+          ],
+          "max": [
+            1.802,
+            5.532,
+            1.483
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Bakau_Rakit": {
+      "guid": "75903326999e8d44193b235c1a0fa900",
+      "prefab": "8b0ed6fead831714a9ccd598985741c0",
+      "colliders": 1,
+      "meshes": {
+        "RT_Coast_Bakau_Rakit_Canopy_LOD0": {
+          "local_id": "-7194881445312651481",
+          "vertices": 2920,
+          "tris": 3420,
+          "min": [
+            -2.885,
+            2.488,
+            -1.963
+          ],
+          "max": [
+            2.87,
+            4.714,
+            2.092
+          ],
+          "material": "RT_Bakau_Foliage_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Bakau_Rakit_Canopy_LOD1": {
+          "local_id": "-8597102569893424974",
+          "vertices": 948,
+          "tris": 1088,
+          "min": [
+            -2.917,
+            2.581,
+            -1.913
+          ],
+          "max": [
+            2.833,
+            4.468,
+            1.891
+          ],
+          "material": "RT_Bakau_Foliage_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Bakau_Rakit_Roots_LOD0": {
+          "local_id": "-7555053445032093245",
+          "vertices": 1020,
+          "tris": 1158,
+          "min": [
+            -1.763,
+            -0.12,
+            -2.212
+          ],
+          "max": [
+            1.73,
+            4.081,
+            1.867
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Bakau_Rakit_Roots_LOD1": {
+          "local_id": "-5270737520910982335",
+          "vertices": 484,
+          "tris": 546,
+          "min": [
+            -1.763,
+            -0.12,
+            -1.918
+          ],
+          "max": [
+            1.729,
+            4.081,
+            1.623
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Boat_Cadik": {
+      "guid": "dd0615c44b763f44e8497040f9ee2a6b",
+      "prefab": "d83c0b128f8817b44ab18b3101e0f3a2",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Boat_Cadik_Hull_LOD0": {
+          "local_id": "-242573790545362202",
+          "vertices": 3336,
+          "tris": 1884,
+          "min": [
+            -1.652,
+            0.052,
+            -2.287
+          ],
+          "max": [
+            1.652,
+            1.226,
+            2.287
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Boat_Cadik_Hull_LOD1": {
+          "local_id": "5953031258572810992",
+          "vertices": 2224,
+          "tris": 1268,
+          "min": [
+            -1.652,
+            0.052,
+            -2.286
+          ],
+          "max": [
+            1.652,
+            1.226,
+            2.286
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Boat_Selat": {
+      "guid": "c992794b55596de459972e63012fcad2",
+      "prefab": "58ab709ac48e4634e8f9ea1a8a50d18b",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Boat_Selat_Hull_LOD0": {
+          "local_id": "5790848202937770537",
+          "vertices": 2376,
+          "tris": 1324,
+          "min": [
+            -0.799,
+            0.06,
+            -2.09
+          ],
+          "max": [
+            0.799,
+            1.324,
+            2.09
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Boat_Selat_Hull_LOD1": {
+          "local_id": "2534666855910440163",
+          "vertices": 1264,
+          "tris": 708,
+          "min": [
+            -0.799,
+            0.06,
+            -2.089
+          ],
+          "max": [
+            0.799,
+            1.324,
+            2.089
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Bridge_Core": {
+      "guid": "74da5d0430f72b849bdcebacaf65f680",
+      "prefab": "fca55ce9de5986146983dbcb88e008d5",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Bridge_Core_Bridge_LOD0": {
+          "local_id": "-8825962942160942536",
+          "vertices": 3360,
+          "tris": 1960,
+          "min": [
+            -1.603,
+            -1.203,
+            -3.321
+          ],
+          "max": [
+            1.592,
+            1.205,
+            3.321
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Bridge_Damaged": {
+      "guid": "5605f269ccd0ed24ca7b5f82a83f17b8",
+      "prefab": "3c434d98e926c1c49877533b02c168a5",
+      "colliders": 1,
+      "meshes": {
+        "RT_Coast_Bridge_Damaged_Bridge_LOD0": {
+          "local_id": "-6661388367930539462",
+          "vertices": 3924,
+          "tris": 2280,
+          "min": [
+            -1.603,
+            -1.203,
+            -3.321
+          ],
+          "max": [
+            1.715,
+            1.205,
+            3.321
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Bridge_PatchBroken": {
+      "guid": "2d5a5e55d5e54b34fb498febb9db214e",
+      "prefab": "b29016dcbac237d49bb4a37450c9e888",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Bridge_PatchBroken_Bridge_LOD0": {
+          "local_id": "3697757656617836779",
+          "vertices": 108,
+          "tris": 60,
+          "min": [
+            -1.56,
+            -0.125,
+            -0.161
+          ],
+          "max": [
+            1.42,
+            0.102,
+            0.177
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Bridge_PatchNew": {
+      "guid": "55699200b6549a4469831ac5cd8fb883",
+      "prefab": "6e701561ce1a42e46b8f45c53b20af00",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Bridge_PatchNew_Bridge_LOD0": {
+          "local_id": "-3967251103452650884",
+          "vertices": 144,
+          "tris": 84,
+          "min": [
+            -1.56,
+            -0.065,
+            -0.164
+          ],
+          "max": [
+            1.56,
+            0.084,
+            0.164
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Bridge_Rail": {
+      "guid": "12f32183850a37a408aca17db439dfa9",
+      "prefab": "4d5ecd5869c86a844b13b11ba76f32d1",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Bridge_Rail_Bridge_LOD0": {
+          "local_id": "8717990048428393406",
+          "vertices": 48,
+          "tris": 28,
+          "min": [
+            -0.079,
+            -0.074,
+            -0.5
+          ],
+          "max": [
+            0.079,
+            0.074,
+            0.5
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Bridge_Restored": {
+      "guid": "617d98dd013136c4d8ca89b8abf2f79b",
+      "prefab": "da51eee45d93d744380d54addf6ba720",
+      "colliders": 3,
+      "meshes": {
+        "RT_Coast_Bridge_Restored_Bridge_LOD0": {
+          "local_id": "5231067230449275364",
+          "vertices": 3888,
+          "tris": 2268,
+          "min": [
+            -1.603,
+            -1.203,
+            -3.321
+          ],
+          "max": [
+            1.592,
+            1.205,
+            3.321
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Culvert": {
+      "guid": "8fd1835e1db12c44aaa07812e647070e",
+      "prefab": "007cc0c8cd04564419fe51e97317eb41",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Culvert_Masonry_LOD0": {
+          "local_id": "7890443415971751402",
+          "vertices": 1104,
+          "tris": 620,
+          "min": [
+            -1.136,
+            -0.004,
+            -1.185
+          ],
+          "max": [
+            1.136,
+            1.166,
+            0.41
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Debris_Bottle": {
+      "guid": "a018f25b5ded6f044b050ea72ae7ccb7",
+      "prefab": "24c0b0399a2a1034a8a3819312d4914a",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Debris_Bottle_Bottle_LOD0": {
+          "local_id": "6483412659960867708",
+          "vertices": 112,
+          "tris": 132,
+          "min": [
+            -0.295,
+            0.014,
+            -0.103
+          ],
+          "max": [
+            0.374,
+            0.235,
+            0.101
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Debris_Bottle_Label_LOD0": {
+          "local_id": "-3089998133841554485",
+          "vertices": 48,
+          "tris": 28,
+          "min": [
+            -0.098,
+            0.198,
+            -0.064
+          ],
+          "max": [
+            0.018,
+            0.222,
+            0.064
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Debris_Branch": {
+      "guid": "9e1051d74bd6aaf408b63da86d5f18c1",
+      "prefab": "d5cf3c78be141674fb6bbba004b8ef5a",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Debris_Branch_Prop_LOD0": {
+          "local_id": "-1743564989433984775",
+          "vertices": 112,
+          "tris": 116,
+          "min": [
+            -0.601,
+            -0.011,
+            -0.432
+          ],
+          "max": [
+            0.559,
+            0.309,
+            0.223
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Debris_Can": {
+      "guid": "ed90223f409628842858c6cf856af2af",
+      "prefab": "4c48eae6b40462645a596969c1a13ecb",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Debris_Can_Prop_LOD0": {
+          "local_id": "1351105813960416958",
+          "vertices": 106,
+          "tris": 112,
+          "min": [
+            -0.188,
+            0.003,
+            -0.107
+          ],
+          "max": [
+            0.195,
+            0.221,
+            0.114
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Debris_Driftwood": {
+      "guid": "444444eb5bf7f1848a349dd3d61912a4",
+      "prefab": "90cc2c7151695f943b44e76e79e986cd",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Debris_Driftwood_Prop_LOD0": {
+          "local_id": "9161850973997249651",
+          "vertices": 107,
+          "tris": 120,
+          "min": [
+            -0.812,
+            0.005,
+            -0.251
+          ],
+          "max": [
+            0.668,
+            0.398,
+            0.447
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Debris_Silt": {
+      "guid": "3b480611e9b69ce47a4fe08890fd3424",
+      "prefab": "2215d000bf90b2d4e8763911af1bc0da",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Debris_Silt_Prop_LOD0": {
+          "local_id": "-6704280902314268703",
+          "vertices": 396,
+          "tris": 212,
+          "min": [
+            -0.97,
+            -0.02,
+            -0.673
+          ],
+          "max": [
+            1.104,
+            0.38,
+            0.773
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Debris_Twine": {
+      "guid": "9aeede5e8baf46941b9936836d7c2d62",
+      "prefab": "5650abcf0d9fa344ea05cb7ec0931dd6",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Debris_Twine_Prop_LOD0": {
+          "local_id": "9049937660315560857",
+          "vertices": 248,
+          "tris": 376,
+          "min": [
+            -0.6,
+            0.007,
+            -0.187
+          ],
+          "max": [
+            0.259,
+            0.14,
+            0.277
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Debris_Wrapper": {
+      "guid": "6937cba2785cdad4e9adc8e60953fc73",
+      "prefab": "7350f121c05b3dd43a1d9a21c585a0ad",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_Debris_Wrapper_Prop_LOD0": {
+          "local_id": "-101561039328555765",
+          "vertices": 72,
+          "tris": 40,
+          "min": [
+            -0.31,
+            0.007,
+            -0.24
+          ],
+          "max": [
+            0.31,
+            0.18,
+            0.19
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Pier_Corner": {
+      "guid": "d8b1646049de47f4e8ed74149a376680",
+      "prefab": "061076a34b8514d4c9595f2f318932df",
+      "colliders": 2,
+      "meshes": {
+        "RT_Coast_Pier_Corner_Timber_LOD0": {
+          "local_id": "-4829526975565618225",
+          "vertices": 2592,
+          "tris": 1512,
+          "min": [
+            -1.223,
+            -1.274,
+            -0.041
+          ],
+          "max": [
+            2.752,
+            0.086,
+            2.418
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Pier_End": {
+      "guid": "8025703d5b556b5479d6ae4accefc669",
+      "prefab": "a31f0522f69a1fc40b0ee05f4a2901c0",
+      "colliders": 1,
+      "meshes": {
+        "RT_Coast_Pier_End_Timber_LOD0": {
+          "local_id": "6145101684596081006",
+          "vertices": 1680,
+          "tris": 980,
+          "min": [
+            -1.427,
+            -1.274,
+            0.014
+          ],
+          "max": [
+            1.426,
+            0.54,
+            2.26
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Pier_Straight": {
+      "guid": "1013a3c0b1fdd294fbd92c99cc8e4386",
+      "prefab": "41c7820d603cd41498374c88b91fccb8",
+      "colliders": 1,
+      "meshes": {
+        "RT_Coast_Pier_Straight_Timber_LOD0": {
+          "local_id": "-5294117318563302734",
+          "vertices": 1392,
+          "tris": 812,
+          "min": [
+            -1.223,
+            -1.274,
+            0.014
+          ],
+          "max": [
+            1.241,
+            0.012,
+            2.592
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_River_Bench": {
+      "guid": "ba6b3cd2c1df70846a738cceb0254d1a",
+      "prefab": "4dd45363c6b8ffc4c872851c551b792d",
+      "colliders": 1,
+      "meshes": {
+        "RT_Coast_River_Bench_Stone_LOD0": {
+          "local_id": "-6673416364585080183",
+          "vertices": 792,
+          "tris": 424,
+          "min": [
+            -1.86,
+            -0.05,
+            -0.845
+          ],
+          "max": [
+            2.118,
+            0.863,
+            0.955
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_River_Bench_Stone_LOD1": {
+          "local_id": "723835600807678412",
+          "vertices": 240,
+          "tris": 132,
+          "min": [
+            -1.729,
+            -0.05,
+            -0.848
+          ],
+          "max": [
+            2.101,
+            0.723,
+            0.881
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_River_Cairn": {
+      "guid": "35519eed7d5227d44b5259fe948bb4ba",
+      "prefab": "dd360fa49b509c24e9df8c8d6e0f4ce8",
+      "colliders": 1,
+      "meshes": {
+        "RT_Coast_River_Cairn_Stone_LOD0": {
+          "local_id": "-4070269983033238046",
+          "vertices": 659,
+          "tris": 324,
+          "min": [
+            -1.113,
+            -0.05,
+            -0.836
+          ],
+          "max": [
+            1.256,
+            1.83,
+            1.313
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_River_Cairn_Stone_LOD1": {
+          "local_id": "6587772959462279472",
+          "vertices": 192,
+          "tris": 92,
+          "min": [
+            -1.068,
+            -0.05,
+            -0.825
+          ],
+          "max": [
+            1.246,
+            1.554,
+            1.269
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_River_Split": {
+      "guid": "6c248d51aef30f84085f3622e335a1af",
+      "prefab": "21a32ef03c9a68b46a9e3c78b8621ee6",
+      "colliders": 1,
+      "meshes": {
+        "RT_Coast_River_Split_Stone_LOD0": {
+          "local_id": "-6200893198083461314",
+          "vertices": 594,
+          "tris": 318,
+          "min": [
+            -1.533,
+            -0.05,
+            -0.889
+          ],
+          "max": [
+            1.731,
+            1.305,
+            1.115
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_River_Split_Stone_LOD1": {
+          "local_id": "6386318699664412685",
+          "vertices": 160,
+          "tris": 88,
+          "min": [
+            -1.451,
+            -0.05,
+            -0.876
+          ],
+          "max": [
+            1.718,
+            1.101,
+            1.02
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Shore_Round": {
+      "guid": "706935a507853354d9a366ceff484a92",
+      "prefab": "9a50c194baad50c4f9ab6c59b0f620df",
+      "colliders": 1,
+      "meshes": {
+        "RT_Coast_Shore_Round_Stone_LOD0": {
+          "local_id": "275622757963242683",
+          "vertices": 594,
+          "tris": 318,
+          "min": [
+            -1.156,
+            -0.05,
+            -1.007
+          ],
+          "max": [
+            1.156,
+            0.971,
+            1.196
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Shore_Round_Stone_LOD1": {
+          "local_id": "4135650259535717438",
+          "vertices": 160,
+          "tris": 88,
+          "min": [
+            -1.138,
+            -0.05,
+            -0.984
+          ],
+          "max": [
+            1.133,
+            0.805,
+            1.1
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Shore_Slab": {
+      "guid": "54ad013f532ed1840822ca5c2051190e",
+      "prefab": "4be40103e844c6345a8b69a5f3244064",
+      "colliders": 1,
+      "meshes": {
+        "RT_Coast_Shore_Slab_Stone_LOD0": {
+          "local_id": "7446477641122427758",
+          "vertices": 594,
+          "tris": 318,
+          "min": [
+            -2.01,
+            -0.05,
+            -0.794
+          ],
+          "max": [
+            2.295,
+            0.72,
+            0.894
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Shore_Slab_Stone_LOD1": {
+          "local_id": "4454467828214515172",
+          "vertices": 160,
+          "tris": 88,
+          "min": [
+            -1.864,
+            -0.05,
+            -0.773
+          ],
+          "max": [
+            2.278,
+            0.605,
+            0.827
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Shore_Stack": {
+      "guid": "e1e5d3380763bf04899b2f5c19ec5239",
+      "prefab": "b8b1d6b9aa051c746ad8a64429f9b6fb",
+      "colliders": 1,
+      "meshes": {
+        "RT_Coast_Shore_Stack_Stone_LOD0": {
+          "local_id": "5561646631409730316",
+          "vertices": 594,
+          "tris": 318,
+          "min": [
+            -1.296,
+            -0.05,
+            -1.07
+          ],
+          "max": [
+            1.422,
+            1.852,
+            1.25
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        },
+        "RT_Coast_Shore_Stack_Stone_LOD1": {
+          "local_id": "-7647424644812108665",
+          "vertices": 160,
+          "tris": 88,
+          "min": [
+            -1.287,
+            -0.05,
+            -1.014
+          ],
+          "max": [
+            1.411,
+            1.544,
+            1.148
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_TidalBank": {
+      "guid": "ba7f3b72d340b2b479e7a22673df1cb5",
+      "prefab": "57ab83f208d435d4aa792bc7d8746f41",
+      "colliders": 0,
+      "meshes": {
+        "RT_Coast_TidalBank_Bank_LOD0": {
+          "local_id": "-700774759277296548",
+          "vertices": 2970,
+          "tris": 1590,
+          "min": [
+            -2.403,
+            -0.095,
+            -1.359
+          ],
+          "max": [
+            2.132,
+            0.224,
+            1.501
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Titian_Bend": {
+      "guid": "1673f0c8364a7534da2534b4484bafa4",
+      "prefab": "e7f6717fb376c4c48a99ba2c57143443",
+      "colliders": 3,
+      "meshes": {
+        "RT_Coast_Titian_Bend_Timber_LOD0": {
+          "local_id": "-5366326252402636555",
+          "vertices": 2688,
+          "tris": 1568,
+          "min": [
+            -0.963,
+            -1.274,
+            -0.041
+          ],
+          "max": [
+            2.154,
+            0.759,
+            1.898
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Titian_Straight": {
+      "guid": "72e8f6b9e1bb6bd48bddcb4283ff6fa2",
+      "prefab": "243efb5dd44be3a4ea91038dcf15b059",
+      "colliders": 3,
+      "meshes": {
+        "RT_Coast_Titian_Straight_Timber_LOD0": {
+          "local_id": "5966640523463994305",
+          "vertices": 1728,
+          "tris": 1008,
+          "min": [
+            -0.963,
+            -1.274,
+            0.014
+          ],
+          "max": [
+            0.981,
+            0.759,
+            2.172
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    },
+    "RT_Coast_Titian_Transition": {
+      "guid": "d4f949dfdc3f66c40b7ced2d6d971792",
+      "prefab": "be31170831d06b74f99c9825c98a5240",
+      "colliders": 3,
+      "meshes": {
+        "RT_Coast_Titian_Transition_Timber_LOD0": {
+          "local_id": "-38553686073993553",
+          "vertices": 1776,
+          "tris": 1036,
+          "min": [
+            -0.963,
+            -1.274,
+            0.014
+          ],
+          "max": [
+            0.981,
+            0.759,
+            2.247
+          ],
+          "material": "RT_Coast_URP",
+          "uv0": true,
+          "normals": true
+        }
+      }
+    }
+  }
+}

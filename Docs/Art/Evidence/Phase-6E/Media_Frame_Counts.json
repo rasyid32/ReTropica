@@ -1,0 +1,19 @@
+{
+  "Blender_Child_Playing": 35,
+  "Blender_Player_Scan": 17,
+  "Blender_Player_Walk": 8,
+  "Blender_Villager_SitDown": 14,
+  "Blender_Worker_Hammering": 16,
+  "Blender_Worker_PickingDebris": 27,
+  "Blender_Worker_Raking": 23,
+  "Unity_Child_Run": 20,
+  "Unity_Children_Playing": 40,
+  "Unity_Player_Scan": 24,
+  "Unity_Player_Walk": 22,
+  "Unity_Villager_Sitting": 40,
+  "Unity_Villager_StandUp": 27,
+  "Unity_Worker_Carry": 22,
+  "Unity_Worker_Hammering": 26,
+  "Unity_Worker_PickingDebris": 33,
+  "Unity_Worker_Raking": 28
+}

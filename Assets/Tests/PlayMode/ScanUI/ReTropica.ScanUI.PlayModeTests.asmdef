@@ -1,0 +1,6 @@
+{
+    "name": "ReTropica.ScanUI.PlayModeTests",
+    "rootNamespace": "ReTropica.Tests",
+    "references": ["ReTropica.ScanUI", "ReTropica.Scan", "ReTropica.Diagnosis", "ReTropica.Player", "ReTropica.Camera", "Unity.InputSystem", "UnityEngine.UI"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

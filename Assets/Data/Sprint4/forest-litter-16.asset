@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c540aac677fe17b4387ef8dbb1462633, type: 3}
+  m_Name: forest-litter-16
+  m_EditorClassIdentifier: ReTropica.Diagnosis::ReTropica.Diagnosis.DiagnosisProfile
+  environmentCategory: Lantai hutan tropis
+  entries:
+  - severity: 0
+    statusLabel: Lingkungan sehat
+    assessment: Lantai hutan bersih dan penutup tanah terlihat utuh.
+    impact: Kondisi setempat mendukung habitat hutan.
+    recommendation: Tidak diperlukan restorasi.
+  - severity: 1
+    statusLabel: Kerusakan ringan
+    assessment: Beberapa bungkus tertinggal di tepi jalur.
+    impact: Sampah mengganggu tumbuhan rendah dan satwa kecil.
+    recommendation: Warga memungut sampah dan membersihkan sela tumbuhan.
+  - severity: 2
+    statusLabel: Kerusakan sedang
+    assessment: Sampah menyebar di antara tumbuhan rendah.
+    impact: Sampah mengganggu tumbuhan rendah dan satwa kecil.
+    recommendation: Warga memungut sampah dan membersihkan sela tumbuhan.
+  - severity: 3
+    statusLabel: Kerusakan parah
+    assessment: Sampah menumpuk dan mulai mencemari permukaan tanah.
+    impact: Sampah mengganggu tumbuhan rendah dan satwa kecil.
+    recommendation: Warga memungut sampah dan membersihkan sela tumbuhan.

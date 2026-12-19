@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c540aac677fe17b4387ef8dbb1462633, type: 3}
+  m_Name: Island_Mangrove
+  m_EditorClassIdentifier: ReTropica.Diagnosis::ReTropica.Diagnosis.DiagnosisProfile
+  environmentCategory: Habitat mangrove
+  entries:
+  - severity: 0
+    statusLabel: Lokasi telah direstorasi
+    assessment: Sampah hanyut telah dibersihkan dan alur pasang kembali terbuka.
+    impact: Air dapat kembali melewati akar mangrove di area kerja.
+    recommendation: Tidak diperlukan restorasi.
+  - severity: 3
+    statusLabel: 
+    assessment: Sampah hanyut menyumbat alur pasang.
+    impact: Pertukaran air di kawasan mangrove terganggu.
+    recommendation: Warga bergotong royong membersihkan sampah dan membuka kembali
+      alur pasang.
+  - severity: 1
+    statusLabel: 
+    assessment: Beberapa sampah menumpuk di antara akar tunjang.
+    impact: Gangguan dapat bertambah jika dibiarkan.
+    recommendation: Konfirmasi Repair agar warga dapat bekerja.
+  - severity: 2
+    statusLabel: 
+    assessment: Sampah melilit akar dan mempersempit alur pasang.
+    impact: Gangguan dapat bertambah jika dibiarkan.
+    recommendation: Konfirmasi Repair agar warga dapat bekerja.

@@ -1,0 +1,253 @@
+if(!EditorApplication.isPlaying||UnityEngine.SceneManagement.SceneManager.GetActiveScene().name!="Coastal_Showcase")
+ throw new Exception("Play the saved Coastal Showcase first.");
+var gameView=EditorWindow.GetWindow(typeof(EditorWindow).Assembly.GetType("UnityEditor.GameView"));
+gameView.Show();gameView.Focus();
+var folder=System.IO.Path.GetFullPath("Library/ReTropicaPhase6C/showcase_release");
+if(System.IO.Directory.Exists(folder))throw new Exception("Output directory already exists.");
+System.IO.Directory.CreateDirectory(System.IO.Path.Combine(folder,"frames"));
+var log=new System.Text.StringBuilder();
+var fmt=System.Globalization.CultureInfo.InvariantCulture;
+var route=GameObject.Find("Coastal Viewpoints").transform;
+var forest=GameObject.Find("Coastal Flora and Stone");
+var buildings=GameObject.Find("Coastal Infrastructure");
+var props=GameObject.Find("Coastal Small Props");
+var player=UnityEngine.Object.FindFirstObjectByType<ReTropica.Player.PlayerMovement>();
+var capsule=player.GetComponent<CharacterController>();
+var houses=GameObject.Find("Coastal Houses");var water=GameObject.Find("Coastal Water");
+var cam=Camera.main;
+var follow=cam.GetComponent<ReTropica.Cameras.FixedAngleCameraFollow>();
+var pad=UnityEngine.InputSystem.InputSystem.AddDevice<UnityEngine.InputSystem.Gamepad>("Coastal QA pad");
+var previousBackground=Application.runInBackground;var previousSync=QualitySettings.vSyncCount;var previousRate=Application.targetFrameRate;
+Application.runInBackground=true;QualitySettings.vSyncCount=0;Application.targetFrameRate=-1;
+var pipeline=UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline;
+var shadow=pipeline.GetType().GetProperty("shadowDistance");
+log.AppendLine("DEVICE | "+SystemInfo.processorType+" | "+SystemInfo.graphicsDeviceName+" | "+SystemInfo.graphicsDeviceType+" | shadow="+shadow.GetValue(pipeline,null)+" | SRP Batcher="+UnityEngine.Rendering.GraphicsSettings.useScriptableRenderPipelineBatching);
+log.AppendLine("SCENE | architecture="+buildings.transform.childCount+" | props="+props.transform.childCount+" | vegetation="+forest.transform.childCount+" | FOV="+cam.fieldOfView);
+var stages=new List<Tuple<string,Func<bool>>>();
+Action<string,Func<bool>> add=(name,action)=>stages.Add(Tuple.Create(name,action));
+var next=Time.unscaledTime+.58f;
+var step=0;var clip=0;var walk=0f;var last=player.transform.position;var framesAt=0f;var lastFrame=-1;
+var start=Time.unscaledTime;
+var hint=cam.transform.rotation;
+var anchor=route.GetChild(5).position;
+GameObject isolated=null,stress=null;
+Action<Vector2> input=stick=>{
+ var state=new UnityEngine.InputSystem.LowLevel.GamepadState();state.leftStick=stick;
+ UnityEngine.InputSystem.InputSystem.QueueStateEvent(pad,state);
+};
+Action<Vector3> reset=at=>{
+ input(Vector2.zero);
+ player.enabled=false;capsule.enabled=false;player.transform.position=at;capsule.enabled=true;
+ player.enabled=true;Physics.SyncTransforms();follow.SnapToTarget();
+};
+Action<string> shot=name=>{
+ if(Screen.width!=1920||Screen.height!=1080)throw new Exception("Game View must be 1920x1080. Got "+Screen.width+"x"+Screen.height);
+ ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(folder,name+".png"));
+ log.AppendLine("SHOT | "+name+" | 1920x1080 | player="+player.transform.position.ToString("F3")+" | camera="+cam.transform.position.ToString("F3"));
+};
+Func<Vector3,Vector2> steer=destination=>{
+ var delta=destination-player.transform.position;
+ var right=Vector3.ProjectOnPlane(cam.transform.right,Vector3.up).normalized;
+ var forward=Vector3.ProjectOnPlane(cam.transform.forward,Vector3.up).normalized;
+ return new Vector2(Vector3.Dot(delta,right),Vector3.Dot(delta,forward));
+};
+for(int i=0;i<route.childCount;i++){
+ var marker=route.GetChild(i);
+ var destination=marker.position;
+ var number=i+1;
+ add("Walk "+marker.name,()=>{
+  var dir=steer(destination);
+  if(dir.magnitude<.25f){input(Vector2.zero);return true;}
+  if(Time.unscaledTime-next>16f)throw new Exception("Cannot reach "+marker.name+" at "+player.transform.position+" aimed "+destination);
+  input(Vector2.ClampMagnitude(dir/.8f,1));
+  walk+=Vector3.Distance(last,player.transform.position);last=player.transform.position;
+  if(Time.unscaledTime>=framesAt) {
+   ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(folder,"frames","Walk_"+(clip++).ToString("D4")+".png"));
+   framesAt=Time.unscaledTime+.27f;
+  }
+  return false;
+ });
+ add("Capture "+marker.name,()=>{
+  if(Time.unscaledTime-next<.69f)return false;
+  if(number!=4)shot("Unity_"+number.ToString("D2")+"_"+marker.name);
+  log.AppendLine("MOVE | "+marker.name+" | grounded="+player.IsGrounded+" | distance="+walk.ToString("F2",fmt));
+  if(!player.IsGrounded)throw new Exception("Not grounded at "+marker.name);
+  last=player.transform.position;return true;
+ });
+}
+
+add("Verify no walkable water surface",()=>{
+ if(water.GetComponentsInChildren<Collider>(true).Length!=0)throw new Exception("Water unexpectedly has a collider");
+ var center=route.TransformPoint(new Vector3(1.75f,1.47f,1.2f));
+ RaycastHit hit;bool support=Physics.Raycast(center,Vector3.down,out hit,1.65f);
+ if(support)throw new Exception("Wading above water because "+hit.collider.name);
+ log.AppendLine("WATER | surface colliders=0 | open reach downward contact=False");
+ return true;
+});
+var firstTitian=buildings.transform.Cast<Transform>().First(t=>t.name=="RT_Coast_Titian_Straight");
+var titianEnd=firstTitian.TransformPoint(new Vector3(0,.04f,3.2f));
+add("Set approach to east boardwalk",()=>{reset(firstTitian.TransformPoint(new Vector3(0,.04f,.32f)));return true;});
+add("Traverse supported boardwalk",()=>{
+ var dir=steer(titianEnd);
+ if(dir.magnitude<.23f){input(Vector2.zero);return true;}
+ if(Time.unscaledTime-next>12f)throw new Exception("Boardwalk walk test blocked at "+player.transform.position);
+ input(Vector2.ClampMagnitude(dir/.62f,1));return false;
+});
+add("Record boardwalk footing",()=>{
+ if(Time.unscaledTime-next<.63f)return false;
+ RaycastHit hit;
+ bool deck=Physics.Raycast(player.transform.position+Vector3.up*.42f,Vector3.down,out hit,.95f) && hit.collider.name.Contains("Walkable planked deck");
+ if(!deck||!player.IsGrounded)throw new Exception("Boardwalk supporting collision missing");
+ log.AppendLine("BOARDWALK | planked deck collider | grounded=True");
+ shot("Unity_Titian_Walk");return true;
+});
+var rock=forest.GetComponentsInChildren<BoxCollider>().First(c=>c.GetComponentInParent<LODGroup>().name=="RT_Coast_River_Split");
+var rockCenter=rock.bounds.center;
+add("Set up player-rock contact",()=>{
+ var at=rockCenter-route.right*2.43f;
+ RaycastHit ground;
+ if(!Physics.Raycast(at+Vector3.up*4,Vector3.down,out ground,9,1<<0))throw new Exception("Could not find land next to first rock");
+ at.y=ground.point.y+.045f;reset(at);return true;
+});
+add("Move player into rock",()=>{
+ var direction=steer(rockCenter).normalized;
+ if(Time.unscaledTime-next<1.58f){input(direction*.91f);return false;}
+ input(Vector2.zero);
+ var point=player.transform.position+Vector3.up*.41f;
+ var near=rock.ClosestPoint(point);
+ float horizontal=Vector3.ProjectOnPlane(point-near,Vector3.up).magnitude;
+ if(horizontal<.18f||horizontal>.81f)throw new Exception("Unexpected rock-body clearance "+horizontal+"m");
+ log.AppendLine("ROCK | wall input stopped | horizontal clearance="+horizontal.ToString("F3",fmt)+"m | scan layer="+LayerMask.LayerToName(rock.gameObject.layer));
+ return true;
+});
+var ocean=water.GetComponentsInChildren<MeshRenderer>();
+var originalWater=ocean.Select(m=>m.sharedMaterial).ToArray();
+Material flat=null;
+var times=new List<double>();var cpuTimes=new List<double>();var gpuTimes=new List<double>();var calls=new List<long>();var triangles=new List<long>();var sets=new List<long>();
+var timing=new FrameTiming[1];int sampleCount=0,warm=0;
+var draw=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Render,"Draw Calls Count",32);
+var tris=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Render,"Triangles Count",32);
+var passes=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Render,"SetPass Calls Count",32);
+var cpu=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Internal,"Main Thread",32);
+Func<string,long> stats=n=>{
+ var p=typeof(UnityStats).GetProperty(n,System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.NonPublic);
+ return p!=null?Convert.ToInt64(p.GetValue(null,null)):0;
+};
+Func<List<double>,string> mean=v=>v.Count>0?v.Average().ToString("F3",fmt):"NA";
+Action clearSamples=()=>{times.Clear();cpuTimes.Clear();gpuTimes.Clear();calls.Clear();triangles.Clear();sets.Clear();sampleCount=0;warm=0;};
+Action<Vector3,float> cameraAt=(point,distance)=>{cam.transform.rotation=hint;cam.transform.position=point-hint*Vector3.forward*distance;};
+Func<string,int,int,int,bool> sample=(label,buildCount,propCount,plantCount)=>{
+ FrameTimingManager.CaptureFrameTimings();
+ if(warm++<32)return false;
+ if(sampleCount<100) {
+  times.Add(Time.unscaledDeltaTime*1000);
+  if(cpu.Valid&&cpu.LastValue>0)cpuTimes.Add(cpu.LastValue/1e6);
+  if(FrameTimingManager.GetLatestTimings(1,timing)>0&&timing[0].gpuFrameTime>0)gpuTimes.Add(timing[0].gpuFrameTime);
+  calls.Add(draw.Valid&&draw.LastValue>0?draw.LastValue:stats("drawCalls"));
+  triangles.Add(tris.Valid&&tris.LastValue>0?tris.LastValue:stats("triangles"));
+  sets.Add(passes.Valid&&passes.LastValue>0?passes.LastValue:stats("setPassCalls"));
+  sampleCount++;return false;
+ }
+ var p95=times.OrderBy(t=>t).ElementAt(94);
+ log.AppendLine(string.Format(fmt,"PROFILE | {0} | b={1} | p={2} | v={3} | samples=100 | frameMS={4} | p95MS={5:F3} | cpuMS={6} | gpuMS={7} | draws={8:F1} | tris={9:F0} | setPass={10:F1} | fps={11:F1}",label,buildCount,propCount,plantCount,mean(times),p95,mean(cpuTimes),mean(gpuTimes),calls.Average(),triangles.Average(),sets.Average(),1000/times.Average()));
+ shot("Unity_Profile_"+label);return true;
+};
+add("Profile actual village",()=>{
+ follow.enabled=false;player.gameObject.SetActive(false);
+ cameraAt(anchor+Vector3.up*.75f,18.5f);clearSamples();return true;
+});
+add("Sample actual coast",()=>sample("Showcase",buildings.transform.childCount+houses.transform.childCount,props.transform.childCount,forest.transform.childCount));
+add("Replace water only with flat opaque URP",()=>{
+ flat=new Material(Shader.Find("Universal Render Pipeline/Unlit"));
+ flat.SetColor("_BaseColor",new Color(.18f,.55f,.51f));
+ foreach(var r in ocean)r.sharedMaterial=flat;
+ clearSamples();return true;
+});
+add("Sample flat water control",()=>sample("FlatWater",buildings.transform.childCount+houses.transform.childCount,props.transform.childCount,forest.transform.childCount));
+add("Restore animated water",()=>{
+ for(int i=0;i<ocean.Length;i++)ocean[i].sharedMaterial=originalWater[i];
+ return true;
+});
+add("Isolate Balai for camera LOD",()=>{
+ buildings.SetActive(false);props.SetActive(false);forest.SetActive(false);houses.SetActive(false);
+ var a=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bakau_Arches.prefab");
+ isolated=UnityEngine.Object.Instantiate(a,anchor,route.rotation);
+ cameraAt(anchor+Vector3.up*2.34f,14.1f);return true;
+});
+Action<string> lod=label=>{
+ var renderers=isolated.GetComponentsInChildren<MeshRenderer>();
+ log.AppendLine("LOD | "+label+" | bias="+QualitySettings.lodBias.ToString("F2",fmt)+" | distance="+Vector3.Distance(cam.transform.position,anchor+Vector3.up*2.34f).ToString("F2",fmt)+" | renderers="+string.Join(",",renderers.Where(r=>r.isVisible).Select(r=>r.name).ToArray()));
+ if(!renderers.Any(r=>r.isVisible&&r.name.EndsWith(label=="Near"?"LOD0":"LOD1")))
+  throw new Exception("Wrong camera-selected LOD at "+label);
+ shot("Unity_LOD_"+label);
+};
+add("Observe natural LOD0",()=>{if(Time.unscaledTime-next<.55f)return false;lod("Near");return true;});
+add("Move to far LOD",()=>{cameraAt(anchor+Vector3.up*2.34f,68f);return true;});
+add("Observe natural LOD1",()=>{if(Time.unscaledTime-next<.55f)return false;lod("Far");return true;});
+var samples=buildings.transform.Cast<Transform>().Where(x=>!x.name.Contains("Bridge_Damaged")).ToArray();
+var foliageNames=new[]{"Bakau_Arches","River_Split","Bakau_Muara","Shore_Round","Bakau_Rakit","River_Cairn","Shore_Slab","River_Bench","Shore_Stack","Debris_Driftwood"};
+var foliageAssets=foliageNames.Select(n=>AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Coastal/Phase-6C/RT_Coast_"+n+".prefab")).ToArray();
+foreach(int number in new[]{50,100,250}) {
+ int count=number;int countBuild=count==50?4:count==100?8:11;int countVeg=count-countBuild;
+ add("Prepare stress "+count,()=>{
+  if(isolated!=null)isolated.SetActive(false);
+  if(stress!=null){stress.SetActive(false);UnityEngine.Object.Destroy(stress);}
+  stress=new GameObject("Village stress "+count);
+  for(int i=0;i<countBuild;i++){
+   var sampleX=samples[i];
+   var a=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Coastal/Phase-6C/"+sampleX.name+".prefab");
+   UnityEngine.Object.Instantiate(a,sampleX.position,sampleX.rotation,stress.transform);
+  }
+  for(int i=0;i<countVeg;i++){
+   int k=i*107%257;
+   float x=-14+28*((k%19+.29f*Mathf.Sin(i*1.4f))/18f);
+   float z=-10+21*((k/19+.31f*Mathf.Cos(i*2.3f))/13f);
+   var pos=anchor+route.right*x+route.forward*z;
+   RaycastHit hit;
+   if(Physics.Raycast(pos+Vector3.up*8,Vector3.down,out hit,20,1<<0,QueryTriggerInteraction.Ignore))pos=hit.point;
+   var a=foliageAssets[i%foliageAssets.Length];
+   var go=UnityEngine.Object.Instantiate(a,pos,Quaternion.Euler(0,i*137.51f,0),stress.transform);
+   go.transform.localScale*=.55f+.37f*(.5f+.5f*Mathf.Sin(i*.88f));
+  }
+  cameraAt(anchor+Vector3.up*.75f,18.5f);clearSamples();return true;
+ });
+ add("Sample stress "+count,()=>sample(count.ToString(fmt),countBuild,0,countVeg));
+}
+Action cleanup=()=>{
+ input(Vector2.zero);if(pad.added)UnityEngine.InputSystem.InputSystem.RemoveDevice(pad);
+ if(stress!=null)UnityEngine.Object.Destroy(stress);
+ if(isolated!=null)UnityEngine.Object.Destroy(isolated);
+ for(int i=0;i<ocean.Length;i++)ocean[i].sharedMaterial=originalWater[i];
+ if(flat!=null)UnityEngine.Object.Destroy(flat);
+ 
+ foreach(var o in new[]{forest,buildings,props,houses,player.gameObject})o.SetActive(true);
+ follow.enabled=true;follow.SnapToTarget();
+ draw.Dispose();tris.Dispose();passes.Dispose();cpu.Dispose();
+ Application.runInBackground=previousBackground;QualitySettings.vSyncCount=previousSync;Application.targetFrameRate=previousRate;
+};
+EditorApplication.CallbackFunction tick=null;
+tick=()=>{
+ if(!EditorApplication.isPlaying){EditorApplication.update-=tick;return;}
+ if(Time.frameCount==lastFrame||Time.unscaledTime<next)return;
+ lastFrame=Time.frameCount;
+ try{
+  if(Time.unscaledTime-start>155f)throw new Exception("Deadline at stage "+step);
+  if(step==stages.Count){
+   EditorApplication.update-=tick;cleanup();
+   log.AppendLine("WALK | distance="+walk.ToString("F2",fmt)+"m | clip frames="+clip);
+   System.IO.File.WriteAllText(System.IO.Path.Combine(folder,"validation.txt"),log.ToString());
+   return;
+  }
+  if(stages[step].Item2()){
+   log.AppendLine("STEP | "+stages[step].Item1+" | "+(Time.unscaledTime-start).ToString("F3",fmt));
+   step++;next=Time.unscaledTime+.065f;
+  }
+ }catch(Exception e){
+  EditorApplication.update-=tick;cleanup();
+  System.IO.File.WriteAllText(System.IO.Path.Combine(folder,"error.txt"),e+Environment.NewLine+log);
+ }
+};
+EditorApplication.update+=tick;
+return "Native coastal route, water collision, boardwalk, LOD and density profiles scheduled";
+
+

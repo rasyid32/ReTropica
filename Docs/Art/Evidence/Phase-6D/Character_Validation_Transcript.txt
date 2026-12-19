@@ -1,0 +1,238 @@
+DEVICE | AMD Ryzen 5 5600H with Radeon Graphics  | AMD Radeon(TM) Graphics | Direct3D11 | shadow=50 | SRP Batcher=True
+PREFABS | cast=11 | worker NavMeshAgent radius=0.31 height=1.5 Tool Anchor=(0.375, 0.650, 0.170) | Player CharacterController height=1.45 radius=0.28
+ANCHORS | Camera Follow Anchor (0.000, 0.650, 0.000) | Scanner Anchor (0.270, 0.730, 0.220) | scanner attached=True
+CAMERA | FOV=34.00 | pitch=47.00 | yaw=32.00 | visualY=9.06% | player center=(0.5000, 0.4440, 17.8350)
+SHOT | Gameplay_Production | 1920x1080
+SHOT | Gameplay_Placeholder | 1920x1080
+MOVEMENT | displacement=1.772m | grounded=True | camera target retained=True
+SHOT | Gameplay_Movement | 1920x1080
+PROFILE | A_environment | actors=0 | framed=0 | meshes=0 | uniqueMeshes=0 | materials=0 | textureBytes=0 | frameMS=10.436 | p95MS=12.184 | cpuMS=10.403 | gpuMS=9.345 | draws=287.0 | tris=402428 | setPass=25.0 | fps=95.8
+PROFILE CAMERA | (-6.64358, 14.21530, -10.63195) | (47.00000, 32.00000, 0.00000) | environment=74
+SHOT | Profile_A_environment | 1920x1080
+PROFILE | B_five | actors=5 | framed=5 | meshes=17 | uniqueMeshes=17 | materials=2 | textureBytes=2797152 | frameMS=10.683 | p95MS=11.984 | cpuMS=10.652 | gpuMS=9.663 | draws=368.0 | tris=507292 | setPass=25.0 | fps=93.6
+PROFILE CAMERA | (-6.64358, 14.21530, -10.63195) | (47.00000, 32.00000, 0.00000) | environment=74
+SHOT | Profile_B_five | 1920x1080
+PROFILE | C_eleven | actors=11 | framed=11 | meshes=35 | uniqueMeshes=35 | materials=2 | textureBytes=2797152 | frameMS=12.162 | p95MS=15.181 | cpuMS=12.123 | gpuMS=10.486 | draws=456.0 | tris=619378 | setPass=25.0 | fps=82.2
+PROFILE CAMERA | (-6.64358, 14.21530, -10.63195) | (47.00000, 32.00000, 0.00000) | environment=74
+SHOT | Profile_C_eleven | 1920x1080
+PROFILE | D_visible11 | actors=11 | framed=11 | meshes=35 | uniqueMeshes=35 | materials=2 | textureBytes=2797152 | frameMS=11.651 | p95MS=13.596 | cpuMS=11.590 | gpuMS=10.677 | draws=458.0 | tris=620622 | setPass=25.0 | fps=85.8
+PROFILE CAMERA | (-6.64358, 14.21530, -10.63195) | (47.00000, 32.00000, 0.00000) | environment=74
+SHOT | Profile_D_visible11 | 1920x1080
+SHOT | Studio_Front | 1920x1080
+SHOT | Studio_Three_Quarter | 1920x1080
+SHOT | Studio_Side | 1920x1080
+SHOT | Studio_Back | 1920x1080
+SHOT | Studio_Player_Close | 1920x1080
+SHOT | Studio_Equipment | 1920x1080
+
+GRIP PREVIEW
+AI_Scanner | Studio Player | grip aligned to Anchor_Hand_R | gap=0.0000m | Neutral Pose
+Hammer | Studio Worker01 | grip aligned to Anchor_Hand_R | gap=0.0000m | Neutral Pose
+Rake | Studio Worker02 | grip aligned to Anchor_Hand_R | gap=0.0000m | Neutral Pose
+Litter_Grabber | Studio Worker03 | grip aligned to Anchor_Hand_R | gap=0.0000m | Neutral Pose
+
+REGRESSION
+{"total": 79, "passed": 79, "failed": 0, "skipped": 0}
+{'duration': 348.133402, 'job': '673ae1c7971442e993a33bb7843eef18'}
+UNITY CONSOLE
+1 errors or warnings
+<b><color=#cc7a00>MCP-FOR-UNITY</color></b>: [WebSocket] Unexpected receive error: WebSocket is not initialised
+
+SOURCE CHECK
+C:\gamedev\ReTropica\ArtSource\Blender\Characters\Phase-6D\ReTropica_Characters_6D.blend
+f1b993ae6ca486ea55faecb750d3939e95e155d44d98289f83e975e1fd49d99d
+
+BASELINE MATCH | 1564 files
+
+PRODUCTION FILES
+Assets/Materials/Characters/Phase-6D/RT_CharacterAtlas_URP.mat
+Assets/Materials/Characters/Phase-6D/RT_CharacterAtlas_URP.mat.meta
+Assets/Materials/Characters/Phase-6D/RT_CharacterStudioFloor.mat
+Assets/Materials/Characters/Phase-6D/RT_CharacterStudioFloor.mat.meta
+Assets/Materials/Characters/Phase-6D/RT_CharacterStudioPlinth.mat
+Assets/Materials/Characters/Phase-6D/RT_CharacterStudioPlinth.mat.meta
+Assets/Materials/Characters/Phase-6D/RT_ScannerScreen_URP.mat
+Assets/Materials/Characters/Phase-6D/RT_ScannerScreen_URP.mat.meta
+Assets/Materials/Characters/Phase-6D.meta
+Assets/Materials/Characters.meta
+Assets/Models/Characters/Phase-6D/Children/RT_Char_Child01.fbx
+Assets/Models/Characters/Phase-6D/Children/RT_Char_Child01.fbx.meta
+Assets/Models/Characters/Phase-6D/Children/RT_Char_Child02.fbx
+Assets/Models/Characters/Phase-6D/Children/RT_Char_Child02.fbx.meta
+Assets/Models/Characters/Phase-6D/Children.meta
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_AI_Scanner.fbx
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_AI_Scanner.fbx.meta
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_Field_Backpack.fbx
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_Field_Backpack.fbx.meta
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_Hammer.fbx
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_Hammer.fbx.meta
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_Litter_Grabber.fbx
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_Litter_Grabber.fbx.meta
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_Rake.fbx
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_Rake.fbx.meta
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_Shovel.fbx
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_Shovel.fbx.meta
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_Toolbox.fbx
+Assets/Models/Characters/Phase-6D/Equipment/RT_Equip_Toolbox.fbx.meta
+Assets/Models/Characters/Phase-6D/Equipment.meta
+Assets/Models/Characters/Phase-6D/Player/RT_Char_Player.fbx
+Assets/Models/Characters/Phase-6D/Player/RT_Char_Player.fbx.meta
+Assets/Models/Characters/Phase-6D/Player.meta
+Assets/Models/Characters/Phase-6D/RT_CharacterCourtyard.asset
+Assets/Models/Characters/Phase-6D/RT_CharacterCourtyard.asset.meta
+Assets/Models/Characters/Phase-6D/RT_CharacterForeshore.asset
+Assets/Models/Characters/Phase-6D/RT_CharacterForeshore.asset.meta
+Assets/Models/Characters/Phase-6D/RT_CharacterOuterWater.asset
+Assets/Models/Characters/Phase-6D/RT_CharacterOuterWater.asset.meta
+Assets/Models/Characters/Phase-6D/Villagers/RT_Char_Villager01.fbx
+Assets/Models/Characters/Phase-6D/Villagers/RT_Char_Villager01.fbx.meta
+Assets/Models/Characters/Phase-6D/Villagers/RT_Char_Villager02.fbx
+Assets/Models/Characters/Phase-6D/Villagers/RT_Char_Villager02.fbx.meta
+Assets/Models/Characters/Phase-6D/Villagers/RT_Char_Villager03.fbx
+Assets/Models/Characters/Phase-6D/Villagers/RT_Char_Villager03.fbx.meta
+Assets/Models/Characters/Phase-6D/Villagers/RT_Char_Villager04.fbx
+Assets/Models/Characters/Phase-6D/Villagers/RT_Char_Villager04.fbx.meta
+Assets/Models/Characters/Phase-6D/Villagers.meta
+Assets/Models/Characters/Phase-6D/Workers/RT_Char_Worker01.fbx
+Assets/Models/Characters/Phase-6D/Workers/RT_Char_Worker01.fbx.meta
+Assets/Models/Characters/Phase-6D/Workers/RT_Char_Worker02.fbx
+Assets/Models/Characters/Phase-6D/Workers/RT_Char_Worker02.fbx.meta
+Assets/Models/Characters/Phase-6D/Workers/RT_Char_Worker03.fbx
+Assets/Models/Characters/Phase-6D/Workers/RT_Char_Worker03.fbx.meta
+Assets/Models/Characters/Phase-6D/Workers/RT_Char_Worker04.fbx
+Assets/Models/Characters/Phase-6D/Workers/RT_Char_Worker04.fbx.meta
+Assets/Models/Characters/Phase-6D/Workers.meta
+Assets/Models/Characters/Phase-6D.meta
+Assets/Models/Characters.meta
+Assets/Prefabs/Characters/Phase-6D/Children/RT_Char_Child01.prefab
+Assets/Prefabs/Characters/Phase-6D/Children/RT_Char_Child01.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Children/RT_Char_Child02.prefab
+Assets/Prefabs/Characters/Phase-6D/Children/RT_Char_Child02.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Children.meta
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_AI_Scanner.prefab
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_AI_Scanner.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Field_Backpack.prefab
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Field_Backpack.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Hammer.prefab
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Hammer.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Litter_Grabber.prefab
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Litter_Grabber.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Rake.prefab
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Rake.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Shovel.prefab
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Shovel.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Toolbox.prefab
+Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Toolbox.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Equipment.meta
+Assets/Prefabs/Characters/Phase-6D/Player/RT_Char_Player.prefab
+Assets/Prefabs/Characters/Phase-6D/Player/RT_Char_Player.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Player.meta
+Assets/Prefabs/Characters/Phase-6D/Villagers/RT_Char_Villager01.prefab
+Assets/Prefabs/Characters/Phase-6D/Villagers/RT_Char_Villager01.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Villagers/RT_Char_Villager02.prefab
+Assets/Prefabs/Characters/Phase-6D/Villagers/RT_Char_Villager02.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Villagers/RT_Char_Villager03.prefab
+Assets/Prefabs/Characters/Phase-6D/Villagers/RT_Char_Villager03.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Villagers/RT_Char_Villager04.prefab
+Assets/Prefabs/Characters/Phase-6D/Villagers/RT_Char_Villager04.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Villagers.meta
+Assets/Prefabs/Characters/Phase-6D/Workers/RT_Char_Worker01.prefab
+Assets/Prefabs/Characters/Phase-6D/Workers/RT_Char_Worker01.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Workers/RT_Char_Worker02.prefab
+Assets/Prefabs/Characters/Phase-6D/Workers/RT_Char_Worker02.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Workers/RT_Char_Worker03.prefab
+Assets/Prefabs/Characters/Phase-6D/Workers/RT_Char_Worker03.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Workers/RT_Char_Worker04.prefab
+Assets/Prefabs/Characters/Phase-6D/Workers/RT_Char_Worker04.prefab.meta
+Assets/Prefabs/Characters/Phase-6D/Workers.meta
+Assets/Prefabs/Characters/Phase-6D.meta
+Assets/Prefabs/Characters.meta
+Assets/Scenes/Validation/Character_Showcase.unity
+Assets/Scenes/Validation/Character_Showcase.unity.meta
+Assets/Textures/Characters/Phase-6D/Character_Atlas.png
+Assets/Textures/Characters/Phase-6D/Character_Atlas.png.meta
+Assets/Textures/Characters/Phase-6D.meta
+Assets/Textures/Characters.meta
+ArtSource/Blender/Characters/Phase-6D/Character_Atlas.png
+ArtSource/Blender/Characters/Phase-6D/ReTropica_Characters_6D.blend
+
+REGRESSION CASES
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.ComparisonLensesKeepASimilarCharacterScaleInOpenFraming
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.DampingMatchesAtThirtySixtyAndOneTwentyHertz
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.FollowsEightKeyboardDirectionsAndPreservesCameraRelativeControl
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.InitialPoseSnapsToPhase2AAnchorWithTheBaselineLens
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.ReversalAndStopKeepRotationFixedAndSettleWithoutDrift
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.TracksAscentAndDescentWithVerticalDamping
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.AnUnreachableWorkPositionIsRejectedThenTheSameTargetCanBeRetried
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.AStalledAgentTimesOutAfterRepathAndAlternateInsteadOfSoftlocking
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.BothVillagersUseMainBridgeAndGoAroundTheCulvertBoulder
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.BothVillagersUseTheEastBoardwalkToReachMangrove
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.DisabledTargetAbortsTheTripAndBothVillagersReturnBeforeRetry
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.DuplicateAndBusyRequestsDoNotReplaceAnAssignment
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.HealthyScanLeavesTheTeamInItsDailyRoutine
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.InactiveAgentFailsSafelyAndRecoversWhenReenabled
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.PartialPathToAnIsolatedNavMeshIslandIsRejected
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.PlayerMovesAndScansWhileTheTeamIsTraveling
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.TwoVillagersReachDifferentBridgeWorkPositions
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.UnreachablePrimaryApproachUsesTheAuthoredAlternate
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.VillagersAlreadyLiveInTheVillageAndSurfaceExcludesWater
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.BlockedOutOfRangeAndNoTargetClearPreviousDiagnosis
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.BridgeGivesMediumDiagnosisAndTwentySecondsOfWork
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.CulvertGivesLightDiagnosisAndTenSecondsOfWork
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.FocusChangeDoesNotReplaceLastScanIdentity
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.HealthySitesGiveStableIdentityAndNoRestoration
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.HoldingScanEmitsOnceAndRescanReadsRuntimeWithoutMutatingTheProfile
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.MangroveGivesSevereDiagnosisAndThirtySecondsOfCleanup
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.MissingDataAndInactiveOrDestroyedTargetsNeverGiveADiagnosis
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.ExploresAllFiveApproachesAndReturnsThroughTheEastBoardwalk
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.FiveFutureTargetsHaveReachableSightLinesAndThreeClearWorkAreas
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.RiverCoastBridgeEdgesTreesAndBuildingsBlockTraversal
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.UsesTheApprovedPlayerAndFixedPerspectiveRig
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.AscendsRestsAndDescendsTheTwelveDegreeRamp
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.ContinuousMovementCannotCrossTheThinWallOrTreeTrunk
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.DiagonalAndCardinalShareTopSpeed
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.MovementTimestepDoesNotChangeSteadyVelocity
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.NarrowLaneRemainsTraversableAndGravityFindsGround
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.PrefabHasIndependentVisualAnchorsAndCollision
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.StartsImmediatelyReversesAndSettlesWithoutIdleDrift
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.UncapturedFramePacingDoesNotChangeSteadyVelocity
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.WasdAndArrowsMoveInAllFourCameraDirections
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.BlocksBothCrossingsAndTheStormCutAndRejectsAnEarlyDownstreamScanAndRequest
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.FailedBridgeLeavesRoutesClosedAndCanBeRetried
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.OneTeamOpensTheChainAndRestartsFromTheCompletionScreen
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DestroyedTargetAndSceneReloadDoNotCarryAWorkingReservationIntoTheNewScene
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DisabledTargetCancelsWorkAndCanBeRetriedAfterRecovery
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DuplicateReadyAndScanCannotStartAnotherTimerWhileExplorationContinues
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.InactiveWorkerCancelsWorkAndRejoinsTheTeamAfterBeingEnabled
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.InvalidWorkerPositionAndUnavailableWorksiteCancelTheirJobs
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.NoHomePathUsesTheVillageFallbackWithoutUndoingCompletion
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.OneTeamCompletesLightMediumAndSevereInOneSessionWithoutChangingTheSites
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.TimerPausesAndRemainsStableAcrossCaptureTimesteps
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.AuthoredApproachesScanAllFiveSitesAndPreserveTheApprovedRig
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.CulvertIsBlockedThenScansSuccessfullyAfterWalkingAroundTheBoulder
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.DrawsFocusBracketsShowsResultAndEndsTheMintPulse
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.FocusPrioritizesFacingResistsSmallChangesAndBreaksTiesByIdentifier
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.HoldingEOnlyScansOnceAndMovementContinuesThroughThePulse
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.MeasuresExactRadiusAndShowsAnOutOfRangeFocusWithoutScanningBeyondIt
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.NoTargetShowsFeedbackAndIgnoresObjectsWithoutAScanTarget
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.ObstructionFiltersOwnershipTriggersAndDefaultLayerThenFindsNearestBlocker
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.ArrowMovementContinuesWhileThePanelStaysOpen
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.ChangedFocusStillConfirmsTheExactDisplayedTarget
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.CloseButtonAndEscapeDismissThePanelThroughInputSystem
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.DisabledTargetIsRejectedAtConfirmationBeforeTheNextPoll
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.DisplaysAllDamageProfilesAndTheirAuthoredWorkDuration
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.EnterHeldAndRepeatedDoesNotResendOrCloseReceipt
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.FailedScansReplaceAnOpenDiagnosis
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.FreshScanTakesPrecedenceOverConfirmationQueuedInTheSameFrame
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.HealthyShowsConditionAndExpiresWithoutRepair
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.LineOfSightChangeIsCheckedAgainOnEnter
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.LongDiagnosisScrollsWithoutClippingTheShellOrActions
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.MouseDoubleClickDeliversOneRequestWithoutChangingTheEnvironment
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.MovingOutOfRangeDisablesRepairAndReturningRestoresAvailability
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.RepeatedFreshScanCannotBeAcceptedTwiceByTheValidationReceiver
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.RuntimeSeverityChangeRequiresARescan
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.BridgeFinishesOffCameraWhileThePlayerWalksAndScansAndKeepsCollisionAndReturnPath
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.DisabledWorkerRollsBackVisibleChangesAndTheSameTargetCanBeRepairedAgain
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry

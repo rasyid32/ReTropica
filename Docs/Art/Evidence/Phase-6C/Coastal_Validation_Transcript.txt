@@ -1,0 +1,511 @@
+Unity job d05389fd130c4c5281a2ec24feb9d2d2
+{"total": 79, "passed": 79, "failed": 0, "skipped": 0}
+Console warning/error entries: 0
+
+SHA-256 matches for 1394 prior files.
+
+PRODUCTION RESTORATION BINDINGS
+bridge-03 | anchor (-1.86, 0.98, 2.69) | worksite (-2.11, 0.10, -3.57) | 0.25:Damaged 25 percent/Repaired 25 percent;0.5:Damaged 50 percent/Repaired 50 percent;0.75:Damaged 75 percent/Repaired 75 percent
+culvert-04 | anchor (-3.56, 1.60, 16.28) | worksite (-1.81, 1.34, 19.47) | 0.25:Damaged 25 percent/Repaired 25 percent;0.5:Damaged 50 percent/Repaired 50 percent;0.75:Damaged 75 percent/Repaired 75 percent
+mangrove-05 | anchor (24.26, 0.92, -1.18) | worksite (23.15, 1.15, 5.34) | 0.25:Damaged 25 percent/Repaired 25 percent;0.5:Damaged 50 percent/Repaired 50 percent;0.75:Damaged 75 percent/Repaired 75 percent
+
+COASTAL SHOWCASE
+DEVICE | AMD Ryzen 5 5600H with Radeon Graphics  | AMD Radeon(TM) Graphics | Direct3D11 | shadow=50 | SRP Batcher=True
+SCENE | architecture=15 | props=4 | vegetation=111 | FOV=34
+STEP | Walk Village_Shore | 3.222
+SHOT | Unity_01_Village_Shore | 1920x1080 | player=(-13.678, 0.159, -12.678) | camera=(-19.887, 14.339, -22.615)
+MOVE | Village_Shore | grounded=True | distance=0.00
+STEP | Capture Village_Shore | 3.977
+STEP | Walk Jetty_Approach | 5.661
+SHOT | Unity_02_Jetty_Approach | 1920x1080 | player=(-9.958, 0.182, -9.088) | camera=(-16.170, 14.363, -19.028)
+MOVE | Jetty_Approach | grounded=True | distance=4.56
+STEP | Capture Jetty_Approach | 6.425
+STEP | Walk Jetty_Planks | 7.247
+SHOT | Unity_03_Jetty_Planks | 1920x1080 | player=(-8.221, 0.209, -10.066) | camera=(-14.432, 14.389, -20.002)
+MOVE | Jetty_Planks | grounded=True | distance=5.75
+STEP | Capture Jetty_Planks | 8.016
+STEP | Walk Return_Shore | 9.168
+MOVE | Return_Shore | grounded=True | distance=8.04
+STEP | Capture Return_Shore | 9.925
+STEP | Walk River_Curve | 11.664
+SHOT | Unity_05_River_Curve | 1920x1080 | player=(-8.033, 0.109, -3.525) | camera=(-14.244, 14.290, -13.467)
+MOVE | River_Curve | grounded=True | distance=13.33
+STEP | Capture River_Curve | 12.428
+STEP | Walk Bridge_West | 14.624
+SHOT | Unity_06_Bridge_West | 1920x1080 | player=(-2.561, 0.104, 0.545) | camera=(-8.773, 14.284, -9.393)
+MOVE | Bridge_West | grounded=True | distance=19.76
+STEP | Capture Bridge_West | 15.391
+STEP | Walk Bridge_East | 18.065
+SHOT | Unity_07_Bridge_East | 1920x1080 | player=(4.490, 0.164, -3.726) | camera=(-1.721, 14.346, -13.662)
+MOVE | Bridge_East | grounded=True | distance=27.77
+STEP | Capture Bridge_East | 18.829
+STEP | Walk Fishing_Inlet | 20.730
+SHOT | Unity_08_Fishing_Inlet | 1920x1080 | player=(8.833, 0.178, -0.026) | camera=(2.622, 14.359, -9.964)
+MOVE | Fishing_Inlet | grounded=True | distance=32.71
+STEP | Capture Fishing_Inlet | 21.503
+STEP | Walk Tidal_Bank | 22.999
+SHOT | Unity_09_Tidal_Bank | 1920x1080 | player=(11.755, 0.110, 3.239) | camera=(5.543, 14.291, -6.701)
+MOVE | Tidal_Bank | grounded=True | distance=36.74
+STEP | Capture Tidal_Bank | 23.764
+STEP | Walk Mangrove_Lane | 25.337
+SHOT | Unity_10_Mangrove_Lane | 1920x1080 | player=(14.907, 0.288, 6.294) | camera=(8.696, 14.467, -3.645)
+MOVE | Mangrove_Lane | grounded=True | distance=40.12
+STEP | Capture Mangrove_Lane | 26.099
+WATER | surface colliders=0 | open reach downward contact=False
+STEP | Verify no walkable water surface | 26.284
+STEP | Set approach to east boardwalk | 26.466
+STEP | Traverse supported boardwalk | 27.425
+BOARDWALK | planked deck collider | grounded=True
+SHOT | Unity_Titian_Walk | 1920x1080 | player=(14.656, 0.300, 9.932) | camera=(8.443, 14.481, -0.011)
+STEP | Record boardwalk footing | 28.135
+STEP | Set up player-rock contact | 28.308
+ROCK | wall input stopped | horizontal clearance=0.314m | scan layer=ScanObstruction
+STEP | Move player into rock | 29.953
+STEP | Profile actual village | 30.031
+PROFILE | Showcase | b=20 | p=4 | v=111 | samples=100 | frameMS=15.352 | p95MS=18.857 | cpuMS=15.354 | gpuMS=13.875 | draws=346.0 | tris=623902 | setPass=30.0 | fps=65.1
+SHOT | Unity_Profile_Showcase | 1920x1080 | player=(-7.835, 0.116, -4.613) | camera=(-9.148, 14.377, -10.081)
+STEP | Sample actual coast | 32.144
+STEP | Replace water only with flat opaque URP | 32.330
+PROFILE | FlatWater | b=20 | p=4 | v=111 | samples=100 | frameMS=17.720 | p95MS=21.470 | cpuMS=17.704 | gpuMS=15.476 | draws=349.0 | tris=627738 | setPass=33.0 | fps=56.4
+SHOT | Unity_Profile_FlatWater | 1920x1080 | player=(-7.835, 0.116, -4.613) | camera=(-9.148, 14.377, -10.081)
+STEP | Sample flat water control | 34.974
+STEP | Restore animated water | 35.152
+STEP | Isolate Balai for camera LOD | 35.348
+LOD | Near | bias=2.00 | distance=14.10 | renderers=RT_Coast_Bakau_Arches_Canopy_LOD0,RT_Coast_Bakau_Arches_Roots_LOD0
+SHOT | Unity_LOD_Near | 1920x1080 | player=(-7.835, 0.116, -4.613) | camera=(-7.558, 12.749, -7.536)
+STEP | Observe natural LOD0 | 35.969
+STEP | Move to far LOD | 36.081
+LOD | Far | bias=2.00 | distance=68.00 | renderers=RT_Coast_Bakau_Arches_Canopy_LOD1,RT_Coast_Bakau_Arches_Roots_LOD1
+SHOT | Unity_LOD_Far | 1920x1080 | player=(-7.835, 0.116, -4.613) | camera=(-27.038, 52.169, -38.710)
+STEP | Observe natural LOD1 | 36.703
+STEP | Prepare stress 50 | 36.831
+PROFILE | 50 | b=4 | p=0 | v=46 | samples=100 | frameMS=12.780 | p95MS=15.290 | cpuMS=12.770 | gpuMS=11.480 | draws=192.0 | tris=308840 | setPass=22.0 | fps=78.3
+SHOT | Unity_Profile_50 | 1920x1080 | player=(-7.835, 0.116, -4.613) | camera=(-9.148, 14.377, -10.081)
+STEP | Sample stress 50 | 38.764
+STEP | Prepare stress 100 | 38.920
+PROFILE | 100 | b=8 | p=0 | v=92 | samples=100 | frameMS=15.055 | p95MS=17.917 | cpuMS=15.021 | gpuMS=13.331 | draws=356.0 | tris=543122 | setPass=22.0 | fps=66.4
+SHOT | Unity_Profile_100 | 1920x1080 | player=(-7.835, 0.116, -4.613) | camera=(-9.148, 14.377, -10.081)
+STEP | Sample stress 100 | 41.142
+STEP | Prepare stress 250 | 41.317
+PROFILE | 250 | b=11 | p=0 | v=239 | samples=100 | frameMS=22.175 | p95MS=27.286 | cpuMS=22.092 | gpuMS=20.920 | draws=883.0 | tris=1474720 | setPass=23.0 | fps=45.1
+SHOT | Unity_Profile_250 | 1920x1080 | player=(-7.835, 0.116, -4.613) | camera=(-9.148, 14.377, -10.081)
+STEP | Sample stress 250 | 44.460
+WALK | distance=40.12m | clip frames=43
+
+PRODUCTION RESTORATION
+STEP | Check spawn | 0.667
+PNG | Unity_00_Spawn | 1920x1080 | t=0.750 | position=(2.00, 0.15, -21.00) | 0/3 | scene UI=Closed | modal=False
+STEP | Unity_00_Spawn | 0.750
+STEP | Walk Village Square | 3.025
+STEP | Walk Main Junction | 4.383
+STEP | Walk Main Bridge Turn | 5.706
+STEP | Walk Bridge South | 6.525
+NO BYPASS | Bridge input stopped at z=-1.835 | east and inspection gates closed
+STEP | Try to cross blocked bridge | 7.872
+PNG | Unity_Bridge_Before | 1920x1080 | t=7.904 | position=(-2.96, 0.40, -1.84) | 0/3 | scene UI=Closed | modal=False
+STEP | Unity_Bridge_Before | 7.904
+STEP | Aim bridge-03 | 8.247
+STEP | Scan bridge-03 | 8.740
+SCAN | bridge-03 | Scanned | 2.93m | 
+STEP | Validate scan bridge-03 | 8.798
+STEP | Team available bridge-03 | 8.844
+STEP | Confirm bridge-03 | 9.147
+STEP | Check assigned bridge-03 | 9.163
+STEP | Close result | 9.537
+STEP | Rollback fixture reached working | 25.510
+STEP | Interrupt one assigned villager | 25.544
+ROLLBACK | bridge-03 | damaged | milestones=0 | ledger=0 | gate closed
+PNG | Unity_Bridge_Rollback | 1920x1080 | t=25.600 | position=(-2.96, 0.40, -1.83) | 0/3 | scene UI=Closed | modal=False
+STEP | Rollback restores fractured deck | 25.600
+STEP | Residents available after rollback | 32.964
+STEP | Aim bridge-03 | 33.234
+STEP | Scan bridge-03 | 33.573
+SCAN | bridge-03 | Scanned | 2.93m | 
+STEP | Validate scan bridge-03 | 33.611
+STEP | Team available bridge-03 | 33.648
+STEP | Confirm bridge-03 | 33.988
+STEP | Check assigned bridge-03 | 34.023
+STEP | Close result | 34.369
+STEP | Wait Bridge milestone 1 | 45.409
+MILESTONE | bridge-03 | 25 | progress=0.2704 | workers=2 | bridgeOpen=False | inspectionOpen=False
+PNG | Unity_Bridge_25 | 1920x1080 | t=45.450 | position=(-2.97, 0.40, -1.83) | 0/3 | scene UI=Closed | modal=False
+STEP | Observe Bridge milestone 1 | 45.450
+STEP | Wait Bridge milestone 2 | 50.342
+MILESTONE | bridge-03 | 50 | progress=0.5174 | workers=2 | bridgeOpen=False | inspectionOpen=False
+PNG | Unity_Bridge_50 | 1920x1080 | t=50.388 | position=(-2.97, 0.40, -1.83) | 0/3 | scene UI=Closed | modal=False
+STEP | Observe Bridge milestone 2 | 50.388
+STEP | Wait Bridge milestone 3 | 55.353
+MILESTONE | bridge-03 | 75 | progress=0.7675 | workers=2 | bridgeOpen=False | inspectionOpen=False
+PNG | Unity_Bridge_75 | 1920x1080 | t=55.390 | position=(-2.97, 0.40, -1.83) | 0/3 | scene UI=Closed | modal=False
+STEP | Observe Bridge milestone 3 | 55.390
+STEP | Bridge committed | 60.215
+STEP | Bridge open, coastal gates closed | 60.295
+PNG | Unity_Bridge_After | 1920x1080 | t=60.941 | position=(-2.97, 0.40, -1.83) | 1/3 | scene UI=Closed | modal=False
+STEP | Unity_Bridge_After | 60.941
+STEP | Aim bridge-03 | 61.383
+STEP | Scan bridge-03 | 62.294
+SCAN | bridge-03 | Scanned | 2.74m | 
+STEP | Validate scan bridge-03 | 62.329
+HEALTHY | bridge-03 | 0s | Repair hidden
+PNG | Unity_Bridge_Healthy | 1920x1080 | t=62.379 | position=(-2.97, 0.40, -1.65) | 1/3 | scene UI=Healthy | modal=False
+STEP | Healthy proof bridge-03 | 62.379
+STEP | Close Healthy reading bridge-03 | 62.709
+STEP | Walk Bridge Deck | 63.559
+STEP | Walk Bridge North | 64.887
+STEP | Walk North Junction | 66.175
+STEP | Walk Culvert Branch | 67.209
+STEP | Walk Culvert Behind Boulder | 67.928
+STEP | Aim culvert-04 | 68.223
+STEP | Scan culvert-04 | 68.556
+SCAN | culvert-04 | Blocked | 5.25m | Signal Obstruction Boulder
+STEP | Validate scan culvert-04 | 68.617
+PNG | Unity_Culvert_Blocked | 1920x1080 | t=68.655 | position=(-6.20, 0.67, 11.74) | 1/3 | scene UI=Notice | modal=False
+STEP | Unity_Culvert_Blocked | 68.655
+STEP | Close obstruction reading | 68.992
+STEP | Walk Culvert Branch | 69.526
+STEP | Walk Around Culvert Boulder | 70.577
+STEP | Walk Culvert Approach | 71.599
+PNG | Unity_Culvert_Before | 1920x1080 | t=71.633 | position=(-11.39, 0.16, 8.80) | 1/3 | scene UI=Closed | modal=False
+STEP | Unity_Culvert_Before | 71.633
+STEP | Aim culvert-04 | 71.960
+STEP | Scan culvert-04 | 72.290
+SCAN | culvert-04 | Scanned | 2.86m | 
+STEP | Validate scan culvert-04 | 72.381
+STEP | Team available culvert-04 | 72.427
+STEP | Confirm culvert-04 | 72.777
+STEP | Check assigned culvert-04 | 72.814
+STEP | Close result | 73.150
+STEP | Wait Culvert milestone 1 | 90.229
+MILESTONE | culvert-04 | 25 | progress=0.2701 | workers=2 | bridgeOpen=True | inspectionOpen=False
+PNG | Unity_Culvert_25 | 1920x1080 | t=90.263 | position=(-11.40, 0.18, 8.95) | 1/3 | scene UI=Closed | modal=False
+STEP | Observe Culvert milestone 1 | 90.263
+STEP | Wait Culvert milestone 2 | 92.730
+MILESTONE | culvert-04 | 50 | progress=0.5203 | workers=2 | bridgeOpen=True | inspectionOpen=False
+PNG | Unity_Culvert_50 | 1920x1080 | t=92.765 | position=(-11.40, 0.18, 8.95) | 1/3 | scene UI=Closed | modal=False
+STEP | Observe Culvert milestone 2 | 92.765
+STEP | Wait Culvert milestone 3 | 95.224
+MILESTONE | culvert-04 | 75 | progress=0.7703 | workers=2 | bridgeOpen=True | inspectionOpen=False
+PNG | Unity_Culvert_75 | 1920x1080 | t=95.265 | position=(-11.40, 0.18, 8.95) | 1/3 | scene UI=Closed | modal=False
+STEP | Observe Culvert milestone 3 | 95.265
+STEP | Culvert committed | 97.976
+STEP | Inspection paths open | 97.998
+PNG | Unity_Culvert_After | 1920x1080 | t=98.578 | position=(-11.40, 0.18, 8.95) | 2/3 | scene UI=Closed | modal=False
+STEP | Unity_Culvert_After | 98.578
+STEP | Aim culvert-04 | 99.017
+STEP | Scan culvert-04 | 99.665
+SCAN | culvert-04 | Scanned | 2.65m | 
+STEP | Validate scan culvert-04 | 99.976
+HEALTHY | culvert-04 | 0s | Repair hidden
+PNG | Unity_Culvert_Healthy | 1920x1080 | t=99.995 | position=(-11.42, 0.20, 9.15) | 2/3 | scene UI=Healthy | modal=False
+STEP | Healthy proof culvert-04 | 99.995
+STEP | Close Healthy reading culvert-04 | 100.510
+STEP | Walk Around Culvert Boulder | 101.518
+STEP | Walk Culvert Branch | 102.582
+STEP | Walk North Junction | 103.632
+STEP | Walk Upland Bend | 105.011
+STEP | Walk Upland Ridge | 106.583
+STEP | Walk Lookout | 108.680
+STEP | Walk Inspection West | 108.711
+STEP | Walk Inspection East | 109.978
+STEP | Walk Coastal Turn | 111.071
+STEP | Walk Mangrove Work Clearing | 111.700
+STEP | Walk Coastal Path | 112.708
+STEP | Walk Tide Channel Approach | 113.328
+PNG | Unity_Mangrove_Before | 1920x1080 | t=113.374 | position=(18.87, 0.54, 13.58) | 2/3 | scene UI=Closed | modal=False
+STEP | Unity_Mangrove_Before | 113.374
+STEP | Aim mangrove-05 | 113.754
+STEP | Scan mangrove-05 | 114.101
+SCAN | mangrove-05 | Scanned | 2.55m | 
+STEP | Validate scan mangrove-05 | 114.151
+STEP | Team available mangrove-05 | 114.164
+STEP | Confirm mangrove-05 | 114.534
+STEP | Check assigned mangrove-05 | 114.577
+STEP | Close result | 114.945
+STEP | Wait Mangrove milestone 1 | 142.544
+MILESTONE | mangrove-05 | 25 | progress=0.2659 | workers=2 | bridgeOpen=True | inspectionOpen=True
+PNG | Unity_Mangrove_25 | 1920x1080 | t=142.560 | position=(19.01, 0.52, 13.48) | 2/3 | scene UI=Closed | modal=False
+STEP | Observe Mangrove milestone 1 | 142.560
+STEP | Wait Mangrove milestone 2 | 150.036
+MILESTONE | mangrove-05 | 50 | progress=0.5165 | workers=2 | bridgeOpen=True | inspectionOpen=True
+PNG | Unity_Mangrove_50 | 1920x1080 | t=150.080 | position=(19.01, 0.52, 13.48) | 2/3 | scene UI=Closed | modal=False
+STEP | Observe Mangrove milestone 2 | 150.080
+STEP | Wait Mangrove milestone 3 | 157.547
+MILESTONE | mangrove-05 | 75 | progress=0.7667 | workers=2 | bridgeOpen=True | inspectionOpen=True
+PNG | Unity_Mangrove_75 | 1920x1080 | t=157.584 | position=(19.01, 0.52, 13.48) | 2/3 | scene UI=Closed | modal=False
+STEP | Observe Mangrove milestone 3 | 157.584
+STEP | Completion screen | 164.633
+STEP | All three committed | 164.851
+PLAYTHROUGH | t=165.132s | walk=27.766s | inspection=13.859s | wait=123.507s | timeScale=2.00 | actual input from Spawn
+STEP | Record end-to-end timing | 165.132
+PNG | Unity_Completion | 1920x1080 | t=165.147 | position=(19.01, 0.52, 13.48) | 3/3 | scene UI=Closed | modal=True
+STEP | Unity_Completion | 165.147
+STEP | Continue exploring | 165.958
+STEP | Explore retained restoration | 165.971
+PNG | Unity_Mangrove_After | 1920x1080 | t=166.329 | position=(19.01, 0.52, 13.48) | 3/3 | scene UI=Closed | modal=False
+STEP | Unity_Mangrove_After | 166.329
+STEP | Aim mangrove-05 | 166.671
+STEP | Scan mangrove-05 | 167.356
+SCAN | mangrove-05 | Scanned | 2.38m | 
+STEP | Validate scan mangrove-05 | 167.639
+HEALTHY | mangrove-05 | 0s | Repair hidden
+PNG | Unity_Mangrove_Healthy | 1920x1080 | t=167.681 | position=(19.14, 0.50, 13.38) | 3/3 | scene UI=Healthy | modal=False
+STEP | Healthy proof mangrove-05 | 167.681
+STEP | Close Healthy reading mangrove-05 | 168.015
+STEP | Return after victory | 183.488
+JOB | bridge-03 | travel=6.324s | work=20.174s | return=6.217s
+JOB | culvert-04 | travel=15.058s | work=10.414s | return=15.441s
+JOB | mangrove-05 | travel=20.306s | work=30.049s | return=18.855s
+Native gameplay clip capture requests: 46
+
+NEW PRODUCTION FILES
+ArtSource/Blender/Coastal/Phase-6C/Coastal_Atlas.png
+ArtSource/Blender/Coastal/Phase-6C/ReTropica_Coastal_6C.blend
+Assets/Materials/Coastal.meta
+Assets/Materials/Coastal/Phase-6C.meta
+Assets/Materials/Coastal/Phase-6C/Coastal_Surface.shader
+Assets/Materials/Coastal/Phase-6C/Coastal_Surface.shader.meta
+Assets/Materials/Coastal/Phase-6C/RT_Bakau_Foliage_URP.mat
+Assets/Materials/Coastal/Phase-6C/RT_Bakau_Foliage_URP.mat.meta
+Assets/Materials/Coastal/Phase-6C/RT_Coast_URP.mat
+Assets/Materials/Coastal/Phase-6C/RT_Coast_URP.mat.meta
+Assets/Materials/Coastal/Phase-6C/RT_Coastal_Sandbank.mat
+Assets/Materials/Coastal/Phase-6C/RT_Coastal_Sandbank.mat.meta
+Assets/Materials/Coastal/Phase-6C/RT_Water_Ocean.mat
+Assets/Materials/Coastal/Phase-6C/RT_Water_Ocean.mat.meta
+Assets/Materials/Coastal/Phase-6C/RT_Water_River.mat
+Assets/Materials/Coastal/Phase-6C/RT_Water_River.mat.meta
+Assets/Materials/Coastal/Phase-6C/RT_Water_Shallow.mat
+Assets/Materials/Coastal/Phase-6C/RT_Water_Shallow.mat.meta
+Assets/Materials/Coastal/Phase-6C/RT_Water_Tidal.mat
+Assets/Materials/Coastal/Phase-6C/RT_Water_Tidal.mat.meta
+Assets/Models/Coastal.meta
+Assets/Models/Coastal/Phase-6C.meta
+Assets/Models/Coastal/Phase-6C/Coastal_East_Bank.asset
+Assets/Models/Coastal/Phase-6C/Coastal_East_Bank.asset.meta
+Assets/Models/Coastal/Phase-6C/Coastal_Open_Water.asset
+Assets/Models/Coastal/Phase-6C/Coastal_Open_Water.asset.meta
+Assets/Models/Coastal/Phase-6C/Coastal_Seaward_Reach.asset
+Assets/Models/Coastal/Phase-6C/Coastal_Seaward_Reach.asset.meta
+Assets/Models/Coastal/Phase-6C/Coastal_Shallow_Reach.asset
+Assets/Models/Coastal/Phase-6C/Coastal_Shallow_Reach.asset.meta
+Assets/Models/Coastal/Phase-6C/Coastal_West_Bank.asset
+Assets/Models/Coastal/Phase-6C/Coastal_West_Bank.asset.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bakau_Arches.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bakau_Arches.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bakau_Muara.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bakau_Muara.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bakau_Rakit.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bakau_Rakit.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Boat_Cadik.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Boat_Cadik.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Boat_Selat.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Boat_Selat.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_Core.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_Core.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_Damaged.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_Damaged.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_PatchBroken.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_PatchBroken.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_PatchNew.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_PatchNew.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_Rail.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_Rail.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_Restored.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Bridge_Restored.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Culvert.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Culvert.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Bottle.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Bottle.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Branch.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Branch.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Can.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Can.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Driftwood.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Driftwood.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Silt.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Silt.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Twine.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Twine.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Wrapper.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Debris_Wrapper.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Pier_Corner.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Pier_Corner.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Pier_End.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Pier_End.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Pier_Straight.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Pier_Straight.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_River_Bench.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_River_Bench.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_River_Cairn.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_River_Cairn.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_River_Split.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_River_Split.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Shore_Round.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Shore_Round.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Shore_Slab.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Shore_Slab.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Shore_Stack.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Shore_Stack.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_TidalBank.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_TidalBank.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Titian_Bend.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Titian_Bend.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Titian_Straight.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Titian_Straight.fbx.meta
+Assets/Models/Coastal/Phase-6C/RT_Coast_Titian_Transition.fbx
+Assets/Models/Coastal/Phase-6C/RT_Coast_Titian_Transition.fbx.meta
+Assets/Prefabs/Coastal.meta
+Assets/Prefabs/Coastal/Phase-6C.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bakau_Arches.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bakau_Arches.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bakau_Muara.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bakau_Muara.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bakau_Rakit.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bakau_Rakit.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Boat_Cadik.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Boat_Cadik.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Boat_Selat.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Boat_Selat.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bridge_Core.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bridge_Core.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bridge_Damaged.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bridge_Damaged.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bridge_PatchBroken.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bridge_PatchBroken.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bridge_PatchNew.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bridge_PatchNew.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bridge_Rail.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bridge_Rail.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bridge_Restored.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Bridge_Restored.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Culvert.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Culvert.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Bottle.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Bottle.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Branch.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Branch.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Can.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Can.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Driftwood.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Driftwood.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Silt.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Silt.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Twine.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Twine.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Wrapper.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Debris_Wrapper.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Pier_Corner.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Pier_Corner.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Pier_End.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Pier_End.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Pier_Straight.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Pier_Straight.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_River_Bench.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_River_Bench.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_River_Cairn.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_River_Cairn.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_River_Split.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_River_Split.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Shore_Round.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Shore_Round.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Shore_Slab.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Shore_Slab.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Shore_Stack.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Shore_Stack.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_TidalBank.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_TidalBank.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Titian_Bend.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Titian_Bend.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Titian_Straight.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Titian_Straight.prefab.meta
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Titian_Transition.prefab
+Assets/Prefabs/Coastal/Phase-6C/RT_Coast_Titian_Transition.prefab.meta
+Assets/Scenes/Validation/Coastal_Restoration_Integration.unity
+Assets/Scenes/Validation/Coastal_Restoration_Integration.unity.meta
+Assets/Scenes/Validation/Coastal_Showcase.unity
+Assets/Scenes/Validation/Coastal_Showcase.unity.meta
+Assets/Textures/Coastal.meta
+Assets/Textures/Coastal/Phase-6C.meta
+Assets/Textures/Coastal/Phase-6C/Coastal_Atlas.png
+Assets/Textures/Coastal/Phase-6C/Coastal_Atlas.png.meta
+
+PLAY MODE TESTS
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.ComparisonLensesKeepASimilarCharacterScaleInOpenFraming
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.DampingMatchesAtThirtySixtyAndOneTwentyHertz
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.FollowsEightKeyboardDirectionsAndPreservesCameraRelativeControl
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.InitialPoseSnapsToPhase2AAnchorWithTheBaselineLens
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.ReversalAndStopKeepRotationFixedAndSettleWithoutDrift
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.TracksAscentAndDescentWithVerticalDamping
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.AnUnreachableWorkPositionIsRejectedThenTheSameTargetCanBeRetried
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.AStalledAgentTimesOutAfterRepathAndAlternateInsteadOfSoftlocking
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.BothVillagersUseMainBridgeAndGoAroundTheCulvertBoulder
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.BothVillagersUseTheEastBoardwalkToReachMangrove
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.DisabledTargetAbortsTheTripAndBothVillagersReturnBeforeRetry
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.DuplicateAndBusyRequestsDoNotReplaceAnAssignment
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.HealthyScanLeavesTheTeamInItsDailyRoutine
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.InactiveAgentFailsSafelyAndRecoversWhenReenabled
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.PartialPathToAnIsolatedNavMeshIslandIsRejected
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.PlayerMovesAndScansWhileTheTeamIsTraveling
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.TwoVillagersReachDifferentBridgeWorkPositions
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.UnreachablePrimaryApproachUsesTheAuthoredAlternate
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.VillagersAlreadyLiveInTheVillageAndSurfaceExcludesWater
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.BlockedOutOfRangeAndNoTargetClearPreviousDiagnosis
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.BridgeGivesMediumDiagnosisAndTwentySecondsOfWork
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.CulvertGivesLightDiagnosisAndTenSecondsOfWork
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.FocusChangeDoesNotReplaceLastScanIdentity
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.HealthySitesGiveStableIdentityAndNoRestoration
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.HoldingScanEmitsOnceAndRescanReadsRuntimeWithoutMutatingTheProfile
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.MangroveGivesSevereDiagnosisAndThirtySecondsOfCleanup
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.MissingDataAndInactiveOrDestroyedTargetsNeverGiveADiagnosis
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.ExploresAllFiveApproachesAndReturnsThroughTheEastBoardwalk
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.FiveFutureTargetsHaveReachableSightLinesAndThreeClearWorkAreas
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.RiverCoastBridgeEdgesTreesAndBuildingsBlockTraversal
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.UsesTheApprovedPlayerAndFixedPerspectiveRig
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.AscendsRestsAndDescendsTheTwelveDegreeRamp
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.ContinuousMovementCannotCrossTheThinWallOrTreeTrunk
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.DiagonalAndCardinalShareTopSpeed
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.MovementTimestepDoesNotChangeSteadyVelocity
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.NarrowLaneRemainsTraversableAndGravityFindsGround
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.PrefabHasIndependentVisualAnchorsAndCollision
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.StartsImmediatelyReversesAndSettlesWithoutIdleDrift
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.UncapturedFramePacingDoesNotChangeSteadyVelocity
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.WasdAndArrowsMoveInAllFourCameraDirections
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.BlocksBothCrossingsAndTheStormCutAndRejectsAnEarlyDownstreamScanAndRequest
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.FailedBridgeLeavesRoutesClosedAndCanBeRetried
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.OneTeamOpensTheChainAndRestartsFromTheCompletionScreen
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DestroyedTargetAndSceneReloadDoNotCarryAWorkingReservationIntoTheNewScene
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DisabledTargetCancelsWorkAndCanBeRetriedAfterRecovery
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DuplicateReadyAndScanCannotStartAnotherTimerWhileExplorationContinues
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.InactiveWorkerCancelsWorkAndRejoinsTheTeamAfterBeingEnabled
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.InvalidWorkerPositionAndUnavailableWorksiteCancelTheirJobs
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.NoHomePathUsesTheVillageFallbackWithoutUndoingCompletion
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.OneTeamCompletesLightMediumAndSevereInOneSessionWithoutChangingTheSites
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.TimerPausesAndRemainsStableAcrossCaptureTimesteps
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.AuthoredApproachesScanAllFiveSitesAndPreserveTheApprovedRig
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.CulvertIsBlockedThenScansSuccessfullyAfterWalkingAroundTheBoulder
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.DrawsFocusBracketsShowsResultAndEndsTheMintPulse
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.FocusPrioritizesFacingResistsSmallChangesAndBreaksTiesByIdentifier
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.HoldingEOnlyScansOnceAndMovementContinuesThroughThePulse
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.MeasuresExactRadiusAndShowsAnOutOfRangeFocusWithoutScanningBeyondIt
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.NoTargetShowsFeedbackAndIgnoresObjectsWithoutAScanTarget
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.ObstructionFiltersOwnershipTriggersAndDefaultLayerThenFindsNearestBlocker
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.ArrowMovementContinuesWhileThePanelStaysOpen
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.ChangedFocusStillConfirmsTheExactDisplayedTarget
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.CloseButtonAndEscapeDismissThePanelThroughInputSystem
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.DisabledTargetIsRejectedAtConfirmationBeforeTheNextPoll
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.DisplaysAllDamageProfilesAndTheirAuthoredWorkDuration
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.EnterHeldAndRepeatedDoesNotResendOrCloseReceipt
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.FailedScansReplaceAnOpenDiagnosis
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.FreshScanTakesPrecedenceOverConfirmationQueuedInTheSameFrame
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.HealthyShowsConditionAndExpiresWithoutRepair
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.LineOfSightChangeIsCheckedAgainOnEnter
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.LongDiagnosisScrollsWithoutClippingTheShellOrActions
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.MouseDoubleClickDeliversOneRequestWithoutChangingTheEnvironment
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.MovingOutOfRangeDisablesRepairAndReturningRestoresAvailability
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.RepeatedFreshScanCannotBeAcceptedTwiceByTheValidationReceiver
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.RuntimeSeverityChangeRequiresARescan
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.BridgeFinishesOffCameraWhileThePlayerWalksAndScansAndKeepsCollisionAndReturnPath
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.DisabledWorkerRollsBackVisibleChangesAndTheSameTargetCanBeRepairedAgain
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry

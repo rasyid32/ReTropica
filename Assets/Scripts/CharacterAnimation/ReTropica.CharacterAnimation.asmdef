@@ -1,0 +1,12 @@
+{
+    "name": "ReTropica.CharacterAnimation",
+    "rootNamespace": "ReTropica.CharacterAnimation",
+    "references": [
+        "ReTropica.Player",
+        "ReTropica.Scan",
+        "ReTropica.Community",
+        "ReTropica.Restoration",
+        "ReTropica.ScanUI"
+    ],
+    "autoReferenced": true
+}

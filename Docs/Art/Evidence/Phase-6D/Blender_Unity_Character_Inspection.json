@@ -1,0 +1,3811 @@
+{
+  "blender": {
+    "Player": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Player\\RT_Char_Player.fbx",
+      "group": "Player",
+      "objects": {
+        "RT_Char_Player_Body": {
+          "vertices": 1644,
+          "triangles": 3172,
+          "quads": 1307,
+          "faces": 1865,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.46309998631477356,
+            -0.2145053893327713,
+            0.12099999934434891
+          ],
+          "max": [
+            0.46309998631477356,
+            0.1873999983072281,
+            1.4292800426483154
+          ]
+        },
+        "RT_Char_Player_Clothing": {
+          "vertices": 598,
+          "triangles": 1128,
+          "quads": 419,
+          "faces": 709,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.40948066115379333,
+            -0.164000004529953,
+            0.007000000216066837
+          ],
+          "max": [
+            0.40948066115379333,
+            0.11150269955396652,
+            0.9331250786781311
+          ]
+        },
+        "RT_Char_Player_Hair": {
+          "vertices": 451,
+          "triangles": 874,
+          "quads": 364,
+          "faces": 510,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.263933926820755,
+            -0.2062961310148239,
+            1.1139682531356812
+          ],
+          "max": [
+            0.24467407166957855,
+            0.22269275784492493,
+            1.5047988891601562
+          ]
+        },
+        "Anchor_Hand_L": {
+          "anchor": [
+            0.4169999957084656,
+            -0.05999999865889549,
+            0.5755199790000916
+          ]
+        },
+        "Anchor_Hand_R": {
+          "anchor": [
+            -0.4169999957084656,
+            -0.05999999865889549,
+            0.5755199790000916
+          ]
+        },
+        "Anchor_Backpack": {
+          "anchor": [
+            0.0,
+            0.16300000250339508,
+            0.8095200061798096
+          ]
+        },
+        "Landmark_Pelvis": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.6162499785423279
+          ]
+        }
+      },
+      "collection": "RT_Char_Player"
+    },
+    "Worker01": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Workers\\RT_Char_Worker01.fbx",
+      "group": "Restoration Workers",
+      "objects": {
+        "RT_Char_Worker01_Body": {
+          "vertices": 1327,
+          "triangles": 2566,
+          "quads": 1070,
+          "faces": 1496,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.48909997940063477,
+            -0.20801131427288055,
+            0.12099999934434891
+          ],
+          "max": [
+            0.48909997940063477,
+            0.18053999543190002,
+            1.4132579565048218
+          ]
+        },
+        "RT_Char_Worker01_Clothing": {
+          "vertices": 246,
+          "triangles": 464,
+          "quads": 178,
+          "faces": 286,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.20097745954990387,
+            -0.14499999582767487,
+            0.007000000216066837
+          ],
+          "max": [
+            0.20097745954990387,
+            0.07814275473356247,
+            1.0075243711471558
+          ]
+        },
+        "RT_Char_Worker01_Hair": {
+          "vertices": 364,
+          "triangles": 720,
+          "quads": 318,
+          "faces": 402,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.28200000524520874,
+            -0.22642800211906433,
+            1.19822096824646
+          ],
+          "max": [
+            0.30799999833106995,
+            0.24557200074195862,
+            1.6398581266403198
+          ]
+        },
+        "Anchor_Hand_L.001": {
+          "anchor": [
+            0.4429999887943268,
+            -0.05999999865889549,
+            0.6621900200843811
+          ]
+        },
+        "Anchor_Hand_R.001": {
+          "anchor": [
+            -0.4429999887943268,
+            -0.05999999865889549,
+            0.6621900200843811
+          ]
+        },
+        "Anchor_Backpack.001": {
+          "anchor": [
+            0.0,
+            0.16300000250339508,
+            0.8961899876594543
+          ]
+        },
+        "Landmark_Pelvis.001": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.637499988079071
+          ]
+        }
+      },
+      "collection": "RT_Char_Worker01"
+    },
+    "Worker02": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Workers\\RT_Char_Worker02.fbx",
+      "group": "Restoration Workers",
+      "objects": {
+        "RT_Char_Worker02_Body": {
+          "vertices": 1327,
+          "triangles": 2566,
+          "quads": 1070,
+          "faces": 1496,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.47609999775886536,
+            -0.20292562246322632,
+            0.12099999934434891
+          ],
+          "max": [
+            0.47609999775886536,
+            0.17564000189304352,
+            1.4395999908447266
+          ]
+        },
+        "RT_Char_Worker02_Clothing": {
+          "vertices": 228,
+          "triangles": 432,
+          "quads": 168,
+          "faces": 264,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.18062441051006317,
+            -0.14499999582767487,
+            0.007000000216066837
+          ],
+          "max": [
+            0.18062441051006317,
+            0.07814275473356247,
+            0.9683716893196106
+          ]
+        },
+        "RT_Char_Worker02_Hair": {
+          "vertices": 238,
+          "triangles": 464,
+          "quads": 187,
+          "faces": 277,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.2851172387599945,
+            -0.16599999368190765,
+            1.1115156412124634
+          ],
+          "max": [
+            0.22300000488758087,
+            0.20904205739498138,
+            1.489020824432373
+          ]
+        },
+        "Anchor_Hand_L.002": {
+          "anchor": [
+            0.4300000071525574,
+            -0.05999999865889549,
+            0.6164000034332275
+          ]
+        },
+        "Anchor_Hand_R.002": {
+          "anchor": [
+            -0.4300000071525574,
+            -0.05999999865889549,
+            0.6164000034332275
+          ]
+        },
+        "Anchor_Backpack.002": {
+          "anchor": [
+            0.0,
+            0.16300000250339508,
+            0.8503999710083008
+          ]
+        },
+        "Landmark_Pelvis.002": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.6205000281333923
+          ]
+        }
+      },
+      "collection": "RT_Char_Worker02"
+    },
+    "Worker03": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Workers\\RT_Char_Worker03.fbx",
+      "group": "Restoration Workers",
+      "objects": {
+        "RT_Char_Worker03_Body": {
+          "vertices": 1327,
+          "triangles": 2566,
+          "quads": 1070,
+          "faces": 1496,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.5390999913215637,
+            -0.22170813381671906,
+            0.12099999934434891
+          ],
+          "max": [
+            0.5390999913215637,
+            0.19426000118255615,
+            1.6094399690628052
+          ]
+        },
+        "RT_Char_Worker03_Clothing": {
+          "vertices": 312,
+          "triangles": 592,
+          "quads": 234,
+          "faces": 358,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.24102365970611572,
+            -0.16599999368190765,
+            0.007000000216066837
+          ],
+          "max": [
+            0.24102365970611572,
+            0.1039026528596878,
+            1.1168932914733887
+          ]
+        },
+        "RT_Char_Worker03_Hair": {
+          "vertices": 146,
+          "triangles": 288,
+          "quads": 126,
+          "faces": 162,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.27503183484077454,
+            -0.17744140326976776,
+            1.2727227210998535
+          ],
+          "max": [
+            0.253447949886322,
+            0.23092679679393768,
+            1.6597849130630493
+          ]
+        },
+        "Anchor_Hand_L.003": {
+          "anchor": [
+            0.49300000071525574,
+            -0.05999999865889549,
+            0.7709599733352661
+          ]
+        },
+        "Anchor_Hand_R.003": {
+          "anchor": [
+            -0.49300000071525574,
+            -0.05999999865889549,
+            0.7709599733352661
+          ]
+        },
+        "Anchor_Backpack.003": {
+          "anchor": [
+            0.0,
+            0.16300000250339508,
+            1.0049599409103394
+          ]
+        },
+        "Landmark_Pelvis.003": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.6927499771118164
+          ]
+        }
+      },
+      "collection": "RT_Char_Worker03"
+    },
+    "Worker04": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Workers\\RT_Char_Worker04.fbx",
+      "group": "Restoration Workers",
+      "objects": {
+        "RT_Char_Worker04_Body": {
+          "vertices": 1327,
+          "triangles": 2566,
+          "quads": 1070,
+          "faces": 1496,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.4431000053882599,
+            -0.19384223222732544,
+            0.12099999934434891
+          ],
+          "max": [
+            0.4431000053882599,
+            0.1668200045824051,
+            1.469539999961853
+          ]
+        },
+        "RT_Char_Worker04_Clothing": {
+          "vertices": 228,
+          "triangles": 432,
+          "quads": 168,
+          "faces": 264,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.1523427665233612,
+            -0.14499999582767487,
+            0.007000000216066837
+          ],
+          "max": [
+            0.1515698879957199,
+            0.07814275473356247,
+            0.9925816655158997
+          ]
+        },
+        "RT_Char_Worker04_Hair": {
+          "vertices": 331,
+          "triangles": 638,
+          "quads": 266,
+          "faces": 372,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.22638973593711853,
+            -0.18524427711963654,
+            1.1910706758499146
+          ],
+          "max": [
+            0.20730803906917572,
+            0.19916655123233795,
+            1.535205602645874
+          ]
+        },
+        "Anchor_Hand_L.004": {
+          "anchor": [
+            0.3970000147819519,
+            -0.05999999865889549,
+            0.6406099796295166
+          ]
+        },
+        "Anchor_Hand_R.004": {
+          "anchor": [
+            -0.3970000147819519,
+            -0.05999999865889549,
+            0.6406099796295166
+          ]
+        },
+        "Anchor_Backpack.004": {
+          "anchor": [
+            0.0,
+            0.16300000250339508,
+            0.8746100068092346
+          ]
+        },
+        "Landmark_Pelvis.004": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.6332499980926514
+          ]
+        }
+      },
+      "collection": "RT_Char_Worker04"
+    },
+    "Villager01": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Villagers\\RT_Char_Villager01.fbx",
+      "group": "Female Villagers",
+      "objects": {
+        "RT_Char_Villager01_Body": {
+          "vertices": 1373,
+          "triangles": 2650,
+          "quads": 1098,
+          "faces": 1552,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.44609999656677246,
+            -0.19881492853164673,
+            0.12099999934434891
+          ],
+          "max": [
+            0.44609999656677246,
+            0.1717199981212616,
+            1.4195200204849243
+          ]
+        },
+        "RT_Char_Villager01_Clothing": {
+          "vertices": 348,
+          "triangles": 656,
+          "quads": 245,
+          "faces": 411,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.1801135540008545,
+            -0.14499999582767487,
+            0.007000000216066837
+          ],
+          "max": [
+            0.1801135540008545,
+            0.12476500123739243,
+            0.9396800398826599
+          ]
+        },
+        "RT_Char_Villager01_Hair": {
+          "vertices": 475,
+          "triangles": 906,
+          "quads": 372,
+          "faces": 534,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.23530839383602142,
+            -0.1901848018169403,
+            0.7941300868988037
+          ],
+          "max": [
+            0.25387999415397644,
+            0.20468929409980774,
+            1.4852555990219116
+          ]
+        },
+        "Anchor_Hand_L.005": {
+          "anchor": [
+            0.4000000059604645,
+            -0.05999999865889549,
+            0.5886800289154053
+          ]
+        },
+        "Anchor_Hand_R.005": {
+          "anchor": [
+            -0.4000000059604645,
+            -0.05999999865889549,
+            0.5886800289154053
+          ]
+        },
+        "Anchor_Backpack.005": {
+          "anchor": [
+            0.0,
+            0.16300000250339508,
+            0.8226799964904785
+          ]
+        },
+        "Landmark_Pelvis.005": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.6119999885559082
+          ]
+        }
+      },
+      "collection": "RT_Char_Villager01"
+    },
+    "Villager02": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Villagers\\RT_Char_Villager02.fbx",
+      "group": "Female Villagers",
+      "objects": {
+        "RT_Char_Villager02_Body": {
+          "vertices": 1327,
+          "triangles": 2566,
+          "quads": 1070,
+          "faces": 1496,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.4400999844074249,
+            -0.19798249006271362,
+            0.12099999934434891
+          ],
+          "max": [
+            0.4400999844074249,
+            0.17073999345302582,
+            1.3996399641036987
+          ]
+        },
+        "RT_Char_Villager02_Clothing": {
+          "vertices": 286,
+          "triangles": 544,
+          "quads": 210,
+          "faces": 334,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.16142940521240234,
+            -0.14499999582767487,
+            0.007000000216066837
+          ],
+          "max": [
+            0.16142940521240234,
+            0.12476500123739243,
+            0.9312600493431091
+          ]
+        },
+        "RT_Char_Villager02_Hair": {
+          "vertices": 364,
+          "triangles": 700,
+          "quads": 286,
+          "faces": 414,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.24364270269870758,
+            -0.18910649418830872,
+            1.1102080345153809
+          ],
+          "max": [
+            0.22300465404987335,
+            0.2728033661842346,
+            1.459092617034912
+          ]
+        },
+        "Anchor_Hand_L.006": {
+          "anchor": [
+            0.39399999380111694,
+            -0.05999999865889549,
+            0.5802599787712097
+          ]
+        },
+        "Anchor_Hand_R.006": {
+          "anchor": [
+            -0.39399999380111694,
+            -0.05999999865889549,
+            0.5802599787712097
+          ]
+        },
+        "Anchor_Backpack.006": {
+          "anchor": [
+            0.0,
+            0.16300000250339508,
+            0.8142600059509277
+          ]
+        },
+        "Landmark_Pelvis.006": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.6035000085830688
+          ]
+        }
+      },
+      "collection": "RT_Char_Villager02"
+    },
+    "Villager03": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Villagers\\RT_Char_Villager03.fbx",
+      "group": "Female Villagers",
+      "objects": {
+        "RT_Char_Villager03_Body": {
+          "vertices": 1327,
+          "triangles": 2566,
+          "quads": 1070,
+          "faces": 1496,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.4730999767780304,
+            -0.19973447918891907,
+            0.12099999934434891
+          ],
+          "max": [
+            0.4730999767780304,
+            0.17270000278949738,
+            1.3999979496002197
+          ]
+        },
+        "RT_Char_Villager03_Clothing": {
+          "vertices": 286,
+          "triangles": 544,
+          "quads": 210,
+          "faces": 334,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.19510962069034576,
+            -0.14499999582767487,
+            0.007000000216066837
+          ],
+          "max": [
+            0.19510962069034576,
+            0.12476500123739243,
+            0.9838899970054626
+          ]
+        },
+        "RT_Char_Villager03_Hair": {
+          "vertices": 432,
+          "triangles": 848,
+          "quads": 366,
+          "faces": 482,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.28700000047683716,
+            -0.23051999509334564,
+            1.0868688821792603
+          ],
+          "max": [
+            0.31299999356269836,
+            0.2494799941778183,
+            1.5736581087112427
+          ]
+        },
+        "Anchor_Hand_L.007": {
+          "anchor": [
+            0.4269999861717224,
+            -0.05999999865889549,
+            0.632889986038208
+          ]
+        },
+        "Anchor_Hand_R.007": {
+          "anchor": [
+            -0.4269999861717224,
+            -0.05999999865889549,
+            0.632889986038208
+          ]
+        },
+        "Anchor_Backpack.007": {
+          "anchor": [
+            0.0,
+            0.16300000250339508,
+            0.866890013217926
+          ]
+        },
+        "Landmark_Pelvis.007": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.6332499980926514
+          ]
+        }
+      },
+      "collection": "RT_Char_Villager03"
+    },
+    "Villager04": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Villagers\\RT_Char_Villager04.fbx",
+      "group": "Female Villagers",
+      "objects": {
+        "RT_Char_Villager04_Body": {
+          "vertices": 1511,
+          "triangles": 2902,
+          "quads": 1182,
+          "faces": 1720,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.44110000133514404,
+            -0.20695392787456512,
+            0.12099999934434891
+          ],
+          "max": [
+            0.44110000133514404,
+            0.17956000566482544,
+            1.3596199750900269
+          ]
+        },
+        "RT_Char_Villager04_Clothing": {
+          "vertices": 286,
+          "triangles": 544,
+          "quads": 210,
+          "faces": 334,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.1901022344827652,
+            -0.14499999582767487,
+            0.007000000216066837
+          ],
+          "max": [
+            0.1901022344827652,
+            0.12476500123739243,
+            0.8974733948707581
+          ]
+        },
+        "RT_Char_Villager04_Hair": {
+          "vertices": 364,
+          "triangles": 700,
+          "quads": 286,
+          "faces": 414,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.23268897831439972,
+            -0.19816076755523682,
+            1.0557955503463745
+          ],
+          "max": [
+            0.2141280323266983,
+            0.28180357813835144,
+            1.4162315130233765
+          ]
+        },
+        "Anchor_Hand_L.008": {
+          "anchor": [
+            0.39500001072883606,
+            -0.05999999865889549,
+            0.5383300185203552
+          ]
+        },
+        "Anchor_Hand_R.008": {
+          "anchor": [
+            -0.39500001072883606,
+            -0.05999999865889549,
+            0.5383300185203552
+          ]
+        },
+        "Anchor_Backpack.008": {
+          "anchor": [
+            0.0,
+            0.16300000250339508,
+            0.7723299860954285
+          ]
+        },
+        "Landmark_Pelvis.008": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.5864999890327454
+          ]
+        }
+      },
+      "collection": "RT_Char_Villager04"
+    },
+    "Child01": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Children\\RT_Char_Child01.fbx",
+      "group": "Children",
+      "objects": {
+        "RT_Char_Child01_Body": {
+          "vertices": 1414,
+          "triangles": 2712,
+          "quads": 1115,
+          "faces": 1597,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.3530130088329315,
+            -0.19019000232219696,
+            0.1120000034570694
+          ],
+          "max": [
+            0.3530130088329315,
+            0.16290000081062317,
+            1.0597800016403198
+          ]
+        },
+        "RT_Char_Child01_Clothing": {
+          "vertices": 156,
+          "triangles": 292,
+          "quads": 114,
+          "faces": 178,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.12062140554189682,
+            -0.12904000282287598,
+            0.007000000216066837
+          ],
+          "max": [
+            0.12062140554189682,
+            0.06010095402598381,
+            0.6099600195884705
+          ]
+        },
+        "RT_Char_Child01_Hair": {
+          "vertices": 268,
+          "triangles": 516,
+          "quads": 216,
+          "faces": 300,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.22514137625694275,
+            -0.18111839890480042,
+            0.7804123163223267
+          ],
+          "max": [
+            0.20628732442855835,
+            0.19356876611709595,
+            1.120767593383789
+          ]
+        },
+        "Anchor_Hand_L.009": {
+          "anchor": [
+            0.31474998593330383,
+            -0.05999999865889549,
+            0.3012000024318695
+          ]
+        },
+        "Anchor_Hand_R.009": {
+          "anchor": [
+            -0.31474998593330383,
+            -0.05999999865889549,
+            0.3012000024318695
+          ]
+        },
+        "Anchor_Backpack.009": {
+          "anchor": [
+            0.0,
+            0.16300000250339508,
+            0.4877699911594391
+          ]
+        },
+        "Landmark_Pelvis.009": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.44495999813079834
+          ]
+        }
+      },
+      "collection": "RT_Char_Child01"
+    },
+    "Child02": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Children\\RT_Char_Child02.fbx",
+      "group": "Children",
+      "objects": {
+        "RT_Char_Child02_Body": {
+          "vertices": 1414,
+          "triangles": 2712,
+          "quads": 1115,
+          "faces": 1597,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.3400129973888397,
+            -0.18531489372253418,
+            0.1120000034570694
+          ],
+          "max": [
+            0.3400129973888397,
+            0.15800000727176666,
+            0.9898599982261658
+          ]
+        },
+        "RT_Char_Child02_Clothing": {
+          "vertices": 262,
+          "triangles": 492,
+          "quads": 194,
+          "faces": 298,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.1368533819913864,
+            -0.16599999368190765,
+            0.007000000216066837
+          ],
+          "max": [
+            0.1368533819913864,
+            0.09856100380420685,
+            0.5409297943115234
+          ]
+        },
+        "RT_Char_Child02_Hair": {
+          "vertices": 334,
+          "triangles": 640,
+          "quads": 264,
+          "faces": 376,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.25924402475357056,
+            -0.17609941959381104,
+            0.6120923757553101
+          ],
+          "max": [
+            0.25924402475357056,
+            0.18825897574424744,
+            1.0429490804672241
+          ]
+        },
+        "Anchor_Hand_L.010": {
+          "anchor": [
+            0.3017500042915344,
+            -0.05999999865889549,
+            0.23892000317573547
+          ]
+        },
+        "Anchor_Hand_R.010": {
+          "anchor": [
+            -0.3017500042915344,
+            -0.05999999865889549,
+            0.23892000317573547
+          ]
+        },
+        "Anchor_Backpack.010": {
+          "anchor": [
+            0.0,
+            0.16300000250339508,
+            0.42548999190330505
+          ]
+        },
+        "Landmark_Pelvis.010": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.4161199927330017
+          ]
+        }
+      },
+      "collection": "RT_Char_Child02"
+    },
+    "AI_Scanner": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Equipment\\RT_Equip_AI_Scanner.fbx",
+      "group": "AI Scanner",
+      "objects": {
+        "RT_Equip_AI_Scanner_Mesh": {
+          "vertices": 551,
+          "triangles": 1046,
+          "quads": 399,
+          "faces": 647,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP",
+            "RT_ScannerScreen_URP"
+          ],
+          "min": [
+            -0.06499999761581421,
+            -0.0494999997317791,
+            -0.0860000029206276
+          ],
+          "max": [
+            0.06499999761581421,
+            0.04014899954199791,
+            0.15600000321865082
+          ]
+        },
+        "Grip_Point": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Attachment_Hand_R": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Scan_Emission_Point": {
+          "anchor": [
+            0.0,
+            0.0020000000949949026,
+            0.16099999845027924
+          ]
+        }
+      },
+      "collection": "RT_Equip_AI_Scanner"
+    },
+    "Field_Backpack": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Equipment\\RT_Equip_Field_Backpack.fbx",
+      "group": "Equipment",
+      "objects": {
+        "RT_Equip_Field_Backpack_Mesh": {
+          "vertices": 342,
+          "triangles": 656,
+          "quads": 258,
+          "faces": 398,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.14800000190734863,
+            -0.08522500097751617,
+            -0.1640000194311142
+          ],
+          "max": [
+            0.14800000190734863,
+            0.12999999523162842,
+            0.1756313443183899
+          ]
+        },
+        "Back_Mount": {
+          "anchor": [
+            0.0,
+            -0.07000000029802322,
+            0.0
+          ]
+        }
+      },
+      "collection": "RT_Equip_Field_Backpack"
+    },
+    "Hammer": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Equipment\\RT_Equip_Hammer.fbx",
+      "group": "Equipment",
+      "objects": {
+        "RT_Equip_Hammer_Mesh": {
+          "vertices": 152,
+          "triangles": 292,
+          "quads": 119,
+          "faces": 165,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.1080000028014183,
+            -0.0430000014603138,
+            -0.13300000131130219
+          ],
+          "max": [
+            0.13300000131130219,
+            0.0430000014603138,
+            0.23499588668346405
+          ]
+        },
+        "Grip_Point.001": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Attachment_Hand_R.001": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Work_Contact": {
+          "anchor": [
+            -0.10899999737739563,
+            0.0,
+            0.19099999964237213
+          ]
+        }
+      },
+      "collection": "RT_Equip_Hammer"
+    },
+    "Rake": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Equipment\\RT_Equip_Rake.fbx",
+      "group": "Equipment",
+      "objects": {
+        "RT_Equip_Rake_Mesh": {
+          "vertices": 260,
+          "triangles": 484,
+          "quads": 174,
+          "faces": 310,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.1863470822572708,
+            -0.11654085665941238,
+            -0.19599999487400055
+          ],
+          "max": [
+            0.1863470822572708,
+            0.020999999716877937,
+            0.8742321133613586
+          ]
+        },
+        "Grip_Point.002": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Attachment_Hand_R.002": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Work_Contact.001": {
+          "anchor": [
+            0.0,
+            -0.1080000028014183,
+            0.8560000061988831
+          ]
+        },
+        "Secondary_Grip": {
+          "anchor": [
+            0.004000000189989805,
+            -0.009999999776482582,
+            0.2549999952316284
+          ]
+        }
+      },
+      "collection": "RT_Equip_Rake"
+    },
+    "Litter_Grabber": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Equipment\\RT_Equip_Litter_Grabber.fbx",
+      "group": "Equipment",
+      "objects": {
+        "RT_Equip_Litter_Grabber_Mesh": {
+          "vertices": 193,
+          "triangles": 366,
+          "quads": 135,
+          "faces": 231,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.07954252511262894,
+            -0.09889356046915054,
+            -0.1072264015674591
+          ],
+          "max": [
+            0.07954252511262894,
+            0.04618021473288536,
+            0.7434473037719727
+          ]
+        },
+        "Grip_Point.003": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Attachment_Hand_R.003": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Work_Contact.002": {
+          "anchor": [
+            0.0,
+            -0.08500000089406967,
+            0.7350000143051147
+          ]
+        }
+      },
+      "collection": "RT_Equip_Litter_Grabber"
+    },
+    "Shovel": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Equipment\\RT_Equip_Shovel.fbx",
+      "group": "Equipment",
+      "objects": {
+        "RT_Equip_Shovel_Mesh": {
+          "vertices": 96,
+          "triangles": 180,
+          "quads": 65,
+          "faces": 103,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.12300000339746475,
+            -0.04999920725822449,
+            -0.19599999487400055
+          ],
+          "max": [
+            0.12300000339746475,
+            0.020999999716877937,
+            0.7879999876022339
+          ]
+        },
+        "Grip_Point.004": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Attachment_Hand_R.004": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Work_Contact.003": {
+          "anchor": [
+            0.0,
+            -0.014999999664723873,
+            0.7850000262260437
+          ]
+        },
+        "Secondary_Grip.001": {
+          "anchor": [
+            0.004000000189989805,
+            -0.009999999776482582,
+            0.2549999952316284
+          ]
+        }
+      },
+      "collection": "RT_Equip_Shovel"
+    },
+    "Toolbox": {
+      "file": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6D\\Equipment\\RT_Equip_Toolbox.fbx",
+      "group": "Equipment",
+      "objects": {
+        "RT_Equip_Toolbox_Mesh": {
+          "vertices": 198,
+          "triangles": 376,
+          "quads": 146,
+          "faces": 230,
+          "bad_edges": 0,
+          "nonmanifold_wires": 0,
+          "loose_vertices": 0,
+          "degenerate": 0,
+          "uv": "ReTropica_Atlas",
+          "materials": [
+            "RT_CharacterAtlas_URP"
+          ],
+          "min": [
+            -0.22699999809265137,
+            -0.14300000667572021,
+            -0.23350000381469727
+          ],
+          "max": [
+            0.22699999809265137,
+            0.12800000607967377,
+            0.12374739348888397
+          ]
+        },
+        "Grip_Point.005": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.10400000214576721
+          ]
+        },
+        "Attachment_Hand_R.005": {
+          "anchor": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "collection": "RT_Equip_Toolbox"
+    }
+  },
+  "unity": {
+    "RT_Char_Child01": {
+      "model_guid": "6ccb3967994f4b844a8dc2da2ef3c41f",
+      "prefab_guid": "8168c00e9995fb54c84b068cb25083ef",
+      "meshes": {
+        "RT_Char_Child01_Body": {
+          "id": -3880200850189239164,
+          "verts": 3112,
+          "triangles": 2712,
+          "min": [
+            -0.353,
+            0.112,
+            -0.1902
+          ],
+          "max": [
+            0.353,
+            1.0598,
+            0.1629
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Child01_Clothing": {
+          "id": 8174364916783579343,
+          "verts": 394,
+          "triangles": 292,
+          "min": [
+            -0.1206,
+            0.007,
+            -0.129
+          ],
+          "max": [
+            0.1206,
+            0.61,
+            0.0601
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Child01_Hair": {
+          "id": -8909738625620078718,
+          "verts": 556,
+          "triangles": 516,
+          "min": [
+            -0.2251,
+            0.7804,
+            -0.1811
+          ],
+          "max": [
+            0.2063,
+            1.1208,
+            0.1936
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Anchor_Backpack:(0.0000, 0.4878, 0.1630);Anchor_Hand_L:(0.3148, 0.3012, -0.0600);Anchor_Hand_R:(-0.3148, 0.3012, -0.0600);Landmark_Pelvis:(0.0000, 0.4450, 0.0000)"
+    },
+    "RT_Char_Child02": {
+      "model_guid": "07293273fd0afcb4d8dda15a01b7bcfd",
+      "prefab_guid": "464c19ca7d626e24eb7519832bd9eb91",
+      "meshes": {
+        "RT_Char_Child02_Body": {
+          "id": -6261560975142676942,
+          "verts": 3113,
+          "triangles": 2712,
+          "min": [
+            -0.34,
+            0.112,
+            -0.1853
+          ],
+          "max": [
+            0.34,
+            0.9899,
+            0.158
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Child02_Clothing": {
+          "id": -4017704014391884914,
+          "verts": 635,
+          "triangles": 492,
+          "min": [
+            -0.1369,
+            0.007,
+            -0.166
+          ],
+          "max": [
+            0.1369,
+            0.5409,
+            0.0986
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Child02_Hair": {
+          "id": -6095652779306882862,
+          "verts": 711,
+          "triangles": 640,
+          "min": [
+            -0.2592,
+            0.6121,
+            -0.1761
+          ],
+          "max": [
+            0.2592,
+            1.0429,
+            0.1883
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Anchor_Backpack:(0.0000, 0.4255, 0.1630);Anchor_Hand_L:(0.3018, 0.2389, -0.0600);Anchor_Hand_R:(-0.3018, 0.2389, -0.0600);Landmark_Pelvis:(0.0000, 0.4161, 0.0000)"
+    },
+    "RT_Equip_AI_Scanner": {
+      "model_guid": "8c0b11968abea714ab635c2b19723443",
+      "prefab_guid": "2e9b09177fe1dba4f946220995639b2c",
+      "meshes": {
+        "RT_Equip_AI_Scanner_Mesh": {
+          "id": -4298271554778059428,
+          "verts": 1522,
+          "triangles": 1046,
+          "min": [
+            -0.065,
+            -0.086,
+            -0.0495
+          ],
+          "max": [
+            0.065,
+            0.156,
+            0.0401
+          ],
+          "material_slots": 2,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Attachment_Hand_R:(0.0000, 0.0000, 0.0000);Grip_Point:(0.0000, 0.0000, 0.0000);Scan_Emission_Point:(0.0000, 0.1610, 0.0020)"
+    },
+    "RT_Equip_Field_Backpack": {
+      "model_guid": "b5e0188dbed5a90448fe2f0c2f9cf8c4",
+      "prefab_guid": "9e8563927d195cb4d98ba53420761a77",
+      "meshes": {
+        "RT_Equip_Field_Backpack_Mesh": {
+          "id": -6745088949626663849,
+          "verts": 879,
+          "triangles": 656,
+          "min": [
+            -0.148,
+            -0.164,
+            -0.0852
+          ],
+          "max": [
+            0.148,
+            0.1756,
+            0.13
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Back_Mount:(0.0000, 0.0000, -0.0700)"
+    },
+    "RT_Equip_Hammer": {
+      "model_guid": "53d59fdbfe7878a4c9aed57d35385910",
+      "prefab_guid": "6d9e7fba849a18b4e84119ff29df85af",
+      "meshes": {
+        "RT_Equip_Hammer_Mesh": {
+          "id": -8633445460620567440,
+          "verts": 319,
+          "triangles": 292,
+          "min": [
+            -0.108,
+            -0.133,
+            -0.043
+          ],
+          "max": [
+            0.133,
+            0.235,
+            0.043
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Attachment_Hand_R:(0.0000, 0.0000, 0.0000);Grip_Point:(0.0000, 0.0000, 0.0000);Work_Contact:(-0.1090, 0.1910, 0.0000)"
+    },
+    "RT_Equip_Litter_Grabber": {
+      "model_guid": "54a62a71bc769d847a951bf010d1b710",
+      "prefab_guid": "058a71b5496f26e47a418b61a0e0ce4b",
+      "meshes": {
+        "RT_Equip_Litter_Grabber_Mesh": {
+          "id": -6318610398922137929,
+          "verts": 530,
+          "triangles": 366,
+          "min": [
+            -0.0795,
+            -0.1072,
+            -0.0989
+          ],
+          "max": [
+            0.0795,
+            0.7434,
+            0.0462
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Attachment_Hand_R:(0.0000, 0.0000, 0.0000);Grip_Point:(0.0000, 0.0000, 0.0000);Work_Contact:(0.0000, 0.7350, -0.0850)"
+    },
+    "RT_Equip_Rake": {
+      "model_guid": "b3754fea6627d0448aac085302fc1e46",
+      "prefab_guid": "d0dbd20f81f4b6b41b1af1d74f0c78bb",
+      "meshes": {
+        "RT_Equip_Rake_Mesh": {
+          "id": -7441176927355685575,
+          "verts": 692,
+          "triangles": 484,
+          "min": [
+            -0.1863,
+            -0.196,
+            -0.1165
+          ],
+          "max": [
+            0.1863,
+            0.8742,
+            0.021
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Attachment_Hand_R:(0.0000, 0.0000, 0.0000);Grip_Point:(0.0000, 0.0000, 0.0000);Secondary_Grip:(0.0040, 0.2550, -0.0100);Work_Contact:(0.0000, 0.8560, -0.1080)"
+    },
+    "RT_Equip_Shovel": {
+      "model_guid": "cea424100c046ae4cb973612bd164014",
+      "prefab_guid": "740db922becc8ec43bba4d0815d6a673",
+      "meshes": {
+        "RT_Equip_Shovel_Mesh": {
+          "id": 6822305988268604787,
+          "verts": 239,
+          "triangles": 180,
+          "min": [
+            -0.123,
+            -0.196,
+            -0.05
+          ],
+          "max": [
+            0.123,
+            0.788,
+            0.021
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Attachment_Hand_R:(0.0000, 0.0000, 0.0000);Grip_Point:(0.0000, 0.0000, 0.0000);Secondary_Grip:(0.0040, 0.2550, -0.0100);Work_Contact:(0.0000, 0.7850, -0.0150)"
+    },
+    "RT_Equip_Toolbox": {
+      "model_guid": "47c7d2d70a37cd4468166d0ff0b55c7c",
+      "prefab_guid": "104f2e92cf5bf8a45aaf4ef859366732",
+      "meshes": {
+        "RT_Equip_Toolbox_Mesh": {
+          "id": 8314045905602171254,
+          "verts": 534,
+          "triangles": 376,
+          "min": [
+            -0.227,
+            -0.2335,
+            -0.143
+          ],
+          "max": [
+            0.227,
+            0.1237,
+            0.128
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Attachment_Hand_R:(0.0000, 0.0000, 0.0000);Grip_Point:(0.0000, 0.1040, 0.0000)"
+    },
+    "RT_Char_Player": {
+      "model_guid": "26cfcd26313148d46a8b8a9e49834bf2",
+      "prefab_guid": "dfcf34f042b6dd2488353684a1abe4aa",
+      "meshes": {
+        "RT_Char_Player_Body": {
+          "id": -5271904925030115415,
+          "verts": 3525,
+          "triangles": 3172,
+          "min": [
+            -0.4631,
+            0.121,
+            -0.2145
+          ],
+          "max": [
+            0.4631,
+            1.4293,
+            0.1874
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Player_Clothing": {
+          "id": -7777158488627894828,
+          "verts": 1599,
+          "triangles": 1128,
+          "min": [
+            -0.4095,
+            0.007,
+            -0.164
+          ],
+          "max": [
+            0.4095,
+            0.9331,
+            0.1115
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Player_Hair": {
+          "id": 944521051691688096,
+          "verts": 938,
+          "triangles": 874,
+          "min": [
+            -0.2639,
+            1.114,
+            -0.2063
+          ],
+          "max": [
+            0.2447,
+            1.5048,
+            0.2227
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Anchor_Backpack:(0.0000, 0.8095, 0.1630);Anchor_Hand_L:(0.4170, 0.5755, -0.0600);Anchor_Hand_R:(-0.4170, 0.5755, -0.0600);Landmark_Pelvis:(0.0000, 0.6163, 0.0000)"
+    },
+    "RT_Char_Villager01": {
+      "model_guid": "65ff923909e55754da5a4861606471de",
+      "prefab_guid": "6f589797ada36184cb1d9c09b885b35a",
+      "meshes": {
+        "RT_Char_Villager01_Body": {
+          "id": 69554886240557455,
+          "verts": 2913,
+          "triangles": 2650,
+          "min": [
+            -0.4461,
+            0.121,
+            -0.1988
+          ],
+          "max": [
+            0.4461,
+            1.4195,
+            0.1717
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Villager01_Clothing": {
+          "id": -9029074859125646044,
+          "verts": 899,
+          "triangles": 656,
+          "min": [
+            -0.1801,
+            0.007,
+            -0.145
+          ],
+          "max": [
+            0.1801,
+            0.9397,
+            0.1248
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Villager01_Hair": {
+          "id": 4807406148824984431,
+          "verts": 1012,
+          "triangles": 906,
+          "min": [
+            -0.2353,
+            0.7941,
+            -0.1902
+          ],
+          "max": [
+            0.2539,
+            1.4853,
+            0.2047
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Anchor_Backpack:(0.0000, 0.8227, 0.1630);Anchor_Hand_L:(0.4000, 0.5887, -0.0600);Anchor_Hand_R:(-0.4000, 0.5887, -0.0600);Landmark_Pelvis:(0.0000, 0.6120, 0.0000)"
+    },
+    "RT_Char_Villager02": {
+      "model_guid": "61827976ee2ea2a49b61a9f856753dde",
+      "prefab_guid": "9e109899e2a8837438d83ac07ca9afe8",
+      "meshes": {
+        "RT_Char_Villager02_Body": {
+          "id": 6223471746292238728,
+          "verts": 2781,
+          "triangles": 2566,
+          "min": [
+            -0.4401,
+            0.121,
+            -0.198
+          ],
+          "max": [
+            0.4401,
+            1.3996,
+            0.1707
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Villager02_Clothing": {
+          "id": 8223891530710780539,
+          "verts": 709,
+          "triangles": 544,
+          "min": [
+            -0.1614,
+            0.007,
+            -0.145
+          ],
+          "max": [
+            0.1614,
+            0.9313,
+            0.1248
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Villager02_Hair": {
+          "id": -8016442577642612289,
+          "verts": 788,
+          "triangles": 700,
+          "min": [
+            -0.2436,
+            1.1102,
+            -0.1891
+          ],
+          "max": [
+            0.223,
+            1.4591,
+            0.2728
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Anchor_Backpack:(0.0000, 0.8143, 0.1630);Anchor_Hand_L:(0.3940, 0.5803, -0.0600);Anchor_Hand_R:(-0.3940, 0.5803, -0.0600);Landmark_Pelvis:(0.0000, 0.6035, 0.0000)"
+    },
+    "RT_Char_Villager03": {
+      "model_guid": "5b95daab8278ec64db672a937832be30",
+      "prefab_guid": "11104aa629189f04bb95337cb92d617b",
+      "meshes": {
+        "RT_Char_Villager03_Body": {
+          "id": -5878865255195014435,
+          "verts": 2781,
+          "triangles": 2566,
+          "min": [
+            -0.4731,
+            0.121,
+            -0.1997
+          ],
+          "max": [
+            0.4731,
+            1.4,
+            0.1727
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Villager03_Clothing": {
+          "id": 4440135084659149875,
+          "verts": 709,
+          "triangles": 544,
+          "min": [
+            -0.1951,
+            0.007,
+            -0.145
+          ],
+          "max": [
+            0.1951,
+            0.9839,
+            0.1248
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Villager03_Hair": {
+          "id": -6614944298068582470,
+          "verts": 941,
+          "triangles": 848,
+          "min": [
+            -0.287,
+            1.0869,
+            -0.2305
+          ],
+          "max": [
+            0.313,
+            1.5737,
+            0.2495
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Anchor_Backpack:(0.0000, 0.8669, 0.1630);Anchor_Hand_L:(0.4270, 0.6329, -0.0600);Anchor_Hand_R:(-0.4270, 0.6329, -0.0600);Landmark_Pelvis:(0.0000, 0.6333, 0.0000)"
+    },
+    "RT_Char_Villager04": {
+      "model_guid": "5a9dde8a17b09d744be7ff32858a53cb",
+      "prefab_guid": "f82e04e0e1d40a44094d216ea23f141b",
+      "meshes": {
+        "RT_Char_Villager04_Body": {
+          "id": -4581829966582809464,
+          "verts": 3309,
+          "triangles": 2902,
+          "min": [
+            -0.4411,
+            0.121,
+            -0.207
+          ],
+          "max": [
+            0.4411,
+            1.3596,
+            0.1796
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Villager04_Clothing": {
+          "id": -6486560291068602723,
+          "verts": 709,
+          "triangles": 544,
+          "min": [
+            -0.1901,
+            0.007,
+            -0.145
+          ],
+          "max": [
+            0.1901,
+            0.8975,
+            0.1248
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Villager04_Hair": {
+          "id": 4349514021200130916,
+          "verts": 788,
+          "triangles": 700,
+          "min": [
+            -0.2327,
+            1.0558,
+            -0.1982
+          ],
+          "max": [
+            0.2141,
+            1.4162,
+            0.2818
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Anchor_Backpack:(0.0000, 0.7723, 0.1630);Anchor_Hand_L:(0.3950, 0.5383, -0.0600);Anchor_Hand_R:(-0.3950, 0.5383, -0.0600);Landmark_Pelvis:(0.0000, 0.5865, 0.0000)"
+    },
+    "RT_Char_Worker01": {
+      "model_guid": "567be9b1fb51f8c4d93594d95d23276b",
+      "prefab_guid": "ba516e423d545b147879829f9d192e14",
+      "meshes": {
+        "RT_Char_Worker01_Body": {
+          "id": -1036790498940840121,
+          "verts": 2851,
+          "triangles": 2566,
+          "min": [
+            -0.4891,
+            0.121,
+            -0.208
+          ],
+          "max": [
+            0.4891,
+            1.4133,
+            0.1805
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Worker01_Clothing": {
+          "id": -8526388665669339925,
+          "verts": 641,
+          "triangles": 464,
+          "min": [
+            -0.201,
+            0.007,
+            -0.145
+          ],
+          "max": [
+            0.201,
+            1.0075,
+            0.0781
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Worker01_Hair": {
+          "id": -4404581278519775623,
+          "verts": 773,
+          "triangles": 720,
+          "min": [
+            -0.282,
+            1.1982,
+            -0.2264
+          ],
+          "max": [
+            0.308,
+            1.6399,
+            0.2456
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Anchor_Backpack:(0.0000, 0.8962, 0.1630);Anchor_Hand_L:(0.4430, 0.6622, -0.0600);Anchor_Hand_R:(-0.4430, 0.6622, -0.0600);Landmark_Pelvis:(0.0000, 0.6375, 0.0000)"
+    },
+    "RT_Char_Worker02": {
+      "model_guid": "078d3a634a1981b4a8f60f83f7a5fa1b",
+      "prefab_guid": "437138986e404f94598a194219238a3c",
+      "meshes": {
+        "RT_Char_Worker02_Body": {
+          "id": -2928458574471505708,
+          "verts": 2781,
+          "triangles": 2566,
+          "min": [
+            -0.4761,
+            0.121,
+            -0.2029
+          ],
+          "max": [
+            0.4761,
+            1.4396,
+            0.1756
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Worker02_Clothing": {
+          "id": 3344091245938620064,
+          "verts": 550,
+          "triangles": 432,
+          "min": [
+            -0.1806,
+            0.007,
+            -0.145
+          ],
+          "max": [
+            0.1806,
+            0.9684,
+            0.0781
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Worker02_Hair": {
+          "id": 5181223647253411662,
+          "verts": 557,
+          "triangles": 464,
+          "min": [
+            -0.2851,
+            1.1115,
+            -0.166
+          ],
+          "max": [
+            0.223,
+            1.489,
+            0.209
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Anchor_Backpack:(0.0000, 0.8504, 0.1630);Anchor_Hand_L:(0.4300, 0.6164, -0.0600);Anchor_Hand_R:(-0.4300, 0.6164, -0.0600);Landmark_Pelvis:(0.0000, 0.6205, 0.0000)"
+    },
+    "RT_Char_Worker03": {
+      "model_guid": "1e3c8819f2245f444a716a3debe2df70",
+      "prefab_guid": "49b09ef4b12ac2649b8a53ae66d3d629",
+      "meshes": {
+        "RT_Char_Worker03_Body": {
+          "id": -5357622039369385587,
+          "verts": 2781,
+          "triangles": 2566,
+          "min": [
+            -0.5391,
+            0.121,
+            -0.2217
+          ],
+          "max": [
+            0.5391,
+            1.6094,
+            0.1943
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Worker03_Clothing": {
+          "id": 688987983483614242,
+          "verts": 734,
+          "triangles": 592,
+          "min": [
+            -0.241,
+            0.007,
+            -0.166
+          ],
+          "max": [
+            0.241,
+            1.1169,
+            0.1039
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Worker03_Hair": {
+          "id": 5264130392755554991,
+          "verts": 279,
+          "triangles": 288,
+          "min": [
+            -0.275,
+            1.2727,
+            -0.1774
+          ],
+          "max": [
+            0.2534,
+            1.6598,
+            0.2309
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Anchor_Backpack:(0.0000, 1.0050, 0.1630);Anchor_Hand_L:(0.4930, 0.7710, -0.0600);Anchor_Hand_R:(-0.4930, 0.7710, -0.0600);Landmark_Pelvis:(0.0000, 0.6928, 0.0000)"
+    },
+    "RT_Char_Worker04": {
+      "model_guid": "2c4d7415f263b8649bb7e201a2237f3a",
+      "prefab_guid": "1860bc6d428b65346b2dbb569012017c",
+      "meshes": {
+        "RT_Char_Worker04_Body": {
+          "id": -3797642942491443020,
+          "verts": 2851,
+          "triangles": 2566,
+          "min": [
+            -0.4431,
+            0.121,
+            -0.1938
+          ],
+          "max": [
+            0.4431,
+            1.4695,
+            0.1668
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Worker04_Clothing": {
+          "id": -3508177472965380783,
+          "verts": 550,
+          "triangles": 432,
+          "min": [
+            -0.1523,
+            0.007,
+            -0.145
+          ],
+          "max": [
+            0.1516,
+            0.9926,
+            0.0781
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        },
+        "RT_Char_Worker04_Hair": {
+          "id": 4171584914745816430,
+          "verts": 689,
+          "triangles": 638,
+          "min": [
+            -0.2264,
+            1.1911,
+            -0.1852
+          ],
+          "max": [
+            0.2073,
+            1.5352,
+            0.1992
+          ],
+          "material_slots": 1,
+          "uv": true,
+          "normal": true
+        }
+      },
+      "anchors": "Anchor_Backpack:(0.0000, 0.8746, 0.1630);Anchor_Hand_L:(0.3970, 0.6406, -0.0600);Anchor_Hand_R:(-0.3970, 0.6406, -0.0600);Landmark_Pelvis:(0.0000, 0.6333, 0.0000)"
+    }
+  },
+  "source": {
+    "absolute": "C:\\gamedev\\ReTropica\\ArtSource\\Blender\\Characters\\Phase-6D\\ReTropica_Characters_6D.blend",
+    "bytes": 694688,
+    "sha256": "f1b993ae6ca486ea55faecb750d3939e95e155d44d98289f83e975e1fd49d99d",
+    "saved": "2026-11-26T16:16:43.822915+07:00",
+    "scene": "ReTropica | Characters 6D",
+    "collections": 25,
+    "group_labels": [
+      "Phase 6D | Player",
+      "Phase 6D | Restoration Workers",
+      "Phase 6D | Female Villagers",
+      "Phase 6D | Children",
+      "Phase 6D | AI Scanner",
+      "Phase 6D | Equipment",
+      "Phase 6D | Character Showcase"
+    ],
+    "meshes": 40,
+    "atlas": "RT_CharacterAtlas_6D",
+    "atlas_size": [
+      1024,
+      1024
+    ],
+    "atlas_packed_bytes": 78476,
+    "atlas_pixels": [
+      0.76863,
+      0.3451,
+      0.26667,
+      1.0,
+      0.77647,
+      0.35294,
+      0.27451,
+      1.0,
+      0.78039,
+      0.35686,
+      0.27843,
+      1.0
+    ],
+    "blender": "5.3.0",
+    "dirty": false,
+    "characters": {
+      "RT_Char_Player": {
+        "collection": "Phase 6D | Player",
+        "objects": [
+          {
+            "mesh": "RT_Char_Player_Body",
+            "vertices": 1644,
+            "faces": 1865,
+            "triangles": 3172,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Player_Clothing",
+            "vertices": 598,
+            "faces": 709,
+            "triangles": 1128,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Player_Hair",
+            "vertices": 451,
+            "faces": 510,
+            "triangles": 874,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Player",
+          "display_name": "Penjelajah",
+          "nominal_height_m": 1.45,
+          "landmarks": "{\"hips\": [0, 0, 0.61625], \"shoulder_plane\": 0.89652, \"chin\": 0.97852, \"arms\": {\"L\": {\"shoulder\": [0.241, 0.005, 0.85452], \"elbow\": [0.32799999999999996, -0.015, 0.7155199999999999], \"hand\": [0.417, -0.06, 0.5755199999999999]}, \"R\": {\"shoulder\": [-0.241, 0.005, 0.85452], \"elbow\": [-0.32799999999999996, -0.015, 0.7155199999999999], \"hand\": [-0.417, -0.06, 0.5755199999999999]}}}"
+        }
+      },
+      "RT_Char_Worker01": {
+        "collection": "Phase 6D | Restoration Workers",
+        "objects": [
+          {
+            "mesh": "RT_Char_Worker01_Body",
+            "vertices": 1327,
+            "faces": 1496,
+            "triangles": 2566,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Worker01_Clothing",
+            "vertices": 246,
+            "faces": 286,
+            "triangles": 464,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Worker01_Hair",
+            "vertices": 364,
+            "faces": 402,
+            "triangles": 720,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Restoration Workers",
+          "display_name": "Pekerja \u00b7 Topi Jerami",
+          "nominal_height_m": 1.5,
+          "landmarks": "{\"hips\": [0, 0, 0.6375], \"shoulder_plane\": 0.9831899999999999, \"chin\": 1.0651899999999999, \"arms\": {\"L\": {\"shoulder\": [0.267, 0.005, 0.9411899999999999], \"elbow\": [0.354, -0.015, 0.8021899999999998], \"hand\": [0.443, -0.06, 0.6621899999999998]}, \"R\": {\"shoulder\": [-0.267, 0.005, 0.9411899999999999], \"elbow\": [-0.354, -0.015, 0.8021899999999998], \"hand\": [-0.443, -0.06, 0.6621899999999998]}}}"
+        }
+      },
+      "RT_Char_Worker02": {
+        "collection": "Phase 6D | Restoration Workers",
+        "objects": [
+          {
+            "mesh": "RT_Char_Worker02_Body",
+            "vertices": 1327,
+            "faces": 1496,
+            "triangles": 2566,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Worker02_Clothing",
+            "vertices": 228,
+            "faces": 264,
+            "triangles": 432,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Worker02_Hair",
+            "vertices": 238,
+            "faces": 277,
+            "triangles": 464,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Restoration Workers",
+          "display_name": "Pekerja \u00b7 Ikat Kepala",
+          "nominal_height_m": 1.46,
+          "landmarks": "{\"hips\": [0, 0, 0.6204999999999999], \"shoulder_plane\": 0.9374000000000001, \"chin\": 1.0194, \"arms\": {\"L\": {\"shoulder\": [0.254, 0.005, 0.8954000000000001], \"elbow\": [0.34099999999999997, -0.015, 0.7564000000000001], \"hand\": [0.43, -0.06, 0.6164000000000001]}, \"R\": {\"shoulder\": [-0.254, 0.005, 0.8954000000000001], \"elbow\": [-0.34099999999999997, -0.015, 0.7564000000000001], \"hand\": [-0.43, -0.06, 0.6164000000000001]}}}"
+        }
+      },
+      "RT_Char_Worker03": {
+        "collection": "Phase 6D | Restoration Workers",
+        "objects": [
+          {
+            "mesh": "RT_Char_Worker03_Body",
+            "vertices": 1327,
+            "faces": 1496,
+            "triangles": 2566,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Worker03_Clothing",
+            "vertices": 312,
+            "faces": 358,
+            "triangles": 592,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Worker03_Hair",
+            "vertices": 146,
+            "faces": 162,
+            "triangles": 288,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Restoration Workers",
+          "display_name": "Pekerja \u00b7 Apron",
+          "nominal_height_m": 1.63,
+          "landmarks": "{\"hips\": [0, 0, 0.69275], \"shoulder_plane\": 1.0919599999999998, \"chin\": 1.17396, \"arms\": {\"L\": {\"shoulder\": [0.317, 0.005, 1.0499599999999998], \"elbow\": [0.404, -0.015, 0.9109599999999998], \"hand\": [0.493, -0.06, 0.7709599999999998]}, \"R\": {\"shoulder\": [-0.317, 0.005, 1.0499599999999998], \"elbow\": [-0.404, -0.015, 0.9109599999999998], \"hand\": [-0.493, -0.06, 0.7709599999999998]}}}"
+        }
+      },
+      "RT_Char_Worker04": {
+        "collection": "Phase 6D | Restoration Workers",
+        "objects": [
+          {
+            "mesh": "RT_Char_Worker04_Body",
+            "vertices": 1327,
+            "faces": 1496,
+            "triangles": 2566,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Worker04_Clothing",
+            "vertices": 228,
+            "faces": 264,
+            "triangles": 432,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Worker04_Hair",
+            "vertices": 331,
+            "faces": 372,
+            "triangles": 638,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Restoration Workers",
+          "display_name": "Pekerja \u00b7 Muda",
+          "nominal_height_m": 1.49,
+          "landmarks": "{\"hips\": [0, 0, 0.63325], \"shoulder_plane\": 0.96161, \"chin\": 1.04361, \"arms\": {\"L\": {\"shoulder\": [0.22099999999999997, 0.005, 0.9196099999999999], \"elbow\": [0.30799999999999994, -0.015, 0.7806099999999999], \"hand\": [0.39699999999999996, -0.06, 0.6406099999999999]}, \"R\": {\"shoulder\": [-0.22099999999999997, 0.005, 0.9196099999999999], \"elbow\": [-0.30799999999999994, -0.015, 0.7806099999999999], \"hand\": [-0.39699999999999996, -0.06, 0.6406099999999999]}}}"
+        }
+      },
+      "RT_Char_Villager01": {
+        "collection": "Phase 6D | Female Villagers",
+        "objects": [
+          {
+            "mesh": "RT_Char_Villager01_Body",
+            "vertices": 1373,
+            "faces": 1552,
+            "triangles": 2650,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Villager01_Clothing",
+            "vertices": 348,
+            "faces": 411,
+            "triangles": 656,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Villager01_Hair",
+            "vertices": 475,
+            "faces": 534,
+            "triangles": 906,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Female Villagers",
+          "display_name": "Warga \u00b7 Kepang",
+          "nominal_height_m": 1.44,
+          "landmarks": "{\"hips\": [0, 0, 0.612], \"shoulder_plane\": 0.9096799999999999, \"chin\": 0.9916799999999999, \"arms\": {\"L\": {\"shoulder\": [0.22399999999999998, 0.005, 0.8676799999999999], \"elbow\": [0.31099999999999994, -0.015, 0.7286799999999999], \"hand\": [0.39999999999999997, -0.06, 0.5886799999999999]}, \"R\": {\"shoulder\": [-0.22399999999999998, 0.005, 0.8676799999999999], \"elbow\": [-0.31099999999999994, -0.015, 0.7286799999999999], \"hand\": [-0.39999999999999997, -0.06, 0.5886799999999999]}}}"
+        }
+      },
+      "RT_Char_Villager02": {
+        "collection": "Phase 6D | Female Villagers",
+        "objects": [
+          {
+            "mesh": "RT_Char_Villager02_Body",
+            "vertices": 1327,
+            "faces": 1496,
+            "triangles": 2566,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Villager02_Clothing",
+            "vertices": 286,
+            "faces": 334,
+            "triangles": 544,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Villager02_Hair",
+            "vertices": 364,
+            "faces": 414,
+            "triangles": 700,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Female Villagers",
+          "display_name": "Warga \u00b7 Sanggul",
+          "nominal_height_m": 1.42,
+          "landmarks": "{\"hips\": [0, 0, 0.6034999999999999], \"shoulder_plane\": 0.90126, \"chin\": 0.9832599999999999, \"arms\": {\"L\": {\"shoulder\": [0.21800000000000003, 0.005, 0.8592599999999999], \"elbow\": [0.30500000000000005, -0.015, 0.7202599999999999], \"hand\": [0.394, -0.06, 0.5802599999999999]}, \"R\": {\"shoulder\": [-0.21800000000000003, 0.005, 0.8592599999999999], \"elbow\": [-0.30500000000000005, -0.015, 0.7202599999999999], \"hand\": [-0.394, -0.06, 0.5802599999999999]}}}"
+        }
+      },
+      "RT_Char_Villager03": {
+        "collection": "Phase 6D | Female Villagers",
+        "objects": [
+          {
+            "mesh": "RT_Char_Villager03_Body",
+            "vertices": 1327,
+            "faces": 1496,
+            "triangles": 2566,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Villager03_Clothing",
+            "vertices": 286,
+            "faces": 334,
+            "triangles": 544,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Villager03_Hair",
+            "vertices": 432,
+            "faces": 482,
+            "triangles": 848,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Female Villagers",
+          "display_name": "Warga \u00b7 Topi Teduh",
+          "nominal_height_m": 1.49,
+          "landmarks": "{\"hips\": [0, 0, 0.63325], \"shoulder_plane\": 0.9538899999999998, \"chin\": 1.0358899999999998, \"arms\": {\"L\": {\"shoulder\": [0.251, 0.005, 0.9118899999999998], \"elbow\": [0.33799999999999997, -0.015, 0.7728899999999997], \"hand\": [0.427, -0.06, 0.6328899999999997]}, \"R\": {\"shoulder\": [-0.251, 0.005, 0.9118899999999998], \"elbow\": [-0.33799999999999997, -0.015, 0.7728899999999997], \"hand\": [-0.427, -0.06, 0.6328899999999997]}}}"
+        }
+      },
+      "RT_Char_Villager04": {
+        "collection": "Phase 6D | Female Villagers",
+        "objects": [
+          {
+            "mesh": "RT_Char_Villager04_Body",
+            "vertices": 1511,
+            "faces": 1720,
+            "triangles": 2902,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Villager04_Clothing",
+            "vertices": 286,
+            "faces": 334,
+            "triangles": 544,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Villager04_Hair",
+            "vertices": 364,
+            "faces": 414,
+            "triangles": 700,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Female Villagers",
+          "display_name": "Warga \u00b7 Senior",
+          "nominal_height_m": 1.38,
+          "landmarks": "{\"hips\": [0, 0, 0.5864999999999999], \"shoulder_plane\": 0.8593299999999998, \"chin\": 0.9413299999999998, \"arms\": {\"L\": {\"shoulder\": [0.21900000000000003, 0.005, 0.8173299999999998], \"elbow\": [0.30600000000000005, -0.015, 0.6783299999999998], \"hand\": [0.395, -0.06, 0.5383299999999998]}, \"R\": {\"shoulder\": [-0.21900000000000003, 0.005, 0.8173299999999998], \"elbow\": [-0.30600000000000005, -0.015, 0.6783299999999998], \"hand\": [-0.395, -0.06, 0.5383299999999998]}}}"
+        }
+      },
+      "RT_Char_Child01": {
+        "collection": "Phase 6D | Children",
+        "objects": [
+          {
+            "mesh": "RT_Char_Child01_Body",
+            "vertices": 1414,
+            "faces": 1597,
+            "triangles": 2712,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Child01_Clothing",
+            "vertices": 156,
+            "faces": 178,
+            "triangles": 292,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Child01_Hair",
+            "vertices": 268,
+            "faces": 300,
+            "triangles": 516,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Children",
+          "display_name": "Anak \u00b7 Laki-laki",
+          "nominal_height_m": 1.08,
+          "landmarks": "{\"hips\": [0, 0, 0.44496], \"shoulder_plane\": 0.5747700000000001, \"chin\": 0.6567700000000001, \"arms\": {\"L\": {\"shoulder\": [0.16867, 0.005, 0.5327700000000001], \"elbow\": [0.24087999999999998, -0.015, 0.4174000000000001], \"hand\": [0.31475, -0.06, 0.3012000000000001]}, \"R\": {\"shoulder\": [-0.16867, 0.005, 0.5327700000000001], \"elbow\": [-0.24087999999999998, -0.015, 0.4174000000000001], \"hand\": [-0.31475, -0.06, 0.3012000000000001]}}}"
+        }
+      },
+      "RT_Char_Child02": {
+        "collection": "Phase 6D | Children",
+        "objects": [
+          {
+            "mesh": "RT_Char_Child02_Body",
+            "vertices": 1414,
+            "faces": 1597,
+            "triangles": 2712,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Child02_Clothing",
+            "vertices": 262,
+            "faces": 298,
+            "triangles": 492,
+            "uvs": "ReTropica_Atlas"
+          },
+          {
+            "mesh": "RT_Char_Child02_Hair",
+            "vertices": 334,
+            "faces": 376,
+            "triangles": 640,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Children",
+          "display_name": "Anak \u00b7 Perempuan",
+          "nominal_height_m": 1.01,
+          "landmarks": "{\"hips\": [0, 0, 0.41612], \"shoulder_plane\": 0.5124900000000001, \"chin\": 0.5944900000000001, \"arms\": {\"L\": {\"shoulder\": [0.15567, 0.005, 0.47049000000000013], \"elbow\": [0.22788, -0.015, 0.3551200000000001], \"hand\": [0.30174999999999996, -0.06, 0.23892000000000013]}, \"R\": {\"shoulder\": [-0.15567, 0.005, 0.47049000000000013], \"elbow\": [-0.22788, -0.015, 0.3551200000000001], \"hand\": [-0.30174999999999996, -0.06, 0.23892000000000013]}}}"
+        }
+      },
+      "RT_Equip_AI_Scanner": {
+        "collection": "Phase 6D | AI Scanner",
+        "objects": [
+          {
+            "mesh": "RT_Equip_AI_Scanner_Mesh",
+            "vertices": 551,
+            "faces": 647,
+            "triangles": 1046,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "AI Scanner"
+        }
+      },
+      "RT_Equip_Field_Backpack": {
+        "collection": "Phase 6D | Equipment",
+        "objects": [
+          {
+            "mesh": "RT_Equip_Field_Backpack_Mesh",
+            "vertices": 342,
+            "faces": 398,
+            "triangles": 656,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Equipment"
+        }
+      },
+      "RT_Equip_Hammer": {
+        "collection": "Phase 6D | Equipment",
+        "objects": [
+          {
+            "mesh": "RT_Equip_Hammer_Mesh",
+            "vertices": 152,
+            "faces": 165,
+            "triangles": 292,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Equipment"
+        }
+      },
+      "RT_Equip_Rake": {
+        "collection": "Phase 6D | Equipment",
+        "objects": [
+          {
+            "mesh": "RT_Equip_Rake_Mesh",
+            "vertices": 260,
+            "faces": 310,
+            "triangles": 484,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Equipment"
+        }
+      },
+      "RT_Equip_Litter_Grabber": {
+        "collection": "Phase 6D | Equipment",
+        "objects": [
+          {
+            "mesh": "RT_Equip_Litter_Grabber_Mesh",
+            "vertices": 193,
+            "faces": 231,
+            "triangles": 366,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Equipment"
+        }
+      },
+      "RT_Equip_Shovel": {
+        "collection": "Phase 6D | Equipment",
+        "objects": [
+          {
+            "mesh": "RT_Equip_Shovel_Mesh",
+            "vertices": 96,
+            "faces": 103,
+            "triangles": 180,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Equipment"
+        }
+      },
+      "RT_Equip_Toolbox": {
+        "collection": "Phase 6D | Equipment",
+        "objects": [
+          {
+            "mesh": "RT_Equip_Toolbox_Mesh",
+            "vertices": 198,
+            "faces": 230,
+            "triangles": 376,
+            "uvs": "ReTropica_Atlas"
+          }
+        ],
+        "properties": {
+          "role": "Equipment"
+        }
+      }
+    }
+  },
+  "data": {
+    "rows": {
+      "Player": {
+        "stem": "RT_Char_Player",
+        "group": "Player",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Player/RT_Char_Player.prefab",
+        "triangles": 5174,
+        "blender_vertices": 2693,
+        "unity_vertices": 6062,
+        "meshes": 3,
+        "materials": 1,
+        "bounds": [
+          0.9262,
+          1.4978,
+          0.43720000000000003
+        ],
+        "quads": 2090,
+        "faces": 3084,
+        "status": "Accepted Internally"
+      },
+      "Worker01": {
+        "stem": "RT_Char_Worker01",
+        "group": "Restoration Workers",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Workers/RT_Char_Worker01.prefab",
+        "triangles": 3750,
+        "blender_vertices": 1937,
+        "unity_vertices": 4265,
+        "meshes": 3,
+        "materials": 1,
+        "bounds": [
+          0.9782,
+          1.6329,
+          0.472
+        ],
+        "quads": 1566,
+        "faces": 2184,
+        "status": "Accepted Internally"
+      },
+      "Worker02": {
+        "stem": "RT_Char_Worker02",
+        "group": "Restoration Workers",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Workers/RT_Char_Worker02.prefab",
+        "triangles": 3462,
+        "blender_vertices": 1793,
+        "unity_vertices": 3888,
+        "meshes": 3,
+        "materials": 1,
+        "bounds": [
+          0.9522,
+          1.4820000000000002,
+          0.4119
+        ],
+        "quads": 1425,
+        "faces": 2037,
+        "status": "Accepted Internally"
+      },
+      "Worker03": {
+        "stem": "RT_Char_Worker03",
+        "group": "Restoration Workers",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Workers/RT_Char_Worker03.prefab",
+        "triangles": 3446,
+        "blender_vertices": 1785,
+        "unity_vertices": 3794,
+        "meshes": 3,
+        "materials": 1,
+        "bounds": [
+          1.0782,
+          1.6528,
+          0.4526
+        ],
+        "quads": 1430,
+        "faces": 2016,
+        "status": "Accepted Internally"
+      },
+      "Worker04": {
+        "stem": "RT_Char_Worker04",
+        "group": "Restoration Workers",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Workers/RT_Char_Worker04.prefab",
+        "triangles": 3636,
+        "blender_vertices": 1886,
+        "unity_vertices": 4090,
+        "meshes": 3,
+        "materials": 1,
+        "bounds": [
+          0.8862,
+          1.5282,
+          0.393
+        ],
+        "quads": 1504,
+        "faces": 2132,
+        "status": "Accepted Internally"
+      },
+      "Villager01": {
+        "stem": "RT_Char_Villager01",
+        "group": "Female Villagers",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Villagers/RT_Char_Villager01.prefab",
+        "triangles": 4212,
+        "blender_vertices": 2196,
+        "unity_vertices": 4824,
+        "meshes": 3,
+        "materials": 1,
+        "bounds": [
+          0.8922,
+          1.4783000000000002,
+          0.40349999999999997
+        ],
+        "quads": 1715,
+        "faces": 2497,
+        "status": "Accepted Internally"
+      },
+      "Villager02": {
+        "stem": "RT_Char_Villager02",
+        "group": "Female Villagers",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Villagers/RT_Char_Villager02.prefab",
+        "triangles": 3810,
+        "blender_vertices": 1977,
+        "unity_vertices": 4278,
+        "meshes": 3,
+        "materials": 1,
+        "bounds": [
+          0.8802,
+          1.4521000000000002,
+          0.4708
+        ],
+        "quads": 1566,
+        "faces": 2244,
+        "status": "Accepted Internally"
+      },
+      "Villager03": {
+        "stem": "RT_Char_Villager03",
+        "group": "Female Villagers",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Villagers/RT_Char_Villager03.prefab",
+        "triangles": 3958,
+        "blender_vertices": 2045,
+        "unity_vertices": 4431,
+        "meshes": 3,
+        "materials": 1,
+        "bounds": [
+          0.9462,
+          1.5667000000000002,
+          0.48
+        ],
+        "quads": 1646,
+        "faces": 2312,
+        "status": "Accepted Internally"
+      },
+      "Villager04": {
+        "stem": "RT_Char_Villager04",
+        "group": "Female Villagers",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Villagers/RT_Char_Villager04.prefab",
+        "triangles": 4146,
+        "blender_vertices": 2161,
+        "unity_vertices": 4806,
+        "meshes": 3,
+        "materials": 1,
+        "bounds": [
+          0.8822,
+          1.4092,
+          0.4888
+        ],
+        "quads": 1678,
+        "faces": 2468,
+        "status": "Accepted Internally"
+      },
+      "Child01": {
+        "stem": "RT_Char_Child01",
+        "group": "Children",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Children/RT_Char_Child01.prefab",
+        "triangles": 3520,
+        "blender_vertices": 1838,
+        "unity_vertices": 4062,
+        "meshes": 3,
+        "materials": 1,
+        "bounds": [
+          0.706,
+          1.1138000000000001,
+          0.38380000000000003
+        ],
+        "quads": 1445,
+        "faces": 2075,
+        "status": "Accepted Internally"
+      },
+      "Child02": {
+        "stem": "RT_Char_Child02",
+        "group": "Children",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Children/RT_Char_Child02.prefab",
+        "triangles": 3844,
+        "blender_vertices": 2010,
+        "unity_vertices": 4459,
+        "meshes": 3,
+        "materials": 1,
+        "bounds": [
+          0.68,
+          1.0359,
+          0.3736
+        ],
+        "quads": 1573,
+        "faces": 2271,
+        "status": "Accepted Internally"
+      },
+      "AI_Scanner": {
+        "stem": "RT_Equip_AI_Scanner",
+        "group": "AI Scanner",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_AI_Scanner.prefab",
+        "triangles": 1046,
+        "blender_vertices": 551,
+        "unity_vertices": 1522,
+        "meshes": 1,
+        "materials": 2,
+        "bounds": [
+          0.13,
+          0.242,
+          0.0896
+        ],
+        "quads": 399,
+        "faces": 647,
+        "status": "Accepted Internally"
+      },
+      "Field_Backpack": {
+        "stem": "RT_Equip_Field_Backpack",
+        "group": "Equipment",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Field_Backpack.prefab",
+        "triangles": 656,
+        "blender_vertices": 342,
+        "unity_vertices": 879,
+        "meshes": 1,
+        "materials": 1,
+        "bounds": [
+          0.296,
+          0.3396,
+          0.2152
+        ],
+        "quads": 258,
+        "faces": 398,
+        "status": "Accepted Internally"
+      },
+      "Hammer": {
+        "stem": "RT_Equip_Hammer",
+        "group": "Equipment",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Hammer.prefab",
+        "triangles": 292,
+        "blender_vertices": 152,
+        "unity_vertices": 319,
+        "meshes": 1,
+        "materials": 1,
+        "bounds": [
+          0.241,
+          0.368,
+          0.086
+        ],
+        "quads": 119,
+        "faces": 165,
+        "status": "Accepted Internally"
+      },
+      "Rake": {
+        "stem": "RT_Equip_Rake",
+        "group": "Equipment",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Rake.prefab",
+        "triangles": 484,
+        "blender_vertices": 260,
+        "unity_vertices": 692,
+        "meshes": 1,
+        "materials": 1,
+        "bounds": [
+          0.3726,
+          1.0702,
+          0.1375
+        ],
+        "quads": 174,
+        "faces": 310,
+        "status": "Accepted Internally"
+      },
+      "Litter_Grabber": {
+        "stem": "RT_Equip_Litter_Grabber",
+        "group": "Equipment",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Litter_Grabber.prefab",
+        "triangles": 366,
+        "blender_vertices": 193,
+        "unity_vertices": 530,
+        "meshes": 1,
+        "materials": 1,
+        "bounds": [
+          0.159,
+          0.8505999999999999,
+          0.1451
+        ],
+        "quads": 135,
+        "faces": 231,
+        "status": "Accepted Internally"
+      },
+      "Shovel": {
+        "stem": "RT_Equip_Shovel",
+        "group": "Equipment",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Shovel.prefab",
+        "triangles": 180,
+        "blender_vertices": 96,
+        "unity_vertices": 239,
+        "meshes": 1,
+        "materials": 1,
+        "bounds": [
+          0.246,
+          0.984,
+          0.07100000000000001
+        ],
+        "quads": 65,
+        "faces": 103,
+        "status": "Accepted Internally"
+      },
+      "Toolbox": {
+        "stem": "RT_Equip_Toolbox",
+        "group": "Equipment",
+        "prefab": "Assets/Prefabs/Characters/Phase-6D/Equipment/RT_Equip_Toolbox.prefab",
+        "triangles": 376,
+        "blender_vertices": 198,
+        "unity_vertices": 534,
+        "meshes": 1,
+        "materials": 1,
+        "bounds": [
+          0.454,
+          0.3572,
+          0.271
+        ],
+        "quads": 146,
+        "faces": 230,
+        "status": "Accepted Internally"
+      }
+    },
+    "source": {
+      "absolute": "C:\\gamedev\\ReTropica\\ArtSource\\Blender\\Characters\\Phase-6D\\ReTropica_Characters_6D.blend",
+      "bytes": 694688,
+      "sha256": "f1b993ae6ca486ea55faecb750d3939e95e155d44d98289f83e975e1fd49d99d",
+      "saved": "2026-11-26T16:16:43.822915+07:00",
+      "scene": "ReTropica | Characters 6D",
+      "collections": 25,
+      "group_labels": [
+        "Phase 6D | Player",
+        "Phase 6D | Restoration Workers",
+        "Phase 6D | Female Villagers",
+        "Phase 6D | Children",
+        "Phase 6D | AI Scanner",
+        "Phase 6D | Equipment",
+        "Phase 6D | Character Showcase"
+      ],
+      "meshes": 40,
+      "atlas": "RT_CharacterAtlas_6D",
+      "atlas_size": [
+        1024,
+        1024
+      ],
+      "atlas_packed_bytes": 78476,
+      "atlas_pixels": [
+        0.76863,
+        0.3451,
+        0.26667,
+        1.0,
+        0.77647,
+        0.35294,
+        0.27451,
+        1.0,
+        0.78039,
+        0.35686,
+        0.27843,
+        1.0
+      ],
+      "blender": "5.3.0",
+      "dirty": false,
+      "characters": {
+        "RT_Char_Player": {
+          "collection": "Phase 6D | Player",
+          "objects": [
+            {
+              "mesh": "RT_Char_Player_Body",
+              "vertices": 1644,
+              "faces": 1865,
+              "triangles": 3172,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Player_Clothing",
+              "vertices": 598,
+              "faces": 709,
+              "triangles": 1128,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Player_Hair",
+              "vertices": 451,
+              "faces": 510,
+              "triangles": 874,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Player",
+            "display_name": "Penjelajah",
+            "nominal_height_m": 1.45,
+            "landmarks": "{\"hips\": [0, 0, 0.61625], \"shoulder_plane\": 0.89652, \"chin\": 0.97852, \"arms\": {\"L\": {\"shoulder\": [0.241, 0.005, 0.85452], \"elbow\": [0.32799999999999996, -0.015, 0.7155199999999999], \"hand\": [0.417, -0.06, 0.5755199999999999]}, \"R\": {\"shoulder\": [-0.241, 0.005, 0.85452], \"elbow\": [-0.32799999999999996, -0.015, 0.7155199999999999], \"hand\": [-0.417, -0.06, 0.5755199999999999]}}}"
+          }
+        },
+        "RT_Char_Worker01": {
+          "collection": "Phase 6D | Restoration Workers",
+          "objects": [
+            {
+              "mesh": "RT_Char_Worker01_Body",
+              "vertices": 1327,
+              "faces": 1496,
+              "triangles": 2566,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Worker01_Clothing",
+              "vertices": 246,
+              "faces": 286,
+              "triangles": 464,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Worker01_Hair",
+              "vertices": 364,
+              "faces": 402,
+              "triangles": 720,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Restoration Workers",
+            "display_name": "Pekerja \u00b7 Topi Jerami",
+            "nominal_height_m": 1.5,
+            "landmarks": "{\"hips\": [0, 0, 0.6375], \"shoulder_plane\": 0.9831899999999999, \"chin\": 1.0651899999999999, \"arms\": {\"L\": {\"shoulder\": [0.267, 0.005, 0.9411899999999999], \"elbow\": [0.354, -0.015, 0.8021899999999998], \"hand\": [0.443, -0.06, 0.6621899999999998]}, \"R\": {\"shoulder\": [-0.267, 0.005, 0.9411899999999999], \"elbow\": [-0.354, -0.015, 0.8021899999999998], \"hand\": [-0.443, -0.06, 0.6621899999999998]}}}"
+          }
+        },
+        "RT_Char_Worker02": {
+          "collection": "Phase 6D | Restoration Workers",
+          "objects": [
+            {
+              "mesh": "RT_Char_Worker02_Body",
+              "vertices": 1327,
+              "faces": 1496,
+              "triangles": 2566,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Worker02_Clothing",
+              "vertices": 228,
+              "faces": 264,
+              "triangles": 432,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Worker02_Hair",
+              "vertices": 238,
+              "faces": 277,
+              "triangles": 464,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Restoration Workers",
+            "display_name": "Pekerja \u00b7 Ikat Kepala",
+            "nominal_height_m": 1.46,
+            "landmarks": "{\"hips\": [0, 0, 0.6204999999999999], \"shoulder_plane\": 0.9374000000000001, \"chin\": 1.0194, \"arms\": {\"L\": {\"shoulder\": [0.254, 0.005, 0.8954000000000001], \"elbow\": [0.34099999999999997, -0.015, 0.7564000000000001], \"hand\": [0.43, -0.06, 0.6164000000000001]}, \"R\": {\"shoulder\": [-0.254, 0.005, 0.8954000000000001], \"elbow\": [-0.34099999999999997, -0.015, 0.7564000000000001], \"hand\": [-0.43, -0.06, 0.6164000000000001]}}}"
+          }
+        },
+        "RT_Char_Worker03": {
+          "collection": "Phase 6D | Restoration Workers",
+          "objects": [
+            {
+              "mesh": "RT_Char_Worker03_Body",
+              "vertices": 1327,
+              "faces": 1496,
+              "triangles": 2566,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Worker03_Clothing",
+              "vertices": 312,
+              "faces": 358,
+              "triangles": 592,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Worker03_Hair",
+              "vertices": 146,
+              "faces": 162,
+              "triangles": 288,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Restoration Workers",
+            "display_name": "Pekerja \u00b7 Apron",
+            "nominal_height_m": 1.63,
+            "landmarks": "{\"hips\": [0, 0, 0.69275], \"shoulder_plane\": 1.0919599999999998, \"chin\": 1.17396, \"arms\": {\"L\": {\"shoulder\": [0.317, 0.005, 1.0499599999999998], \"elbow\": [0.404, -0.015, 0.9109599999999998], \"hand\": [0.493, -0.06, 0.7709599999999998]}, \"R\": {\"shoulder\": [-0.317, 0.005, 1.0499599999999998], \"elbow\": [-0.404, -0.015, 0.9109599999999998], \"hand\": [-0.493, -0.06, 0.7709599999999998]}}}"
+          }
+        },
+        "RT_Char_Worker04": {
+          "collection": "Phase 6D | Restoration Workers",
+          "objects": [
+            {
+              "mesh": "RT_Char_Worker04_Body",
+              "vertices": 1327,
+              "faces": 1496,
+              "triangles": 2566,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Worker04_Clothing",
+              "vertices": 228,
+              "faces": 264,
+              "triangles": 432,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Worker04_Hair",
+              "vertices": 331,
+              "faces": 372,
+              "triangles": 638,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Restoration Workers",
+            "display_name": "Pekerja \u00b7 Muda",
+            "nominal_height_m": 1.49,
+            "landmarks": "{\"hips\": [0, 0, 0.63325], \"shoulder_plane\": 0.96161, \"chin\": 1.04361, \"arms\": {\"L\": {\"shoulder\": [0.22099999999999997, 0.005, 0.9196099999999999], \"elbow\": [0.30799999999999994, -0.015, 0.7806099999999999], \"hand\": [0.39699999999999996, -0.06, 0.6406099999999999]}, \"R\": {\"shoulder\": [-0.22099999999999997, 0.005, 0.9196099999999999], \"elbow\": [-0.30799999999999994, -0.015, 0.7806099999999999], \"hand\": [-0.39699999999999996, -0.06, 0.6406099999999999]}}}"
+          }
+        },
+        "RT_Char_Villager01": {
+          "collection": "Phase 6D | Female Villagers",
+          "objects": [
+            {
+              "mesh": "RT_Char_Villager01_Body",
+              "vertices": 1373,
+              "faces": 1552,
+              "triangles": 2650,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Villager01_Clothing",
+              "vertices": 348,
+              "faces": 411,
+              "triangles": 656,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Villager01_Hair",
+              "vertices": 475,
+              "faces": 534,
+              "triangles": 906,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Female Villagers",
+            "display_name": "Warga \u00b7 Kepang",
+            "nominal_height_m": 1.44,
+            "landmarks": "{\"hips\": [0, 0, 0.612], \"shoulder_plane\": 0.9096799999999999, \"chin\": 0.9916799999999999, \"arms\": {\"L\": {\"shoulder\": [0.22399999999999998, 0.005, 0.8676799999999999], \"elbow\": [0.31099999999999994, -0.015, 0.7286799999999999], \"hand\": [0.39999999999999997, -0.06, 0.5886799999999999]}, \"R\": {\"shoulder\": [-0.22399999999999998, 0.005, 0.8676799999999999], \"elbow\": [-0.31099999999999994, -0.015, 0.7286799999999999], \"hand\": [-0.39999999999999997, -0.06, 0.5886799999999999]}}}"
+          }
+        },
+        "RT_Char_Villager02": {
+          "collection": "Phase 6D | Female Villagers",
+          "objects": [
+            {
+              "mesh": "RT_Char_Villager02_Body",
+              "vertices": 1327,
+              "faces": 1496,
+              "triangles": 2566,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Villager02_Clothing",
+              "vertices": 286,
+              "faces": 334,
+              "triangles": 544,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Villager02_Hair",
+              "vertices": 364,
+              "faces": 414,
+              "triangles": 700,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Female Villagers",
+            "display_name": "Warga \u00b7 Sanggul",
+            "nominal_height_m": 1.42,
+            "landmarks": "{\"hips\": [0, 0, 0.6034999999999999], \"shoulder_plane\": 0.90126, \"chin\": 0.9832599999999999, \"arms\": {\"L\": {\"shoulder\": [0.21800000000000003, 0.005, 0.8592599999999999], \"elbow\": [0.30500000000000005, -0.015, 0.7202599999999999], \"hand\": [0.394, -0.06, 0.5802599999999999]}, \"R\": {\"shoulder\": [-0.21800000000000003, 0.005, 0.8592599999999999], \"elbow\": [-0.30500000000000005, -0.015, 0.7202599999999999], \"hand\": [-0.394, -0.06, 0.5802599999999999]}}}"
+          }
+        },
+        "RT_Char_Villager03": {
+          "collection": "Phase 6D | Female Villagers",
+          "objects": [
+            {
+              "mesh": "RT_Char_Villager03_Body",
+              "vertices": 1327,
+              "faces": 1496,
+              "triangles": 2566,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Villager03_Clothing",
+              "vertices": 286,
+              "faces": 334,
+              "triangles": 544,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Villager03_Hair",
+              "vertices": 432,
+              "faces": 482,
+              "triangles": 848,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Female Villagers",
+            "display_name": "Warga \u00b7 Topi Teduh",
+            "nominal_height_m": 1.49,
+            "landmarks": "{\"hips\": [0, 0, 0.63325], \"shoulder_plane\": 0.9538899999999998, \"chin\": 1.0358899999999998, \"arms\": {\"L\": {\"shoulder\": [0.251, 0.005, 0.9118899999999998], \"elbow\": [0.33799999999999997, -0.015, 0.7728899999999997], \"hand\": [0.427, -0.06, 0.6328899999999997]}, \"R\": {\"shoulder\": [-0.251, 0.005, 0.9118899999999998], \"elbow\": [-0.33799999999999997, -0.015, 0.7728899999999997], \"hand\": [-0.427, -0.06, 0.6328899999999997]}}}"
+          }
+        },
+        "RT_Char_Villager04": {
+          "collection": "Phase 6D | Female Villagers",
+          "objects": [
+            {
+              "mesh": "RT_Char_Villager04_Body",
+              "vertices": 1511,
+              "faces": 1720,
+              "triangles": 2902,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Villager04_Clothing",
+              "vertices": 286,
+              "faces": 334,
+              "triangles": 544,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Villager04_Hair",
+              "vertices": 364,
+              "faces": 414,
+              "triangles": 700,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Female Villagers",
+            "display_name": "Warga \u00b7 Senior",
+            "nominal_height_m": 1.38,
+            "landmarks": "{\"hips\": [0, 0, 0.5864999999999999], \"shoulder_plane\": 0.8593299999999998, \"chin\": 0.9413299999999998, \"arms\": {\"L\": {\"shoulder\": [0.21900000000000003, 0.005, 0.8173299999999998], \"elbow\": [0.30600000000000005, -0.015, 0.6783299999999998], \"hand\": [0.395, -0.06, 0.5383299999999998]}, \"R\": {\"shoulder\": [-0.21900000000000003, 0.005, 0.8173299999999998], \"elbow\": [-0.30600000000000005, -0.015, 0.6783299999999998], \"hand\": [-0.395, -0.06, 0.5383299999999998]}}}"
+          }
+        },
+        "RT_Char_Child01": {
+          "collection": "Phase 6D | Children",
+          "objects": [
+            {
+              "mesh": "RT_Char_Child01_Body",
+              "vertices": 1414,
+              "faces": 1597,
+              "triangles": 2712,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Child01_Clothing",
+              "vertices": 156,
+              "faces": 178,
+              "triangles": 292,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Child01_Hair",
+              "vertices": 268,
+              "faces": 300,
+              "triangles": 516,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Children",
+            "display_name": "Anak \u00b7 Laki-laki",
+            "nominal_height_m": 1.08,
+            "landmarks": "{\"hips\": [0, 0, 0.44496], \"shoulder_plane\": 0.5747700000000001, \"chin\": 0.6567700000000001, \"arms\": {\"L\": {\"shoulder\": [0.16867, 0.005, 0.5327700000000001], \"elbow\": [0.24087999999999998, -0.015, 0.4174000000000001], \"hand\": [0.31475, -0.06, 0.3012000000000001]}, \"R\": {\"shoulder\": [-0.16867, 0.005, 0.5327700000000001], \"elbow\": [-0.24087999999999998, -0.015, 0.4174000000000001], \"hand\": [-0.31475, -0.06, 0.3012000000000001]}}}"
+          }
+        },
+        "RT_Char_Child02": {
+          "collection": "Phase 6D | Children",
+          "objects": [
+            {
+              "mesh": "RT_Char_Child02_Body",
+              "vertices": 1414,
+              "faces": 1597,
+              "triangles": 2712,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Child02_Clothing",
+              "vertices": 262,
+              "faces": 298,
+              "triangles": 492,
+              "uvs": "ReTropica_Atlas"
+            },
+            {
+              "mesh": "RT_Char_Child02_Hair",
+              "vertices": 334,
+              "faces": 376,
+              "triangles": 640,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Children",
+            "display_name": "Anak \u00b7 Perempuan",
+            "nominal_height_m": 1.01,
+            "landmarks": "{\"hips\": [0, 0, 0.41612], \"shoulder_plane\": 0.5124900000000001, \"chin\": 0.5944900000000001, \"arms\": {\"L\": {\"shoulder\": [0.15567, 0.005, 0.47049000000000013], \"elbow\": [0.22788, -0.015, 0.3551200000000001], \"hand\": [0.30174999999999996, -0.06, 0.23892000000000013]}, \"R\": {\"shoulder\": [-0.15567, 0.005, 0.47049000000000013], \"elbow\": [-0.22788, -0.015, 0.3551200000000001], \"hand\": [-0.30174999999999996, -0.06, 0.23892000000000013]}}}"
+          }
+        },
+        "RT_Equip_AI_Scanner": {
+          "collection": "Phase 6D | AI Scanner",
+          "objects": [
+            {
+              "mesh": "RT_Equip_AI_Scanner_Mesh",
+              "vertices": 551,
+              "faces": 647,
+              "triangles": 1046,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "AI Scanner"
+          }
+        },
+        "RT_Equip_Field_Backpack": {
+          "collection": "Phase 6D | Equipment",
+          "objects": [
+            {
+              "mesh": "RT_Equip_Field_Backpack_Mesh",
+              "vertices": 342,
+              "faces": 398,
+              "triangles": 656,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Equipment"
+          }
+        },
+        "RT_Equip_Hammer": {
+          "collection": "Phase 6D | Equipment",
+          "objects": [
+            {
+              "mesh": "RT_Equip_Hammer_Mesh",
+              "vertices": 152,
+              "faces": 165,
+              "triangles": 292,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Equipment"
+          }
+        },
+        "RT_Equip_Rake": {
+          "collection": "Phase 6D | Equipment",
+          "objects": [
+            {
+              "mesh": "RT_Equip_Rake_Mesh",
+              "vertices": 260,
+              "faces": 310,
+              "triangles": 484,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Equipment"
+          }
+        },
+        "RT_Equip_Litter_Grabber": {
+          "collection": "Phase 6D | Equipment",
+          "objects": [
+            {
+              "mesh": "RT_Equip_Litter_Grabber_Mesh",
+              "vertices": 193,
+              "faces": 231,
+              "triangles": 366,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Equipment"
+          }
+        },
+        "RT_Equip_Shovel": {
+          "collection": "Phase 6D | Equipment",
+          "objects": [
+            {
+              "mesh": "RT_Equip_Shovel_Mesh",
+              "vertices": 96,
+              "faces": 103,
+              "triangles": 180,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Equipment"
+          }
+        },
+        "RT_Equip_Toolbox": {
+          "collection": "Phase 6D | Equipment",
+          "objects": [
+            {
+              "mesh": "RT_Equip_Toolbox_Mesh",
+              "vertices": 198,
+              "faces": 230,
+              "triangles": 376,
+              "uvs": "ReTropica_Atlas"
+            }
+          ],
+          "properties": {
+            "role": "Equipment"
+          }
+        }
+      }
+    },
+    "profile": {
+      "A_environment": {
+        "actors": 0,
+        "framed": 0,
+        "meshes": 0,
+        "uniqueMeshes": 0,
+        "materials": 0,
+        "textureBytes": 0,
+        "frameMS": 10.436,
+        "p95MS": 12.184,
+        "cpuMS": 10.403,
+        "gpuMS": 9.345,
+        "draws": 287.0,
+        "tris": 402428,
+        "setPass": 25.0,
+        "fps": 95.8
+      },
+      "B_five": {
+        "actors": 5,
+        "framed": 5,
+        "meshes": 17,
+        "uniqueMeshes": 17,
+        "materials": 2,
+        "textureBytes": 2797152,
+        "frameMS": 10.683,
+        "p95MS": 11.984,
+        "cpuMS": 10.652,
+        "gpuMS": 9.663,
+        "draws": 368.0,
+        "tris": 507292,
+        "setPass": 25.0,
+        "fps": 93.6
+      },
+      "C_eleven": {
+        "actors": 11,
+        "framed": 11,
+        "meshes": 35,
+        "uniqueMeshes": 35,
+        "materials": 2,
+        "textureBytes": 2797152,
+        "frameMS": 12.162,
+        "p95MS": 15.181,
+        "cpuMS": 12.123,
+        "gpuMS": 10.486,
+        "draws": 456.0,
+        "tris": 619378,
+        "setPass": 25.0,
+        "fps": 82.2
+      },
+      "D_visible11": {
+        "actors": 11,
+        "framed": 11,
+        "meshes": 35,
+        "uniqueMeshes": 35,
+        "materials": 2,
+        "textureBytes": 2797152,
+        "frameMS": 11.651,
+        "p95MS": 13.596,
+        "cpuMS": 11.59,
+        "gpuMS": 10.677,
+        "draws": 458.0,
+        "tris": 620622,
+        "setPass": 25.0,
+        "fps": 85.8
+      }
+    },
+    "runtime": {
+      "screen_pct": 9.06,
+      "walk_m": 1.772,
+      "device": "DEVICE | AMD Ryzen 5 5600H with Radeon Graphics  | AMD Radeon(TM) Graphics | Direct3D11 | shadow=50 | SRP Batcher=True",
+      "grip": [
+        "AI_Scanner | Studio Player | grip aligned to Anchor_Hand_R | gap=0.0000m | Neutral Pose",
+        "Hammer | Studio Worker01 | grip aligned to Anchor_Hand_R | gap=0.0000m | Neutral Pose",
+        "Rake | Studio Worker02 | grip aligned to Anchor_Hand_R | gap=0.0000m | Neutral Pose",
+        "Litter_Grabber | Studio Worker03 | grip aligned to Anchor_Hand_R | gap=0.0000m | Neutral Pose"
+      ]
+    },
+    "tests": {
+      "total": 79,
+      "passed": 79,
+      "failed": 0,
+      "skipped": 0
+    },
+    "test_run": {
+      "duration": 348.133402,
+      "job": "673ae1c7971442e993a33bb7843eef18"
+    },
+    "console": [
+      "<b><color=#cc7a00>MCP-FOR-UNITY</color></b>: [WebSocket] Unexpected receive error: WebSocket is not initialised"
+    ],
+    "console_counts": {
+      "errors": 0,
+      "warnings": 1
+    },
+    "console_note": "Satu warning berasal dari WebSocket Unity MCP. Sambungan merespons lagi dan seluruh bukti Play Mode tersimpan.",
+    "before_count": 1564,
+    "proof_count": 92,
+    "pilot_reimport_count": 5
+  }
+}

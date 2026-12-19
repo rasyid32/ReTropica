@@ -1,0 +1,185 @@
+if(!EditorApplication.isPlaying||UnityEngine.SceneManagement.SceneManager.GetActiveScene().name!="Character_Showcase")
+ throw new Exception("Open Character_Showcase and enter Play Mode");
+var folder=System.IO.Path.GetFullPath("Library/ReTropicaPhase6D/validation");
+if(System.IO.Directory.Exists(folder))throw new Exception("Use a fresh validation output location");
+System.IO.Directory.CreateDirectory(folder);
+var native=EditorWindow.GetWindow(typeof(EditorWindow).Assembly.GetType("UnityEditor.GameView"));
+native.Show();native.Focus();
+var cam=Camera.main;
+var follow=cam.GetComponent<ReTropica.Cameras.FixedAngleCameraFollow>();
+var player=GameObject.Find("Showcase player controller");
+var walk=player.GetComponent<ReTropica.Player.PlayerMovement>();
+var capsule=player.GetComponent<CharacterController>();
+var production=GameObject.Find("Player production visual");
+var scanner=GameObject.Find("Scanner visual mounted at existing anchor");
+var placeholder=player.GetComponentsInChildren<Transform>(true).Single(t=>t.name=="Visual Placeholder").gameObject;
+var scanAnchor=player.GetComponentsInChildren<Transform>(true).Single(t=>t.name=="Scanner Anchor");
+var followAnchor=player.GetComponentsInChildren<Transform>(true).Single(t=>t.name=="Camera Follow Anchor");
+var cast=GameObject.Find("Outdoor cast").transform.Cast<Transform>().Select(t=>t.gameObject).ToArray();
+var art=GameObject.Find("Environment from Phase 6A to 6C");
+var views=GameObject.Find("Camera views").GetComponentsInChildren<Camera>(true).ToDictionary(c=>c.name);
+var worker=UnityEngine.Object.FindObjectsByType<UnityEngine.AI.NavMeshAgent>(FindObjectsInactive.Include,FindObjectsSortMode.None)
+ .Single(a=>a.gameObject.name=="Villager");
+var workerRoot=worker.gameObject;
+var workerSocket=workerRoot.GetComponentsInChildren<Transform>(true).Single(t=>t.name=="Tool Anchor");
+var workerModel=workerRoot.GetComponentsInChildren<MeshFilter>(true).Where(m=>m.name.StartsWith("RT_Char_Worker01")).ToArray();
+if(workerModel.Length!=3||workerModel.Any(m=>m.sharedMesh==null))throw new Exception("Worker preview lost its meshes");
+if(cast.Length!=11||Mathf.Abs(capsule.height-1.45f)>.001f||scanAnchor.parent==null||followAnchor.parent!=player.transform)
+ throw new Exception("Unmatched cast or legacy player anchors");
+if(cast.Any(o=>o.GetComponentsInChildren<MeshFilter>(false).Any(m=>m.sharedMesh==null)))
+ throw new Exception("Cast has unresolved FBX references");
+var initial=player.transform.position;
+var initialRotation=player.transform.rotation;
+var restPos=cast.Select(o=>o.transform.localPosition).ToArray();
+var restRot=cast.Select(o=>o.transform.localRotation).ToArray();
+var originalMode=Application.runInBackground;
+var originalSync=QualitySettings.vSyncCount;
+var originalRate=Application.targetFrameRate;
+Application.runInBackground=true;QualitySettings.vSyncCount=0;Application.targetFrameRate=-1;
+var pad=UnityEngine.InputSystem.InputSystem.AddDevice<UnityEngine.InputSystem.Gamepad>("Phase 6D integration input");
+Action<Vector2> stick=direction=>{
+ var value=new UnityEngine.InputSystem.LowLevel.GamepadState();value.leftStick=direction;
+ UnityEngine.InputSystem.InputSystem.QueueStateEvent(pad,value);
+};
+var log=new System.Text.StringBuilder();
+var invariant=System.Globalization.CultureInfo.InvariantCulture;
+var pipeline=UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline;
+var shadow=pipeline.GetType().GetProperty("shadowDistance").GetValue(pipeline,null);
+log.AppendLine("DEVICE | "+SystemInfo.processorType+" | "+SystemInfo.graphicsDeviceName+" | "+SystemInfo.graphicsDeviceType+" | shadow="+shadow+" | SRP Batcher="+UnityEngine.Rendering.GraphicsSettings.useScriptableRenderPipelineBatching);
+log.AppendLine("PREFABS | cast=11 | worker NavMeshAgent radius="+worker.radius+" height="+worker.height+" Tool Anchor="+workerSocket.localPosition.ToString("F3",invariant)+" | Player CharacterController height="+capsule.height+" radius="+capsule.radius);
+log.AppendLine("ANCHORS | Camera Follow Anchor "+followAnchor.localPosition.ToString("F3",invariant)+" | Scanner Anchor "+scanAnchor.localPosition.ToString("F3",invariant)+" | scanner attached="+(scanner.transform.parent==scanAnchor));
+int current=0, frame=-1;
+float next=Time.unscaledTime+.68f;
+var steps=new List<Tuple<string,Func<bool>>>();
+Action<string,Func<bool>> add=(label,fn)=>steps.Add(Tuple.Create(label,fn));
+Action<string> shot=name=>{
+ if(Screen.width!=1920||Screen.height!=1080)throw new Exception("Native Game View size: "+Screen.width+"x"+Screen.height);
+ ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(folder,"Unity_"+name+".png"));
+ log.AppendLine("SHOT | "+name+" | 1920x1080");
+};
+Action<string,string> angle=(tag,angleName)=>{
+ foreach(var v in views.Values)v.enabled=false;
+ cam.enabled=string.IsNullOrWhiteSpace(angleName);
+ if(!cam.enabled)views[angleName].enabled=true;
+};
+add("Scene ready",()=>{follow.SnapToTarget();return true;});
+add("Native gameplay",()=>{
+ var b=production.GetComponentsInChildren<MeshRenderer>(true).Where(r=>!r.name.Contains("Backpack")).Select(r=>r.bounds)
+     .Aggregate((x,y)=>{x.Encapsulate(y);return x;});
+ var top=cam.WorldToViewportPoint(new Vector3(b.center.x,b.max.y,b.center.z));
+ var foot=cam.WorldToViewportPoint(new Vector3(b.center.x,b.min.y,b.center.z));
+ var root=cam.WorldToViewportPoint(player.transform.position+Vector3.up*.72f);
+ var pose = cam.transform.eulerAngles;
+ if(Mathf.Abs(cam.fieldOfView-34)>.001f||Mathf.Abs(Mathf.DeltaAngle(pose.x,47))>.05f||Mathf.Abs(Mathf.DeltaAngle(pose.y,32))>.05f)
+  throw new Exception("Unexpected baseline camera "+pose);
+ log.AppendLine(string.Format(invariant,"CAMERA | FOV={0:F2} | pitch={1:F2} | yaw={2:F2} | visualY={3:F2}% | player center={4}",cam.fieldOfView,pose.x,pose.y,(top.y-foot.y)*100,root.ToString("F4",invariant)));
+ shot("Gameplay_Production");return true;
+});
+add("Activate original placeholder",()=>{production.SetActive(false);scanner.SetActive(false);placeholder.SetActive(true);return true;});
+add("Native placeholder",()=>{shot("Gameplay_Placeholder");return true;});
+add("Re-enable new mesh",()=>{placeholder.SetActive(false);production.SetActive(true);scanner.SetActive(true);return true;});
+add("Simulate movement input",()=>{stick(new Vector2(.86f,.24f));return true;});
+add("Proof of movement and collider",()=>{
+ stick(Vector2.zero);
+ var change=Vector3.Distance(initial,player.transform.position);
+ if(change<.65f||!walk.IsGrounded||!capsule.enabled||!follow.enabled)throw new Exception("Player visual integration is not playable");
+ log.AppendLine(string.Format(invariant,"MOVEMENT | displacement={0:F3}m | grounded={1} | camera target retained=True",change,walk.IsGrounded));
+ shot("Gameplay_Movement");
+ return true;
+});
+add("Restore start transform",()=>{
+ walk.enabled=false;capsule.enabled=false;player.transform.SetPositionAndRotation(initial,initialRotation);capsule.enabled=true;
+ follow.SnapToTarget();follow.enabled=false;Physics.SyncTransforms();
+ var steadyAngle=Quaternion.Euler(47,32,0);
+ var center=player.transform.position+Vector3.up*.65f+Vector3.ProjectOnPlane(steadyAngle*Vector3.forward,Vector3.up).normalized*.9f;
+ cam.transform.SetPositionAndRotation(center-steadyAngle*Vector3.forward*18.5f,steadyAngle);
+ return true;
+});
+var times=new List<double>();var cpuTimes=new List<double>();var gpuTimes=new List<double>();var calls=new List<long>();var triangles=new List<long>();var sets=new List<long>();
+var timing=new FrameTiming[1];int sampleCount=0,warm=0;
+var draw=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Render,"Draw Calls Count",32);
+var tris=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Render,"Triangles Count",32);
+var passes=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Render,"SetPass Calls Count",32);
+var cpu=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Internal,"Main Thread",32);
+Func<string,long> stats=n=>{
+ var p=typeof(UnityStats).GetProperty(n,System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.NonPublic);
+ return p!=null?Convert.ToInt64(p.GetValue(null,null)):0;
+};
+Func<List<double>,string> mean=v=>v.Count>0?v.Average().ToString("F3",invariant):"NA";
+Action clear=()=>{times.Clear();cpuTimes.Clear();gpuTimes.Clear();calls.Clear();triangles.Clear();sets.Clear();sampleCount=0;warm=0;};
+Func<GameObject,bool> inFrame=o=>{
+ var bb=o.GetComponentsInChildren<MeshRenderer>(false).Select(r=>r.bounds)
+       .Aggregate((a,b)=>{a.Encapsulate(b);return a;});
+ var projected=cam.WorldToViewportPoint(bb.center);
+ return projected.z>0&&projected.x>.02&&projected.x<.98&&projected.y>.02&&projected.y<.98;
+};
+Func<string,bool> sample=label=>{
+ FrameTimingManager.CaptureFrameTimings();
+ if(warm++<32)return false;
+ if(sampleCount<100) {
+  times.Add(Time.unscaledDeltaTime*1000);
+  if(cpu.Valid&&cpu.LastValue>0)cpuTimes.Add(cpu.LastValue/1e6);
+  if(FrameTimingManager.GetLatestTimings(1,timing)>0&&timing[0].gpuFrameTime>0)gpuTimes.Add(timing[0].gpuFrameTime);
+  calls.Add(draw.Valid&&draw.LastValue>0?draw.LastValue:stats("drawCalls"));
+  triangles.Add(tris.Valid&&tris.LastValue>0?tris.LastValue:stats("triangles"));
+  sets.Add(passes.Valid&&passes.LastValue>0?passes.LastValue:stats("setPassCalls"));
+  sampleCount++;return false;
+ }
+ var actors=cast.Where(o=>o.activeSelf).ToArray();
+ var meshes=actors.SelectMany(o=>o.GetComponentsInChildren<MeshFilter>(false)).Where(m=>m.sharedMesh!=null).ToArray();
+ var mats=meshes.SelectMany(m=>m.GetComponent<MeshRenderer>().sharedMaterials).Distinct().ToArray();
+ var tex=mats.Select(m=>m.GetTexture("_BaseMap")).Where(t=>t!=null).Distinct().Sum(t=>UnityEngine.Profiling.Profiler.GetRuntimeMemorySizeLong(t));
+ int framed=actors.Count(inFrame);
+ if(label=="D_visible11"&&framed!=11)throw new Exception("All-visible positions only framed "+framed+" of 11");
+ var p95=times.OrderBy(t=>t).ElementAt(94);
+ log.AppendLine(string.Format(invariant,"PROFILE | {0} | actors={1} | framed={2} | meshes={3} | uniqueMeshes={4} | materials={5} | textureBytes={6} | frameMS={7} | p95MS={8:F3} | cpuMS={9} | gpuMS={10} | draws={11:F1} | tris={12:F0} | setPass={13:F1} | fps={14:F1}",
+  label,actors.Length,framed,meshes.Length,meshes.Select(m=>m.sharedMesh).Distinct().Count(),mats.Length,tex,mean(times),p95,mean(cpuTimes),mean(gpuTimes),calls.Average(),triangles.Average(),sets.Average(),1000/times.Average()));
+ log.AppendLine("PROFILE CAMERA | "+cam.transform.position.ToString("F5",invariant)+" | "+cam.transform.eulerAngles.ToString("F5",invariant)+" | environment="+art.transform.childCount);
+ shot("Profile_"+label);return true;
+};
+var setsB=new[]{"Showcase player controller","Worker01","Worker04","Villager01","Child01"};
+foreach(var label in new[]{"A_environment","B_five","C_eleven","D_visible11"}){
+ var scenario=label;
+ add("Prepare "+scenario,()=>{
+  foreach(var o in cast)o.SetActive(scenario=="A_environment"?false:scenario=="B_five"?setsB.Contains(o.name):true);
+  if(scenario=="D_visible11")for(int i=0;i<cast.Length;i++){
+    var col=i%6;var row=i/6;
+    cast[i].transform.localPosition=new Vector3((col-(row==0?2.5f:2.0f))*1.22f,.044f,-1.28f+row*2.33f);
+    cast[i].transform.localRotation=Quaternion.Euler(0,i==0?180f:5f*(i%3-1),0);
+  }
+  clear();return true;
+ });
+ add("Sample "+scenario,()=>sample(scenario));
+}
+foreach(var selected in new[]{"Studio Front","Studio Three Quarter","Studio Side","Studio Back","Studio Player Close","Studio Equipment"}){
+ var v=selected;
+ add("Switch "+v,()=>{angle(v,v);return true;});
+ add("Capture "+v,()=>{shot(v.Replace(" ","_"));return true;});
+}
+Action cleanup=()=>{
+ draw.Dispose();tris.Dispose();passes.Dispose();cpu.Dispose();
+ if(pad.added)UnityEngine.InputSystem.InputSystem.RemoveDevice(pad);
+ Application.runInBackground=originalMode;QualitySettings.vSyncCount=originalSync;Application.targetFrameRate=originalRate;
+};
+EditorApplication.CallbackFunction tick=null;
+tick=()=>{
+ if(!EditorApplication.isPlaying){EditorApplication.update-=tick;cleanup();return;}
+ if(Time.unscaledTime<next||frame==Time.frameCount)return;
+ frame=Time.frameCount;
+ try{
+  if(current==steps.Count){
+   System.IO.File.WriteAllText(System.IO.Path.Combine(folder,"validation.txt"),log.ToString());
+   EditorApplication.update-=tick;cleanup();return;
+  }
+  if(!steps[current].Item2())return;
+  System.IO.File.WriteAllText(System.IO.Path.Combine(folder,"progress.txt"),steps[current].Item1);
+  current++;
+  next=Time.unscaledTime+.59f;
+ }catch(Exception e){
+  System.IO.File.WriteAllText(System.IO.Path.Combine(folder,"validation.txt"),log.ToString());
+  System.IO.File.WriteAllText(System.IO.Path.Combine(folder,"error.txt"),e.ToString());
+  EditorApplication.update-=tick;cleanup();
+ }
+};
+EditorApplication.update+=tick;
+return "Character visuals, anchors, genuine movement, native studio views and A–D comparison scheduled";

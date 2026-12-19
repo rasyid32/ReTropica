@@ -1,0 +1,240 @@
+if(!EditorApplication.isPlaying||UnityEngine.SceneManagement.SceneManager.GetActiveScene().name!="Coastal_Restoration_Integration")throw new Exception("Expected Coastal_Restoration_Integration in Play Mode");
+var path=System.IO.Path.GetFullPath("Library/ReTropicaPhase6C/restoration_final");
+if(System.IO.Directory.Exists(path)) throw new Exception("Run directory already exists."); System.IO.Directory.CreateDirectory(path);System.IO.Directory.CreateDirectory(System.IO.Path.Combine(path,"frames"));
+var checkpoints=GameObject.Find("Route Checkpoints").transform;
+var p=UnityEngine.Object.FindFirstObjectByType<ReTropica.Progression.IslandProgression>();
+var modalView=UnityEngine.Object.FindFirstObjectByType<ReTropica.Progression.IslandCompletionView>();
+var coordinator=UnityEngine.Object.FindFirstObjectByType<ReTropica.Restoration.RestorationCoordinator>();
+var team=UnityEngine.Object.FindFirstObjectByType<ReTropica.Community.CommunityTeam>();
+var player=UnityEngine.Object.FindFirstObjectByType<ReTropica.Player.PlayerMovement>();
+var scanner=player.GetComponent<ReTropica.Scanning.ScanController>();
+var presenter=UnityEngine.Object.FindFirstObjectByType<ReTropica.ScanUI.ScanResultPresenter>();
+var scanView=UnityEngine.Object.FindFirstObjectByType<ReTropica.ScanUI.ScanResultView>();
+var targets=UnityEngine.Object.FindObjectsByType<ReTropica.Scanning.ScanTarget>(FindObjectsSortMode.None).ToDictionary(t=>t.Identifier);
+var kbd=UnityEngine.InputSystem.InputSystem.AddDevice<UnityEngine.InputSystem.Keyboard>("Phase5PlaythroughKeyboard");
+var pad=UnityEngine.InputSystem.InputSystem.AddDevice<UnityEngine.InputSystem.Gamepad>("Phase5PlaythroughGamepad");
+var log=new System.Text.StringBuilder();
+var fmt=System.Globalization.CultureInfo.InvariantCulture;
+var steps=new List<Tuple<string,string,Func<bool>>>();
+var recorded=new List<ReTropica.Restoration.RestorationJob>();
+var previousScale=Time.timeScale;var previousBackground=Application.runInBackground;var previousCapture=Time.captureDeltaTime;
+var inputConfig=UnityEngine.InputSystem.InputSystem.settings;
+var oldPolicy=inputConfig.editorInputBehaviorInPlayMode;var oldInputBackground=inputConfig.backgroundBehavior;
+inputConfig.editorInputBehaviorInPlayMode=UnityEngine.InputSystem.InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
+inputConfig.backgroundBehavior=UnityEngine.InputSystem.InputSettings.BackgroundBehavior.IgnoreFocus;
+Time.timeScale=2f;Time.captureDeltaTime=0f;Application.runInBackground=true;
+var game=EditorWindow.GetWindow(typeof(EditorWindow).Assembly.GetType("UnityEditor.GameView"));game.Show();game.Focus();
+var transformation=UnityEngine.Object.FindObjectsByType<ReTropica.Transformation.EnvironmentalTransformation>(FindObjectsSortMode.None).ToDictionary(t=>t.Target.Identifier);
+var recoveryWorker=team.Members[0].gameObject;
+var started=Time.timeAsDouble;var deadline=started+580d;var stepStart=started;var lastClock=started;var lastFrame=-1;var index=0;
+var walking=0d;var waiting=0d;var inspecting=0d;var phaseEnded=false;var snap=false;var clipNext=0d;var clipCount=0;
+var lastWalkLog=started;var wasNear=-1d;
+var bridgeGate=GameObject.Find("Main Bridge Closure").GetComponent<ReTropica.Progression.AreaAccessGate>();
+var eastGate=GameObject.Find("East Boardwalk Closure").GetComponent<ReTropica.Progression.AreaAccessGate>();
+var washGate=GameObject.Find("Flooded Inspection Route").GetComponent<ReTropica.Progression.AreaAccessGate>();
+Action<Vector2> stick=s=>{var state=new UnityEngine.InputSystem.LowLevel.GamepadState();state.leftStick=s;UnityEngine.InputSystem.InputSystem.QueueStateEvent(pad,state);};
+Action<UnityEngine.InputSystem.Key[]> keys=ks=>{UnityEngine.InputSystem.InputSystem.QueueStateEvent(kbd,new UnityEngine.InputSystem.LowLevel.KeyboardState(ks));};
+Action<string,string,Func<bool>> step=(label,category,call)=>steps.Add(Tuple.Create(label,category,call));
+Action<string> photo=name=>{
+ if(Screen.width!=1920||Screen.height!=1080)throw new Exception("Expected 1920x1080 Game View");
+ ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(path,name+".png"));snap=true;
+ var local=checkpoints.InverseTransformPoint(player.transform.position);
+ log.AppendLine(string.Format(fmt,"PNG | {0} | {1}x{2} | t={3:F3} | position={4} | {5}/{6} | scene UI={7} | modal={8}",name,Screen.width,Screen.height,
+ Time.timeAsDouble-started,local.ToString("F2"),p.RestoredCount,p.RequiredCount,presenter.State,modalView.IsOpen));
+};
+Action<string> shot=name=>step(name,"inspect",()=>{photo(name);return true;});
+Action<string[]> route=names=>{
+ foreach(var n in names) {
+   var marker=checkpoints.Find(n);if(marker==null)throw new Exception("Route marker missing: "+n);
+   var destination=marker.position;
+   step("Walk "+n,"walk",()=>{
+     var local=checkpoints.InverseTransformDirection(destination-player.transform.position);
+     var flat=new Vector2(local.x,local.z); 
+     if(flat.magnitude<=.29f){stick(Vector2.zero);return true;}
+     if(Time.timeAsDouble-stepStart>13)throw new Exception("Route blocked on "+n+" at "+checkpoints.InverseTransformPoint(player.transform.position).ToString("F2"));
+     stick(Vector2.ClampMagnitude(flat/.61f,1));return false;
+   });
+ }
+};
+Action<string> aim=id=>step("Aim "+id,"inspect",()=>{
+ var delta=checkpoints.InverseTransformDirection(targets[id].Anchor.position-player.transform.position);
+ var planar=new Vector2(delta.x,delta.z).normalized;
+ var elapsed=Time.timeAsDouble-stepStart;
+ if(scanner.Focus==targets[id] && elapsed>.26f){stick(Vector2.zero);return true;}
+ if(elapsed>1.22){stick(Vector2.zero);throw new Exception("Could not face "+id+", current "+(scanner.Focus==null?"none":scanner.Focus.Identifier));}
+ stick(planar*.24f);return false;
+});
+Action<string,UnityEngine.InputSystem.Key> press=(n,key)=>{
+ var keyDown=-1d;
+ step(n,"inspect",()=>{
+  if(keyDown<0) { keyDown=Time.timeAsDouble;keys(new[]{key});return false; }
+  if(Time.timeAsDouble-keyDown>=.12d) keys(new UnityEngine.InputSystem.Key[0]);
+  return Time.timeAsDouble-keyDown>.29d;
+ });
+};
+Action<string,ReTropica.Scanning.ScanStatus,ReTropica.ScanUI.ScanUIState> scan=(id,expected,panel)=>{
+ aim(id);press("Scan "+id,UnityEngine.InputSystem.Key.E);
+ step("Validate scan "+id,"inspect",()=>{
+  var res=scanner.EvaluateTarget(targets[id]);
+  if(res.Status!=expected||presenter.State!=panel)throw new Exception("Scan "+id+": "+res.Status+" UI="+presenter.State+(res.Blocker==null?"":" blocker="+res.Blocker.name));
+  log.AppendLine(string.Format(fmt,"SCAN | {0} | {1} | {2:F2}m | {3}",id,res.Status,res.Distance,res.Blocker==null?"":res.Blocker.name));
+  return true;
+ });
+};
+Action<string,Func<bool>,double> wait=(n,ok,seconds)=>step(n,"wait",()=>{
+ if(ok())return true;
+ if(Time.timeAsDouble-stepStart>seconds)throw new Exception(n+" timed out.");
+ if(coordinator.CurrentJob!=null&&coordinator.CurrentJob.State==ReTropica.Restoration.RestorationJobState.Failed)throw new Exception(n+": "+coordinator.CurrentJob.FailureReason);
+ return false;
+});
+Action<string> accept=id=>{
+ wait("Team available "+id,()=>team.State==ReTropica.Community.CommunityTeamState.Available,45);
+ press("Confirm "+id,UnityEngine.InputSystem.Key.Enter);
+ step("Check assigned "+id,"inspect",()=>{
+  var job=coordinator.CurrentJob;
+  if(job==null||job.Request.TargetId!=id||job.Timer!=null)throw new Exception("Repair not accepted for "+id);
+  recorded.Add(job);return true;
+ });
+ press("Close result",UnityEngine.InputSystem.Key.Escape);
+};
+Action<string,int,Func<bool>> verify=(n,count,ok)=>step(n,"inspect",()=>{
+ if(p.RestoredCount!=count||!ok())throw new Exception(n+": count="+p.RestoredCount);return true;
+});
+Action<string,int,int> milestones=(label,jobIndex,expectedCount)=>{
+ string id=new[]{"bridge-03","culvert-04","mangrove-05"}[jobIndex];
+ for(int i=0;i<3;i++){
+  int number=i+1;float at=.265f+.25f*i;
+  wait("Wait "+label+" milestone "+number,()=>recorded[jobIndex].Timer!=null&&recorded[jobIndex].Timer.Progress>=at,32);
+  step("Observe "+label+" milestone "+number,"inspect",()=>{
+   var job=recorded[jobIndex];var effect=transformation[id];
+   if(effect.AppliedMilestones!=number||effect.State!=ReTropica.Transformation.EnvironmentalVisualState.Restoring||
+      p.RestoredCount!=expectedCount || (jobIndex==0&&bridgeGate.IsOpen) || (jobIndex==1&&washGate.IsOpen))
+      throw new Exception(label+" milestone incorrect "+effect.AppliedMilestones+" at "+job.Timer.Progress);
+   log.AppendLine(string.Format(fmt,"MILESTONE | {0} | {1} | progress={2:F4} | workers={3} | bridgeOpen={4} | inspectionOpen={5}",
+       id,number*25,job.Timer.Progress,team.Members.Count,bridgeGate.IsOpen,washGate.IsOpen));
+   photo("Unity_"+label+"_"+(number*25));return true;
+  });
+ }
+};
+Action<string,string> healthy=(id,title)=>{
+ scan(id,ReTropica.Scanning.ScanStatus.Scanned,ReTropica.ScanUI.ScanUIState.Healthy);
+ step("Healthy proof "+id,"inspect",()=>{
+  if(presenter.DisplayedDiagnosis.Value.EstimatedWorkSeconds!=0||scanView.RepairButton.gameObject.activeInHierarchy)
+      throw new Exception("Healthy cannot show Repair");
+  log.AppendLine("HEALTHY | "+id+" | 0s | Repair hidden");photo("Unity_"+title+"_Healthy");return true;
+ });
+ press("Close Healthy reading "+id,UnityEngine.InputSystem.Key.Escape);
+};
+verify("Check spawn",0,()=>!modalView.IsOpen&&!bridgeGate.IsOpen&&!eastGate.IsOpen&&!washGate.IsOpen);
+shot("Unity_00_Spawn");
+route(new[]{"Village Square","Main Junction","Main Bridge Turn","Bridge South"});
+step("Try to cross blocked bridge","walk",()=>{
+ if(Time.timeAsDouble-stepStart<1.33){stick(new Vector2(0,.88f));return false;}
+ stick(Vector2.zero);
+ var z=checkpoints.InverseTransformPoint(player.transform.position).z;
+ if(z>=-1.36f||bridgeGate.IsOpen||eastGate.IsOpen||washGate.IsOpen)throw new Exception("Bridge bypass on closed gate, z="+z);
+ log.AppendLine("NO BYPASS | Bridge input stopped at z="+z.ToString("F3",fmt)+" | east and inspection gates closed");
+ return true;
+});
+shot("Unity_Bridge_Before");
+scan("bridge-03",ReTropica.Scanning.ScanStatus.Scanned,ReTropica.ScanUI.ScanUIState.Damage);
+accept("bridge-03");
+wait("Rollback fixture reached working",()=>recorded[0].Timer!=null&&recorded[0].Timer.Progress>=.54f,45);
+step("Interrupt one assigned villager","inspect",()=>{recoveryWorker.SetActive(false);return true;});
+step("Rollback restores fractured deck","inspect",()=>{
+ if(recorded[0].State!=ReTropica.Restoration.RestorationJobState.Failed){
+   if(Time.timeAsDouble-stepStart>8)throw new Exception("No abort after disabling worker");
+   return false;
+ }
+ var state=transformation["bridge-03"];
+ if(state.AppliedMilestones!=0||state.State!=ReTropica.Transformation.EnvironmentalVisualState.Damaged||p.RestoredCount!=0||bridgeGate.IsOpen)
+    throw new Exception("Rollback did not restore damaged visuals and access");
+ log.AppendLine("ROLLBACK | bridge-03 | damaged | milestones=0 | ledger=0 | gate closed");
+ photo("Unity_Bridge_Rollback");
+ recoveryWorker.SetActive(true);recorded.Clear();return true;
+});
+step("Residents available after rollback","wait",()=>{
+ if(team.State==ReTropica.Community.CommunityTeamState.Available)return true;
+ if(Time.timeAsDouble-stepStart>46)throw new Exception("Team did not recover after rollback");
+ return false;
+});
+scan("bridge-03",ReTropica.Scanning.ScanStatus.Scanned,ReTropica.ScanUI.ScanUIState.Damage);
+accept("bridge-03");
+milestones("Bridge",0,0);
+wait("Bridge committed",()=>p.IsRestored("bridge-03"),30);
+verify("Bridge open, coastal gates closed",1,()=>bridgeGate.IsOpen&&!eastGate.IsOpen&&!washGate.IsOpen);
+shot("Unity_Bridge_After");
+healthy("bridge-03","Bridge");
+route(new[]{"Bridge Deck","Bridge North","North Junction","Culvert Branch","Culvert Behind Boulder"});
+scan("culvert-04",ReTropica.Scanning.ScanStatus.Blocked,ReTropica.ScanUI.ScanUIState.Notice);
+shot("Unity_Culvert_Blocked");
+press("Close obstruction reading",UnityEngine.InputSystem.Key.Escape);
+route(new[]{"Culvert Branch","Around Culvert Boulder","Culvert Approach"});
+shot("Unity_Culvert_Before");
+scan("culvert-04",ReTropica.Scanning.ScanStatus.Scanned,ReTropica.ScanUI.ScanUIState.Damage);
+accept("culvert-04");
+milestones("Culvert",1,1);
+wait("Culvert committed",()=>p.IsRestored("culvert-04"),25);
+verify("Inspection paths open",2,()=>bridgeGate.IsOpen&&eastGate.IsOpen&&washGate.IsOpen);
+shot("Unity_Culvert_After");
+healthy("culvert-04","Culvert");
+route(new[]{"Around Culvert Boulder","Culvert Branch","North Junction","Upland Bend","Upland Ridge","Lookout","Inspection West","Inspection East","Coastal Turn","Mangrove Work Clearing","Coastal Path","Tide Channel Approach"});
+shot("Unity_Mangrove_Before");
+scan("mangrove-05",ReTropica.Scanning.ScanStatus.Scanned,ReTropica.ScanUI.ScanUIState.Damage);
+accept("mangrove-05");
+milestones("Mangrove",2,2);
+wait("Completion screen",()=>modalView.IsOpen,25);
+verify("All three committed",3,()=>p.IsComplete&&coordinator.CurrentJob.State==ReTropica.Restoration.RestorationJobState.Returning);
+step("Record end-to-end timing","inspect",()=>{
+ log.AppendLine(string.Format(fmt,"PLAYTHROUGH | t={0:F3}s | walk={1:F3}s | inspection={2:F3}s | wait={3:F3}s | timeScale={4:F2} | actual input from Spawn",
+ Time.timeAsDouble-started,walking,inspecting,waiting,Time.timeScale));phaseEnded=true;return true;
+});
+shot("Unity_Completion");
+step("Continue exploring","inspect",()=>{
+ if(Time.timeAsDouble-stepStart<.7)return false;
+ var b=GameObject.Find("Jelajahi Kembali").GetComponent<UnityEngine.UI.Button>();
+ b.onClick.Invoke();return true;
+});
+verify("Explore retained restoration",3,()=>p.IsComplete&&!modalView.IsOpen&&p.IsRestored("mangrove-05"));
+shot("Unity_Mangrove_After");
+healthy("mangrove-05","Mangrove");
+wait("Return after victory",()=>team.State==ReTropica.Community.CommunityTeamState.Available,55);
+Action clear=()=>{if(kbd.added)UnityEngine.InputSystem.InputSystem.RemoveDevice(kbd);if(pad.added)UnityEngine.InputSystem.InputSystem.RemoveDevice(pad);Time.timeScale=previousScale;Time.captureDeltaTime=previousCapture;Application.runInBackground=previousBackground; inputConfig.editorInputBehaviorInPlayMode=oldPolicy;inputConfig.backgroundBehavior=oldInputBackground; if(!recoveryWorker.activeSelf)recoveryWorker.SetActive(true);};
+EditorApplication.CallbackFunction tick=null;
+tick=()=>{
+ if(!EditorApplication.isPlaying){EditorApplication.update-=tick;clear();return;}
+ if(lastFrame==Time.frameCount)return;
+ lastFrame=Time.frameCount;
+ var now=Time.timeAsDouble;var deltaTime=now-lastClock;lastClock=now;snap=false;
+ try {
+  if(now>deadline)throw new Exception("End-to-end timeout");
+  if(index==steps.Count) {
+   foreach(var j in recorded)log.AppendLine(string.Format(fmt,"JOB | {0} | travel={1:F3}s | work={2:F3}s | return={3:F3}s",j.Request.TargetId,j.Timer.StartedAt-j.RequestedAt,j.CompletedAt.Value-j.Timer.StartedAt,j.ReturnedAt.Value-j.CompletedAt.Value));
+   log.AppendLine("Native gameplay clip capture requests: "+clipCount);
+   EditorApplication.update-=tick;clear();System.IO.File.WriteAllText(System.IO.Path.Combine(path,"playthrough.txt"),log.ToString());return;
+  }
+  var s=steps[index];
+  if(!phaseEnded){if(s.Item2=="walk")walking+=deltaTime;else if(s.Item2=="wait")waiting+=deltaTime;else inspecting+=deltaTime;}
+  if(s.Item3()) { log.AppendLine(string.Format(fmt,"STEP | {0} | {1:F3}",s.Item1,now-started)); index++;stepStart=now;}
+  var job=coordinator.CurrentJob;
+  if(!snap&&now>=clipNext&&((job!=null&&job.Timer!=null&&
+      (job.State==ReTropica.Restoration.RestorationJobState.Working&&(job.Timer.Progress<.09f||job.Timer.Progress>.88f)||
+       job.CompletedAt.HasValue&&now-job.CompletedAt.Value<1.55d)) || modalView.IsOpen)) {
+     ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(path,"frames","Frame_"+(clipCount++).ToString("D4")+".png"));
+     clipNext=now+.28d;
+  }
+  if(now-lastWalkLog>=2.5d) {
+    lastWalkLog=now;
+    System.IO.File.WriteAllText(System.IO.Path.Combine(path,"progress.txt"),index+"/"+steps.Count+" "+s.Item1+" at "+checkpoints.InverseTransformPoint(player.transform.position).ToString("F2")+" / "+(now-started).ToString("F2"));
+  }
+ } catch(Exception ex) {
+   EditorApplication.update-=tick;clear();
+   System.IO.File.WriteAllText(System.IO.Path.Combine(path,"error.txt"),ex.ToString()+"\n"+log.ToString());
+ }
+};
+EditorApplication.update+=tick;
+return path+" / "+steps.Count+" steps from "+checkpoints.InverseTransformPoint(player.transform.position).ToString("F2");
+
+
+
+

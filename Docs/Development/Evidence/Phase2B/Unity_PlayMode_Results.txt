@@ -1,0 +1,74 @@
+ReTropica | Phase 2B | Unity Play Mode
+Unity MCP job 1af749d32f15457bb951f6de71fb9100
+15 passed · 0 failed · 0 skipped · 37.519 s
+
+Camera phase 2B
+  ComparisonLensesKeepASimilarCharacterScaleInOpenFraming — Passed
+    Perspective silhouette 9.89 %, center top 55.35 %; orthographic silhouette 9.90 %, center top 55.33 %.
+  DampingMatchesAtThirtySixtyAndOneTwentyHertz — Passed
+    30 Hz at 0.30 s: camera Δx 1.9364 m, Δy 0.6901 m, Δz -1.1757 m.
+    60 Hz at 0.30 s: camera Δx 1.9364 m, Δy 0.6901 m, Δz -1.1757 m.
+    120 Hz at 0.30 s: camera Δx 1.9364 m, Δy 0.6901 m, Δz -1.1757 m.
+  FollowsEightKeyboardDirectionsAndPreservesCameraRelativeControl — Passed
+    8 directions; movement and camera dot 1.0000/1.0000.
+    Anchor viewport X 0.458–0.542, Y from top 0.505–0.618.
+  InitialPoseSnapsToPhase2AAnchorWithTheBaselineLens — Passed
+    Enable snaps to the anchor; subsequent startup displacement 0.0000 m.
+  ReversalAndStopKeepRotationFixedAndSettleWithoutDrift — Passed
+    Reversal moved camera back 0.575 m; peak step 0.0533 m/frame, settle residual 0.0002 m, idle drift 0.0002 m.
+  TracksAscentAndDescentWithVerticalDamping — Passed
+    Ramp 12°; player rise 1.013 m, camera rise 1.013 m, maximum vertical step 0.0123 m/frame.
+
+Player phase 2A (regression)
+  AscendsRestsAndDescendsTheTwelveDegreeRamp — Passed
+    Ramp height 0.423 m, landing 1.017 m, idle drift 0.0000 m
+  ContinuousMovementCannotCrossTheThinWallOrTreeTrunk — Passed
+    Blocked at local Z = -1.335 m (wall), 2.645 m (tree)
+  DiagonalAndCardinalShareTopSpeed — Passed
+    Steady speed: cardinal 3.500 m/s, diagonal 3.500 m/s
+  MovementTimestepDoesNotChangeSteadyVelocity — Passed
+    Simulated 30 Hz movement timestep: 3.500 m/s
+    Simulated 60 Hz movement timestep: 3.500 m/s
+    Simulated 120 Hz movement timestep: 3.500 m/s
+  NarrowLaneRemainsTraversableAndGravityFindsGround — Passed
+    Narrow lane local X/Z = 3.750/2.773 m, landing height 0.035 m
+  PrefabHasIndependentVisualAnchorsAndCollision — Passed
+  StartsImmediatelyReversesAndSettlesWithoutIdleDrift — Passed
+    First frame 0.0067 m, reversal turn 12.0°, release distance 0.163 m
+  UncapturedFramePacingDoesNotChangeSteadyVelocity — Passed
+    Requested 30 fps, observed 30.0 fps, speed 3.500 m/s
+    Requested 60 fps, observed 60.6 fps, speed 3.500 m/s
+    Requested 120 fps, observed 89.1 fps, speed 3.500 m/s
+  WasdAndArrowsMoveInAllFourCameraDirections — Passed
+    8 key directions, minimum camera alignment dot = 1.0000
+
+Game View capture metadata
+  Unity_Perspective_1080p 1920x1080 ortho=False size=5.56 pos=(0.00000,0.03500,0.00000) camera=(-6.20905,14.21504,-9.93655)
+  Unity_Orthographic_1080p 1920x1080 ortho=True size=5.56 pos=(0.00000,0.03500,0.00000) camera=(-6.20905,14.21504,-9.93655)
+  Unity_Canopy_Occluded 1920x1080 ortho=False size=5.56 pos=(5.83532,0.03500,-0.37999) camera=(-0.37372,14.21504,-10.31654)
+  Unity_Canopy_Clear_Corridor 1920x1080 ortho=False size=5.56 pos=(3.19688,0.03500,0.73806) camera=(-3.01216,14.21504,-9.19849)
+  Unity_Boulder_Edge 1920x1080 ortho=False size=5.56 pos=(-2.61335,0.03500,4.87575) camera=(-8.82240,14.21504,-5.06081)
+  Unity_Perspective_720p 1280x720 ortho=False size=5.56 pos=(0.00000,0.03500,0.00000) camera=(-6.20905,14.21504,-9.93655)
+  Unity_Orthographic_720p 1280x720 ortho=True size=5.56 pos=(0.00000,0.03500,0.00000) camera=(-6.20905,14.21504,-9.93655)
+
+capture-perspective
+  frame 1 input (0.00, 0.00) local (0.00, 0.03, 0.00)
+  frame 20 input (-0.71, 0.71) local (0.00, 0.03, 0.00)
+  frame 70 input (0.00, 0.00) local (-1.90, 0.03, 1.90)
+  frame 85 input (0.00, 1.00) local (-2.02, 0.03, 2.02)
+  frame 254 input (0.00, 0.00) local (-2.02, 1.01, 11.65)
+  frame 281 input (0.00, -1.00) local (-2.02, 1.01, 11.81)
+  frame 380 input (0.00, 0.00) local (-2.02, 0.20, 6.26)
+  final (-2.02, 0.17, 6.10)
+  unity frames 418
+
+capture-orthographic
+  frame 1 input (0.00, 0.00) local (0.00, 0.03, 0.00)
+  frame 20 input (-0.71, 0.71) local (0.00, 0.03, 0.00)
+  frame 70 input (0.00, 0.00) local (-1.90, 0.03, 1.90)
+  frame 85 input (0.00, 1.00) local (-2.02, 0.03, 2.02)
+  frame 254 input (0.00, 0.00) local (-2.02, 1.01, 11.65)
+  frame 281 input (0.00, -1.00) local (-2.02, 1.01, 11.81)
+  frame 380 input (0.00, 0.00) local (-2.02, 0.20, 6.26)
+  final (-2.02, 0.17, 6.10)
+  unity frames 418

@@ -1,0 +1,513 @@
+HARDWARE | AMD Ryzen 5 5600H with Radeon Graphics  | AMD Radeon(TM) Graphics | Direct3D11 | shadow=50 | SRP Batcher=True
+SHOT | Gameplay_Animated_Cast | 1920x1080
+CAMERA | FOV=34 | Euler=(47.00, 32.00, 0.00) | Environment=Phase 6D courtyard
+PROFILE | A_environment | frame=10.884 | fps=91.88 | p95=12.953 | cpu=10.881 | gpu=9.835 | draw=298.000 | tris=406198.000 | setpass=25.000 | bones=0 | skinned=0 | mats=0 | animator=NA | skin=NA | nav=NA | cast=0 | framed=0 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_A_environment | 1920x1080
+PROFILE | B_static | frame=11.886 | fps=84.13 | p95=13.178 | cpu=11.848 | gpu=10.839 | draw=463.000 | tris=620988.000 | setpass=25.000 | bones=0 | skinned=0 | mats=1 | animator=NA | skin=NA | nav=NA | cast=0 | framed=0 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_B_static | 1920x1080
+PROFILE | B_skinOnly | frame=13.782 | fps=72.56 | p95=18.318 | cpu=13.741 | gpu=12.625 | draw=465.000 | tris=622300.000 | setpass=25.000 | bones=299 | skinned=33 | mats=1 | animator=NA | skin=0.183 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_B_skinOnly | 1920x1080
+PROFILE | C_rigIdle | frame=12.487 | fps=80.08 | p95=14.397 | cpu=12.416 | gpu=11.758 | draw=465.000 | tris=622300.000 | setpass=25.000 | bones=299 | skinned=33 | mats=1 | animator=NA | skin=0.153 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_C_rigIdle | 1920x1080
+PROFILE | D_allAnimating | frame=12.792 | fps=78.18 | p95=15.687 | cpu=12.750 | gpu=11.917 | draw=465.000 | tris=622300.000 | setpass=25.000 | bones=299 | skinned=33 | mats=1 | animator=NA | skin=0.158 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_D_allAnimating | 1920x1080
+PROFILE | E_mixed | frame=13.024 | fps=76.78 | p95=17.155 | cpu=12.976 | gpu=11.959 | draw=477.000 | tris=627260.000 | setpass=25.000 | bones=299 | skinned=33 | mats=2 | animator=NA | skin=0.150 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_E_mixed | 1920x1080
+PROFILE | E_shadowOff | frame=12.245 | fps=81.67 | p95=13.691 | cpu=12.197 | gpu=11.018 | draw=378.000 | tris=498386.000 | setpass=25.000 | bones=299 | skinned=33 | mats=2 | animator=NA | skin=0.167 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_E_shadowOff | 1920x1080
+PROFILE | F_culling | frame=11.766 | fps=84.99 | p95=13.354 | cpu=11.732 | gpu=10.633 | draw=387.000 | tris=509810.000 | setpass=25.000 | bones=299 | skinned=33 | mats=2 | animator=NA | skin=0.126 | nav=NA | cast=11 | framed=5 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_F_culling | 1920x1080
+SHOT | All_Eleven_Rigged | 1920x1080
+MEDIA | Player_Walk | 22 frames | 12 sampled fps | timeScale=1
+MEDIA | Player_Scan | 24 frames | 12 sampled fps | timeScale=1
+MEDIA | Worker_Hammering | 26 frames | 12 sampled fps | timeScale=1
+MEDIA | Worker_Raking | 28 frames | 12 sampled fps | timeScale=1
+MEDIA | Worker_PickingDebris | 33 frames | 12 sampled fps | timeScale=1
+MEDIA | Worker_Carry | 22 frames | 12 sampled fps | timeScale=1
+MEDIA | Villager_Sitting | 35 frames | 12 sampled fps | timeScale=1
+MEDIA | Villager_StandUp | 25 frames | 12 sampled fps | timeScale=1
+MEDIA | Children_Playing | 40 frames | 12 sampled fps | timeScale=1
+MEDIA | Child_Run | 20 frames | 12 sampled fps | timeScale=1
+
+Initial profiling pass
+HARDWARE | AMD Ryzen 5 5600H with Radeon Graphics  | AMD Radeon(TM) Graphics | Direct3D11 | shadow=50 | SRP Batcher=True
+SHOT | Gameplay_Animated_Cast | 1920x1080
+CAMERA | FOV=34 | Euler=(47.00, 32.00, 0.00) | Environment=Phase 6D courtyard
+PROFILE | A_environment | frame=11.692 | fps=85.53 | p95=15.482 | cpu=11.626 | gpu=10.209 | draw=298.000 | tris=406198.000 | setpass=25.000 | bones=0 | skinned=0 | mats=0 | animator=NA | skin=NA | nav=NA | cast=0 | framed=0 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_A_environment | 1920x1080
+PROFILE | B_static | frame=12.080 | fps=82.78 | p95=15.330 | cpu=12.066 | gpu=10.923 | draw=463.000 | tris=620988.000 | setpass=25.000 | bones=0 | skinned=0 | mats=1 | animator=NA | skin=NA | nav=NA | cast=0 | framed=0 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_B_static | 1920x1080
+PROFILE | B_skinOnly | frame=12.762 | fps=78.36 | p95=16.678 | cpu=12.664 | gpu=11.883 | draw=465.000 | tris=622300.000 | setpass=25.000 | bones=299 | skinned=33 | mats=1 | animator=NA | skin=0.174 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_B_skinOnly | 1920x1080
+PROFILE | C_rigIdle | frame=14.461 | fps=69.15 | p95=21.720 | cpu=14.307 | gpu=12.886 | draw=465.000 | tris=622300.000 | setpass=25.000 | bones=299 | skinned=33 | mats=1 | animator=NA | skin=0.170 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_C_rigIdle | 1920x1080
+PROFILE | D_allAnimating | frame=15.414 | fps=64.87 | p95=21.176 | cpu=15.521 | gpu=13.884 | draw=465.000 | tris=622300.000 | setpass=25.000 | bones=299 | skinned=33 | mats=1 | animator=NA | skin=0.201 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_D_allAnimating | 1920x1080
+PROFILE | E_mixed | frame=86.178 | fps=11.60 | p95=249.173 | cpu=86.122 | gpu=13.312 | draw=477.000 | tris=627260.000 | setpass=25.000 | bones=299 | skinned=33 | mats=2 | animator=NA | skin=0.182 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_E_mixed | 1920x1080
+PROFILE | E_shadowOff | frame=11.999 | fps=83.34 | p95=13.164 | cpu=11.970 | gpu=10.526 | draw=378.000 | tris=498386.000 | setpass=25.000 | bones=299 | skinned=33 | mats=2 | animator=NA | skin=0.156 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_E_shadowOff | 1920x1080
+PROFILE | F_culling | frame=11.412 | fps=87.63 | p95=13.913 | cpu=11.377 | gpu=10.350 | draw=387.000 | tris=509810.000 | setpass=25.000 | bones=299 | skinned=33 | mats=2 | animator=NA | skin=0.120 | nav=NA | cast=11 | framed=5 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_F_culling | 1920x1080
+SHOT | All_Eleven_Rigged | 1920x1080
+MEDIA | Player_Walk | 22 frames | 12 sampled fps | timeScale=1
+MEDIA | Player_Scan | 24 frames | 12 sampled fps | timeScale=1
+MEDIA | Worker_Hammering | 26 frames | 12 sampled fps | timeScale=1
+MEDIA | Worker_Raking | 28 frames | 12 sampled fps | timeScale=1
+MEDIA | Worker_PickingDebris | 33 frames | 12 sampled fps | timeScale=1
+MEDIA | Worker_Carry | 22 frames | 12 sampled fps | timeScale=1
+MEDIA | Villager_Sitting | 35 frames | 12 sampled fps | timeScale=1
+MEDIA | Villager_StandUp | 25 frames | 12 sampled fps | timeScale=1
+MEDIA | Children_Playing | 40 frames | 12 sampled fps | timeScale=1
+MEDIA | Child_Run | 20 frames | 12 sampled fps | timeScale=1
+
+Repeated performance
+HARDWARE | AMD Ryzen 5 5600H with Radeon Graphics  | AMD Radeon(TM) Graphics | Direct3D11 | shadow=50 | SRP Batcher=True
+SHOT | Gameplay_Animated_Cast | 1920x1080
+CAMERA | FOV=34 | Euler=(47.00, 32.00, 0.00) | Environment=Phase 6D courtyard
+PROFILE | A_environment | frame=10.792 | fps=92.66 | p95=12.369 | cpu=10.759 | gpu=9.747 | draw=298.000 | tris=406198.000 | setpass=25.000 | bones=0 | skinned=0 | mats=0 | animator=NA | skin=NA | nav=NA | cast=0 | framed=0 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_A_environment | 1920x1080
+PROFILE | B_static | frame=12.515 | fps=79.90 | p95=14.540 | cpu=12.469 | gpu=11.463 | draw=463.000 | tris=620988.000 | setpass=25.000 | bones=0 | skinned=0 | mats=1 | animator=NA | skin=NA | nav=NA | cast=0 | framed=0 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_B_static | 1920x1080
+PROFILE | E_mixed~1 | frame=12.566 | fps=79.58 | p95=14.735 | cpu=12.492 | gpu=11.837 | draw=477.000 | tris=627260.000 | setpass=25.000 | bones=299 | skinned=33 | mats=2 | animator=NA | skin=0.156 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_E_mixed~1 | 1920x1080
+PROFILE | E_shadowOff~1 | frame=11.875 | fps=84.21 | p95=13.228 | cpu=11.830 | gpu=10.859 | draw=378.000 | tris=498386.000 | setpass=25.000 | bones=299 | skinned=33 | mats=2 | animator=NA | skin=0.162 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_E_shadowOff~1 | 1920x1080
+PROFILE | F_culling | frame=11.703 | fps=85.45 | p95=13.062 | cpu=11.684 | gpu=10.549 | draw=387.000 | tris=509810.000 | setpass=25.000 | bones=299 | skinned=33 | mats=2 | animator=NA | skin=0.124 | nav=NA | cast=11 | framed=5 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_F_culling | 1920x1080
+PROFILE | E_mixed~2 | frame=12.904 | fps=77.49 | p95=16.577 | cpu=12.858 | gpu=12.058 | draw=477.000 | tris=627260.000 | setpass=25.000 | bones=299 | skinned=33 | mats=2 | animator=NA | skin=0.152 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_E_mixed~2 | 1920x1080
+PROFILE | E_shadowOff~2 | frame=12.183 | fps=82.08 | p95=14.235 | cpu=12.159 | gpu=10.982 | draw=378.000 | tris=498386.000 | setpass=25.000 | bones=299 | skinned=33 | mats=2 | animator=NA | skin=0.168 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_E_shadowOff~2 | 1920x1080
+PROFILE | E_mixed~3 | frame=12.391 | fps=80.71 | p95=14.423 | cpu=12.323 | gpu=11.669 | draw=477.000 | tris=627260.000 | setpass=25.000 | bones=299 | skinned=33 | mats=2 | animator=NA | skin=0.146 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_E_mixed~3 | 1920x1080
+PROFILE | E_shadowOff~3 | frame=12.595 | fps=79.40 | p95=15.153 | cpu=12.560 | gpu=11.070 | draw=378.000 | tris=498386.000 | setpass=25.000 | bones=299 | skinned=33 | mats=2 | animator=NA | skin=0.165 | nav=NA | cast=11 | framed=11 | samples=100
+PROFILE CAMERA | (-6.6330, 14.2200, -10.6150) | (47.000, 32.000, 0.000)
+SHOT | Profile_E_shadowOff~3 | 1920x1080
+
+Seat calibration
+SEAT | Villager02 | pelvis=0.417m | knee=0.308m | foot bone=0.112m | bench=0.326m (original=0.591m) | scaleY=0.551 | seat depth offset=0.324m | frontZ=0.055m | kneeZ=-0.077m | hipsZ=0.150m
+SEAT | Villager04 | pelvis=0.404m | knee=0.298m | foot bone=0.110m | bench=0.313m (original=0.591m) | scaleY=0.530 | seat depth offset=0.322m | frontZ=0.052m | kneeZ=-0.075m | hipsZ=0.145m
+
+Time scale 1 restoration
+STEP | Check spawn | 0.333
+PNG | Unity_00_Spawn | 1920x1080 | t=0.386 | position=(2.00, 0.15, -21.00) | 0/3 | scene UI=Closed | modal=False
+STEP | Unity_00_Spawn | 0.386
+STEP | Walk Village Square | 2.647
+STEP | Walk Main Junction | 3.979
+STEP | Walk Main Bridge Turn | 5.275
+STEP | Walk Bridge South | 6.077
+NO BYPASS | Bridge input stopped at z=-1.835 | east and inspection gates closed
+STEP | Try to cross blocked bridge | 7.412
+PNG | Unity_Bridge_Before | 1920x1080 | t=7.430 | position=(-2.96, 0.40, -1.84) | 0/3 | scene UI=Closed | modal=False
+STEP | Unity_Bridge_Before | 7.430
+STEP | Aim bridge-03 | 7.726
+STEP | Scan bridge-03 | 8.025
+SCAN | bridge-03 | Scanned | 2.93m |  | animatorEvents=1
+STEP | Validate scan bridge-03 | 8.043
+STEP | Team available bridge-03 | 8.063
+STEP | Confirm bridge-03 | 8.377
+STEP | Check assigned bridge-03 | 8.394
+STEP | Close result | 8.701
+STEP | Rollback fixture reached working | 24.662
+STEP | Interrupt one assigned villager | 24.679
+ROLLBACK | bridge-03 | damaged | milestones=0 | ledger=0 | gate closed
+PNG | Unity_Bridge_Rollback | 1920x1080 | t=24.704 | position=(-2.96, 0.40, -1.83) | 0/3 | scene UI=Closed | modal=False
+STEP | Rollback restores fractured deck | 24.704
+STEP | Residents available after rollback | 32.038
+STEP | Aim bridge-03 | 32.302
+STEP | Scan bridge-03 | 32.611
+SCAN | bridge-03 | Scanned | 2.93m |  | animatorEvents=2
+STEP | Validate scan bridge-03 | 32.629
+STEP | Team available bridge-03 | 32.645
+STEP | Confirm bridge-03 | 32.958
+STEP | Check assigned bridge-03 | 32.974
+STEP | Close result | 33.286
+STEP | Wait Bridge milestone 1 | 44.309
+MILESTONE | bridge-03 | 25 | progress=0.2667 | workers=2 | bridgeOpen=False | inspectionOpen=False
+ANIMATION | bridge-03 | worker=1 | Hammering | phase=3.597 | grip=0.0000m | secondary=0.0000m
+ANIMATION | bridge-03 | worker=2 | Hammering | phase=3.784 | grip=0.0000m | secondary=0.0000m
+PNG | Unity_Bridge_25 | 1920x1080 | t=44.330 | position=(-2.96, 0.40, -1.83) | 0/3 | scene UI=Closed | modal=False
+STEP | Observe Bridge milestone 1 | 44.330
+STEP | Wait Bridge milestone 2 | 49.304
+MILESTONE | bridge-03 | 50 | progress=0.5162 | workers=2 | bridgeOpen=False | inspectionOpen=False
+ANIMATION | bridge-03 | worker=1 | Hammering | phase=6.924 | grip=0.0000m | secondary=0.0000m
+ANIMATION | bridge-03 | worker=2 | Hammering | phase=7.111 | grip=0.0000m | secondary=0.0000m
+PNG | Unity_Bridge_50 | 1920x1080 | t=49.320 | position=(-2.96, 0.40, -1.83) | 0/3 | scene UI=Closed | modal=False
+STEP | Observe Bridge milestone 2 | 49.320
+STEP | Wait Bridge milestone 3 | 54.304
+MILESTONE | bridge-03 | 75 | progress=0.7662 | workers=2 | bridgeOpen=False | inspectionOpen=False
+ANIMATION | bridge-03 | worker=1 | Hammering | phase=10.257 | grip=0.0000m | secondary=0.0000m
+ANIMATION | bridge-03 | worker=2 | Hammering | phase=10.444 | grip=0.0000m | secondary=0.0000m
+PNG | Unity_Bridge_75 | 1920x1080 | t=54.320 | position=(-2.96, 0.40, -1.83) | 0/3 | scene UI=Closed | modal=False
+STEP | Observe Bridge milestone 3 | 54.320
+STEP | Move verification camera out of range | 54.337
+CULLING | all six worker renderers outside gameplay frustum | live timer progress=0.786
+STEP | Prove worker renderers outside frustum | 54.720
+STEP | Bridge committed off-camera | 58.996
+CULLING | bridge committed with camera away; both workers continue through NavMesh
+STEP | Return verification camera and observe continuity | 59.020
+STEP | Bridge open, coastal gates closed | 59.031
+PNG | Unity_Bridge_After | 1920x1080 | t=59.054 | position=(-2.96, 0.40, -1.83) | 1/3 | scene UI=Closed | modal=False
+STEP | Unity_Bridge_After | 59.054
+STEP | Aim bridge-03 | 59.443
+STEP | Scan bridge-03 | 59.749
+SCAN | bridge-03 | Scanned | 2.74m |  | animatorEvents=3
+STEP | Validate scan bridge-03 | 59.757
+HEALTHY | bridge-03 | 0s | Repair hidden
+PNG | Unity_Bridge_Healthy | 1920x1080 | t=59.778 | position=(-2.97, 0.40, -1.64) | 1/3 | scene UI=Healthy | modal=False
+STEP | Healthy proof bridge-03 | 59.778
+STEP | Close Healthy reading bridge-03 | 60.192
+STEP | Walk Bridge Deck | 61.085
+STEP | Walk Bridge North | 62.398
+STEP | Walk North Junction | 63.721
+STEP | Walk Culvert Branch | 64.727
+STEP | Walk Culvert Behind Boulder | 65.419
+STEP | Aim culvert-04 | 65.685
+STEP | Scan culvert-04 | 65.993
+SCAN | culvert-04 | Blocked | 5.27m | Signal Obstruction Boulder | animatorEvents=4
+STEP | Validate scan culvert-04 | 66.008
+PNG | Unity_Culvert_Blocked | 1920x1080 | t=66.023 | position=(-6.18, 0.67, 11.73) | 1/3 | scene UI=Notice | modal=False
+STEP | Unity_Culvert_Blocked | 66.023
+STEP | Close obstruction reading | 66.332
+STEP | Walk Culvert Branch | 66.951
+STEP | Walk Around Culvert Boulder | 67.954
+STEP | Walk Culvert Approach | 68.945
+PNG | Unity_Culvert_Before | 1920x1080 | t=68.960 | position=(-11.35, 0.16, 8.80) | 1/3 | scene UI=Closed | modal=False
+STEP | Unity_Culvert_Before | 68.960
+STEP | Aim culvert-04 | 69.280
+STEP | Scan culvert-04 | 69.607
+SCAN | culvert-04 | Scanned | 2.85m |  | animatorEvents=5
+STEP | Validate scan culvert-04 | 69.624
+STEP | Team available culvert-04 | 69.640
+STEP | Confirm culvert-04 | 69.960
+STEP | Check assigned culvert-04 | 69.975
+STEP | Close result | 70.293
+STEP | Wait Culvert milestone 1 | 87.817
+MILESTONE | culvert-04 | 25 | progress=0.2688 | workers=2 | bridgeOpen=True | inspectionOpen=False
+ANIMATION | culvert-04 | worker=1 | Raking | phase=1.250 | grip=0.0000m | secondary=0.0108m
+ANIMATION | culvert-04 | worker=2 | Raking | phase=1.377 | grip=0.0000m | secondary=0.0127m
+PNG | Unity_Culvert_25 | 1920x1080 | t=87.835 | position=(-11.38, 0.18, 8.96) | 1/3 | scene UI=Closed | modal=False
+STEP | Observe Culvert milestone 1 | 87.835
+STEP | Wait Culvert milestone 2 | 90.307
+MILESTONE | culvert-04 | 50 | progress=0.5177 | workers=2 | bridgeOpen=True | inspectionOpen=False
+ANIMATION | culvert-04 | worker=1 | Raking | phase=2.381 | grip=0.0000m | secondary=0.0108m
+ANIMATION | culvert-04 | worker=2 | Raking | phase=2.508 | grip=0.0000m | secondary=0.0138m
+PNG | Unity_Culvert_50 | 1920x1080 | t=90.324 | position=(-11.38, 0.18, 8.96) | 1/3 | scene UI=Closed | modal=False
+STEP | Observe Culvert milestone 2 | 90.324
+STEP | Wait Culvert milestone 3 | 92.807
+MILESTONE | culvert-04 | 75 | progress=0.7679 | workers=2 | bridgeOpen=True | inspectionOpen=False
+ANIMATION | culvert-04 | worker=1 | Raking | phase=3.518 | grip=0.0000m | secondary=0.0109m
+ANIMATION | culvert-04 | worker=2 | Raking | phase=3.646 | grip=0.0000m | secondary=0.0149m
+PNG | Unity_Culvert_75 | 1920x1080 | t=92.826 | position=(-11.38, 0.18, 8.96) | 1/3 | scene UI=Closed | modal=False
+STEP | Observe Culvert milestone 3 | 92.826
+STEP | Culvert committed | 95.157
+STEP | Inspection paths open | 95.165
+PNG | Unity_Culvert_After | 1920x1080 | t=95.319 | position=(-11.38, 0.18, 8.96) | 2/3 | scene UI=Closed | modal=False
+STEP | Unity_Culvert_After | 95.319
+STEP | Aim culvert-04 | 95.707
+STEP | Scan culvert-04 | 96.021
+SCAN | culvert-04 | Scanned | 2.66m |  | animatorEvents=6
+STEP | Validate scan culvert-04 | 96.040
+HEALTHY | culvert-04 | 0s | Repair hidden
+PNG | Unity_Culvert_Healthy | 1920x1080 | t=96.056 | position=(-11.39, 0.20, 9.15) | 2/3 | scene UI=Healthy | modal=False
+STEP | Healthy proof culvert-04 | 96.056
+STEP | Close Healthy reading culvert-04 | 96.438
+STEP | Walk Around Culvert Boulder | 97.319
+STEP | Walk Culvert Branch | 98.358
+STEP | Walk North Junction | 99.406
+STEP | Walk Upland Bend | 100.773
+STEP | Walk Upland Ridge | 102.327
+STEP | Walk Lookout | 104.393
+STEP | Walk Inspection West | 104.421
+STEP | Walk Inspection East | 105.635
+STEP | Walk Coastal Turn | 106.712
+STEP | Walk Mangrove Work Clearing | 107.346
+STEP | Walk Coastal Path | 108.321
+STEP | Walk Tide Channel Approach | 108.899
+PNG | Unity_Mangrove_Before | 1920x1080 | t=108.914 | position=(18.88, 0.55, 13.61) | 2/3 | scene UI=Closed | modal=False
+STEP | Unity_Mangrove_Before | 108.914
+STEP | Aim mangrove-05 | 109.188
+STEP | Scan mangrove-05 | 109.508
+SCAN | mangrove-05 | Scanned | 2.60m |  | animatorEvents=7
+STEP | Validate scan mangrove-05 | 109.527
+STEP | Team available mangrove-05 | 109.550
+STEP | Confirm mangrove-05 | 109.872
+STEP | Check assigned mangrove-05 | 109.890
+STEP | Close result | 110.210
+STEP | Wait Mangrove milestone 1 | 137.096
+MILESTONE | mangrove-05 | 25 | progress=0.2657 | workers=2 | bridgeOpen=True | inspectionOpen=True
+ANIMATION | mangrove-05 | worker=1 | Picking Debris | phase=3.088 | grip=0.0000m | secondary=0.0000m
+ANIMATION | mangrove-05 | worker=2 | Picking Debris | phase=3.195 | grip=0.0000m | secondary=0.0000m
+PNG | Unity_Mangrove_25 | 1920x1080 | t=137.114 | position=(18.98, 0.53, 13.52) | 2/3 | scene UI=Closed | modal=False
+STEP | Observe Mangrove milestone 1 | 137.114
+STEP | Wait Mangrove milestone 2 | 144.594
+MILESTONE | mangrove-05 | 50 | progress=0.5155 | workers=2 | bridgeOpen=True | inspectionOpen=True
+ANIMATION | mangrove-05 | worker=1 | Picking Debris | phase=5.971 | grip=0.0000m | secondary=0.0000m
+ANIMATION | mangrove-05 | worker=2 | Picking Debris | phase=6.078 | grip=0.0000m | secondary=0.0000m
+PNG | Unity_Mangrove_50 | 1920x1080 | t=144.610 | position=(18.98, 0.53, 13.52) | 2/3 | scene UI=Closed | modal=False
+STEP | Observe Mangrove milestone 2 | 144.610
+STEP | Wait Mangrove milestone 3 | 152.096
+MILESTONE | mangrove-05 | 75 | progress=0.7660 | workers=2 | bridgeOpen=True | inspectionOpen=True
+ANIMATION | mangrove-05 | worker=1 | Picking Debris | phase=8.861 | grip=0.0000m | secondary=0.0000m
+ANIMATION | mangrove-05 | worker=2 | Picking Debris | phase=8.968 | grip=0.0000m | secondary=0.0000m
+PNG | Unity_Mangrove_75 | 1920x1080 | t=152.124 | position=(18.98, 0.53, 13.52) | 2/3 | scene UI=Closed | modal=False
+STEP | Observe Mangrove milestone 3 | 152.124
+STEP | Completion screen | 159.152
+STEP | All three committed | 159.171
+PLAYTHROUGH | t=159.178s | walk=27.327s | inspection=9.534s | wait=122.317s | timeScale=1.00 | actual input from Spawn
+STEP | Record end-to-end timing | 159.178
+PNG | Unity_Completion | 1920x1080 | t=159.338 | position=(18.98, 0.53, 13.52) | 3/3 | scene UI=Closed | modal=True
+STEP | Unity_Completion | 159.338
+STEP | Continue exploring | 160.059
+STEP | Explore retained restoration | 160.069
+PNG | Unity_Mangrove_After | 1920x1080 | t=160.084 | position=(18.98, 0.53, 13.52) | 3/3 | scene UI=Closed | modal=False
+STEP | Unity_Mangrove_After | 160.084
+STEP | Aim mangrove-05 | 160.403
+STEP | Scan mangrove-05 | 160.786
+SCAN | mangrove-05 | Scanned | 2.52m |  | animatorEvents=8
+STEP | Validate scan mangrove-05 | 160.792
+HEALTHY | mangrove-05 | 0s | Repair hidden
+PNG | Unity_Mangrove_Healthy | 1920x1080 | t=160.810 | position=(19.04, 0.51, 13.48) | 3/3 | scene UI=Healthy | modal=False
+STEP | Healthy proof mangrove-05 | 160.810
+STEP | Close Healthy reading mangrove-05 | 161.153
+STEP | Return after victory | 178.155
+JOB | bridge-03 | travel=6.318s | work=20.001s | return=5.852s | declared=20s
+JOB | culvert-04 | travel=15.475s | work=10.010s | return=13.992s | declared=10s
+JOB | mangrove-05 | travel=19.556s | work=30.009s | return=19.003s | declared=30s
+PROFILE_G | samples=100 | fps=56.28 | p95=23.060 | cpu=17.797 | gpu=16.530 | draws=871.0 | triangles=759412 | setpass=33.0
+Native gameplay clip capture requests: 67
+
+Regressions
+{"total": 83, "passed": 83, "failed": 0, "skipped": 0, "duration": 386.8134086, "prior_passed": 79, "added_passed": 4}
+Console
+No errors or warnings from read_console at final query
+Windows build
+{"result": "Succeeded", "errors": 0, "warnings": 0, "bytes": 197827064, "duration": 270.7457786, "exe": "C:\\Users\\Admin\\AppData\\Local\\Temp\\ReTropica\\Phase-6E-Windows-Development\\ReTropica_Phase_6E.exe", "smoke": {"managedStarted": true, "log": "C:\\gamedev\\ReTropica\\Library\\ReTropicaPhase6E\\standalone_smoke_extended.log", "graphicsDiagnostics": 1, "engineStarted": true, "errorLines": 0, "processAlive": true}}
+First Windows build attempt was rejected because Library is an internal directory; retried from the system temp directory.
+Added files
+ArtSource/Blender/Characters/Phase-6E/ReTropica_Characters_Rigged_6E.blend
+Assets/Animations/Characters.meta
+Assets/Animations/Characters/Phase-6E.meta
+Assets/Animations/Characters/Phase-6E/Children.meta
+Assets/Animations/Characters/Phase-6E/Children/Child_Idle.fbx
+Assets/Animations/Characters/Phase-6E/Children/Child_Idle.fbx.meta
+Assets/Animations/Characters/Phase-6E/Children/Child_Laugh.fbx
+Assets/Animations/Characters/Phase-6E/Children/Child_Laugh.fbx.meta
+Assets/Animations/Characters/Phase-6E/Children/Child_PlayfulJump.fbx
+Assets/Animations/Characters/Phase-6E/Children/Child_PlayfulJump.fbx.meta
+Assets/Animations/Characters/Phase-6E/Children/Child_Playing.fbx
+Assets/Animations/Characters/Phase-6E/Children/Child_Playing.fbx.meta
+Assets/Animations/Characters/Phase-6E/Children/Child_Run.fbx
+Assets/Animations/Characters/Phase-6E/Children/Child_Run.fbx.meta
+Assets/Animations/Characters/Phase-6E/Children/Child_Walk.fbx
+Assets/Animations/Characters/Phase-6E/Children/Child_Walk.fbx.meta
+Assets/Animations/Characters/Phase-6E/Children/Child_Wave.fbx
+Assets/Animations/Characters/Phase-6E/Children/Child_Wave.fbx.meta
+Assets/Animations/Characters/Phase-6E/Player.meta
+Assets/Animations/Characters/Phase-6E/Player/Player_HoldingScanner.fbx
+Assets/Animations/Characters/Phase-6E/Player/Player_HoldingScanner.fbx.meta
+Assets/Animations/Characters/Phase-6E/Player/Player_Idle.fbx
+Assets/Animations/Characters/Phase-6E/Player/Player_Idle.fbx.meta
+Assets/Animations/Characters/Phase-6E/Player/Player_LookAround.fbx
+Assets/Animations/Characters/Phase-6E/Player/Player_LookAround.fbx.meta
+Assets/Animations/Characters/Phase-6E/Player/Player_Scan.fbx
+Assets/Animations/Characters/Phase-6E/Player/Player_Scan.fbx.meta
+Assets/Animations/Characters/Phase-6E/Player/Player_Walk.fbx
+Assets/Animations/Characters/Phase-6E/Player/Player_Walk.fbx.meta
+Assets/Animations/Characters/Phase-6E/Runtime.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Child_Idle.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Child_Idle.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Child_Laugh.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Child_Laugh.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Child_PlayfulJump.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Child_PlayfulJump.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Child_Playing.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Child_Playing.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Child_Run.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Child_Run.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Child_Walk.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Child_Walk.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Child_Wave.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Child_Wave.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Player_HoldingScanner.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Player_HoldingScanner.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Player_Idle.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Player_Idle.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Player_LookAround.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Player_LookAround.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Player_Scan.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Player_Scan.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Player_Walk.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Player_Walk.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_Idle.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_Idle.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_LookAround.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_LookAround.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_SitDown.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_SitDown.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_SittingIdle.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_SittingIdle.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_StandUp.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_StandUp.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_Walk.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_Walk.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_Wave.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Villager_Wave.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_CarryTools.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_CarryTools.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_Celebration.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_Celebration.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_Hammering.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_Hammering.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_Idle.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_Idle.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_Lifting.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_Lifting.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_PickingDebris.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_PickingDebris.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_Raking.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_Raking.anim.meta
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_Walk.anim
+Assets/Animations/Characters/Phase-6E/Runtime/Worker_Walk.anim.meta
+Assets/Animations/Characters/Phase-6E/Villagers.meta
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_Idle.fbx
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_Idle.fbx.meta
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_LookAround.fbx
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_LookAround.fbx.meta
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_SitDown.fbx
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_SitDown.fbx.meta
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_SittingIdle.fbx
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_SittingIdle.fbx.meta
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_StandUp.fbx
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_StandUp.fbx.meta
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_Walk.fbx
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_Walk.fbx.meta
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_Wave.fbx
+Assets/Animations/Characters/Phase-6E/Villagers/Villager_Wave.fbx.meta
+Assets/Animations/Characters/Phase-6E/Workers.meta
+Assets/Animations/Characters/Phase-6E/Workers/Worker_CarryTools.fbx
+Assets/Animations/Characters/Phase-6E/Workers/Worker_CarryTools.fbx.meta
+Assets/Animations/Characters/Phase-6E/Workers/Worker_Celebration.fbx
+Assets/Animations/Characters/Phase-6E/Workers/Worker_Celebration.fbx.meta
+Assets/Animations/Characters/Phase-6E/Workers/Worker_Hammering.fbx
+Assets/Animations/Characters/Phase-6E/Workers/Worker_Hammering.fbx.meta
+Assets/Animations/Characters/Phase-6E/Workers/Worker_Idle.fbx
+Assets/Animations/Characters/Phase-6E/Workers/Worker_Idle.fbx.meta
+Assets/Animations/Characters/Phase-6E/Workers/Worker_Lifting.fbx
+Assets/Animations/Characters/Phase-6E/Workers/Worker_Lifting.fbx.meta
+Assets/Animations/Characters/Phase-6E/Workers/Worker_PickingDebris.fbx
+Assets/Animations/Characters/Phase-6E/Workers/Worker_PickingDebris.fbx.meta
+Assets/Animations/Characters/Phase-6E/Workers/Worker_Raking.fbx
+Assets/Animations/Characters/Phase-6E/Workers/Worker_Raking.fbx.meta
+Assets/Animations/Characters/Phase-6E/Workers/Worker_Walk.fbx
+Assets/Animations/Characters/Phase-6E/Workers/Worker_Walk.fbx.meta
+Assets/AnimatorControllers.meta
+Assets/AnimatorControllers/Characters.meta
+Assets/AnimatorControllers/Characters/Phase-6E.meta
+Assets/AnimatorControllers/Characters/Phase-6E/RT6E_Child.controller
+Assets/AnimatorControllers/Characters/Phase-6E/RT6E_Child.controller.meta
+Assets/AnimatorControllers/Characters/Phase-6E/RT6E_Player.controller
+Assets/AnimatorControllers/Characters/Phase-6E/RT6E_Player.controller.meta
+Assets/AnimatorControllers/Characters/Phase-6E/RT6E_Villager.controller
+Assets/AnimatorControllers/Characters/Phase-6E/RT6E_Villager.controller.meta
+Assets/AnimatorControllers/Characters/Phase-6E/RT6E_Worker.controller
+Assets/AnimatorControllers/Characters/Phase-6E/RT6E_Worker.controller.meta
+Assets/Models/Characters/Phase-6E.meta
+Assets/Models/Characters/Phase-6E/Children.meta
+Assets/Models/Characters/Phase-6E/Children/RT6E_Child01.fbx
+Assets/Models/Characters/Phase-6E/Children/RT6E_Child01.fbx.meta
+Assets/Models/Characters/Phase-6E/Children/RT6E_Child02.fbx
+Assets/Models/Characters/Phase-6E/Children/RT6E_Child02.fbx.meta
+Assets/Models/Characters/Phase-6E/FemaleVillagers.meta
+Assets/Models/Characters/Phase-6E/FemaleVillagers/RT6E_Villager01.fbx
+Assets/Models/Characters/Phase-6E/FemaleVillagers/RT6E_Villager01.fbx.meta
+Assets/Models/Characters/Phase-6E/FemaleVillagers/RT6E_Villager02.fbx
+Assets/Models/Characters/Phase-6E/FemaleVillagers/RT6E_Villager02.fbx.meta
+Assets/Models/Characters/Phase-6E/FemaleVillagers/RT6E_Villager03.fbx
+Assets/Models/Characters/Phase-6E/FemaleVillagers/RT6E_Villager03.fbx.meta
+Assets/Models/Characters/Phase-6E/FemaleVillagers/RT6E_Villager04.fbx
+Assets/Models/Characters/Phase-6E/FemaleVillagers/RT6E_Villager04.fbx.meta
+Assets/Models/Characters/Phase-6E/Player.meta
+Assets/Models/Characters/Phase-6E/Player/RT6E_Player.fbx
+Assets/Models/Characters/Phase-6E/Player/RT6E_Player.fbx.meta
+Assets/Models/Characters/Phase-6E/RestorationWorkers.meta
+Assets/Models/Characters/Phase-6E/RestorationWorkers/RT6E_Worker01.fbx
+Assets/Models/Characters/Phase-6E/RestorationWorkers/RT6E_Worker01.fbx.meta
+Assets/Models/Characters/Phase-6E/RestorationWorkers/RT6E_Worker02.fbx
+Assets/Models/Characters/Phase-6E/RestorationWorkers/RT6E_Worker02.fbx.meta
+Assets/Models/Characters/Phase-6E/RestorationWorkers/RT6E_Worker03.fbx
+Assets/Models/Characters/Phase-6E/RestorationWorkers/RT6E_Worker03.fbx.meta
+Assets/Models/Characters/Phase-6E/RestorationWorkers/RT6E_Worker04.fbx
+Assets/Models/Characters/Phase-6E/RestorationWorkers/RT6E_Worker04.fbx.meta
+Assets/Prefabs/Characters/Phase-6E.meta
+Assets/Prefabs/Characters/Phase-6E/Children.meta
+Assets/Prefabs/Characters/Phase-6E/Children/RT6E_Child01_Animated.prefab
+Assets/Prefabs/Characters/Phase-6E/Children/RT6E_Child01_Animated.prefab.meta
+Assets/Prefabs/Characters/Phase-6E/Children/RT6E_Child02_Animated.prefab
+Assets/Prefabs/Characters/Phase-6E/Children/RT6E_Child02_Animated.prefab.meta
+Assets/Prefabs/Characters/Phase-6E/FemaleVillagers.meta
+Assets/Prefabs/Characters/Phase-6E/FemaleVillagers/RT6E_Villager01_Animated.prefab
+Assets/Prefabs/Characters/Phase-6E/FemaleVillagers/RT6E_Villager01_Animated.prefab.meta
+Assets/Prefabs/Characters/Phase-6E/FemaleVillagers/RT6E_Villager02_Animated.prefab
+Assets/Prefabs/Characters/Phase-6E/FemaleVillagers/RT6E_Villager02_Animated.prefab.meta
+Assets/Prefabs/Characters/Phase-6E/FemaleVillagers/RT6E_Villager03_Animated.prefab
+Assets/Prefabs/Characters/Phase-6E/FemaleVillagers/RT6E_Villager03_Animated.prefab.meta
+Assets/Prefabs/Characters/Phase-6E/FemaleVillagers/RT6E_Villager04_Animated.prefab
+Assets/Prefabs/Characters/Phase-6E/FemaleVillagers/RT6E_Villager04_Animated.prefab.meta
+Assets/Prefabs/Characters/Phase-6E/Player.meta
+Assets/Prefabs/Characters/Phase-6E/Player/RT6E_Player_Animated.prefab
+Assets/Prefabs/Characters/Phase-6E/Player/RT6E_Player_Animated.prefab.meta
+Assets/Prefabs/Characters/Phase-6E/RestorationWorkers.meta
+Assets/Prefabs/Characters/Phase-6E/RestorationWorkers/RT6E_Worker01_Animated.prefab
+Assets/Prefabs/Characters/Phase-6E/RestorationWorkers/RT6E_Worker01_Animated.prefab.meta
+Assets/Prefabs/Characters/Phase-6E/RestorationWorkers/RT6E_Worker02_Animated.prefab
+Assets/Prefabs/Characters/Phase-6E/RestorationWorkers/RT6E_Worker02_Animated.prefab.meta
+Assets/Prefabs/Characters/Phase-6E/RestorationWorkers/RT6E_Worker03_Animated.prefab
+Assets/Prefabs/Characters/Phase-6E/RestorationWorkers/RT6E_Worker03_Animated.prefab.meta
+Assets/Prefabs/Characters/Phase-6E/RestorationWorkers/RT6E_Worker04_Animated.prefab
+Assets/Prefabs/Characters/Phase-6E/RestorationWorkers/RT6E_Worker04_Animated.prefab.meta
+Assets/Scenes/Validation/Character_Animation_Showcase.unity
+Assets/Scenes/Validation/Character_Animation_Showcase.unity.meta
+Assets/Scenes/Validation/Character_Restoration_Animation_Integration.unity
+Assets/Scenes/Validation/Character_Restoration_Animation_Integration.unity.meta
+Assets/Scripts/CharacterAnimation.meta
+Assets/Scripts/CharacterAnimation/AnimationShowcasePreview.cs
+Assets/Scripts/CharacterAnimation/AnimationShowcasePreview.cs.meta
+Assets/Scripts/CharacterAnimation/EquipmentAttachment.cs
+Assets/Scripts/CharacterAnimation/EquipmentAttachment.cs.meta
+Assets/Scripts/CharacterAnimation/PlayerAnimationBridge.cs
+Assets/Scripts/CharacterAnimation/PlayerAnimationBridge.cs.meta
+Assets/Scripts/CharacterAnimation/ReTropica.CharacterAnimation.asmdef
+Assets/Scripts/CharacterAnimation/ReTropica.CharacterAnimation.asmdef.meta
+Assets/Scripts/CharacterAnimation/WorkerAnimationBridge.cs
+Assets/Scripts/CharacterAnimation/WorkerAnimationBridge.cs.meta
+Assets/Tests/PlayMode/CharacterAnimation.meta
+Assets/Tests/PlayMode/CharacterAnimation/CharacterAnimationPlayModeTests.cs
+Assets/Tests/PlayMode/CharacterAnimation/CharacterAnimationPlayModeTests.cs.meta
+Assets/Tests/PlayMode/CharacterAnimation/ReTropica.CharacterAnimation.PlayModeTests.asmdef
+Assets/Tests/PlayMode/CharacterAnimation/ReTropica.CharacterAnimation.PlayModeTests.asmdef.meta

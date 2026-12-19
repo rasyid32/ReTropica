@@ -1,0 +1,252 @@
+ReTropica â€” Phase 5 | Unity 6000.3.29f1 | 26 November 2026
+Editor ReTropica@d58038ec2569f5b0, Windows DX11
+Unity Test Framework: 79/79 passed, 376.6736393 s. All 76 previous test identities match.
+Unity MCP job 63ff3afb70ec46b3bcfab078109c615e
+0 error dan 0 warning
+
+TEST CASES
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.ComparisonLensesKeepASimilarCharacterScaleInOpenFraming | 0.604994 s
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.DampingMatchesAtThirtySixtyAndOneTwentyHertz | 1.619550 s
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.FollowsEightKeyboardDirectionsAndPreservesCameraRelativeControl | 4.432488 s
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.InitialPoseSnapsToPhase2AAnchorWithTheBaselineLens | 0.490470 s
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.ReversalAndStopKeepRotationFixedAndSettleWithoutDrift | 3.017857 s
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.TracksAscentAndDescentWithVerticalDamping | 6.964625 s
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.AnUnreachableWorkPositionIsRejectedThenTheSameTargetCanBeRetried | 1.478967 s
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.AStalledAgentTimesOutAfterRepathAndAlternateInsteadOfSoftlocking | 7.508790 s
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.BothVillagersUseMainBridgeAndGoAroundTheCulvertBoulder | 6.045600 s
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.BothVillagersUseTheEastBoardwalkToReachMangrove | 5.268775 s
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.DisabledTargetAbortsTheTripAndBothVillagersReturnBeforeRetry | 2.058190 s
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.DuplicateAndBusyRequestsDoNotReplaceAnAssignment | 1.056665 s
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.HealthyScanLeavesTheTeamInItsDailyRoutine | 0.650897 s
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.InactiveAgentFailsSafelyAndRecoversWhenReenabled | 1.561826 s
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.PartialPathToAnIsolatedNavMeshIslandIsRejected | 0.677199 s
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.PlayerMovesAndScansWhileTheTeamIsTraveling | 1.309126 s
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.TwoVillagersReachDifferentBridgeWorkPositions | 2.413676 s
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.UnreachablePrimaryApproachUsesTheAuthoredAlternate | 2.215751 s
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.VillagersAlreadyLiveInTheVillageAndSurfaceExcludesWater | 1.744875 s
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.BlockedOutOfRangeAndNoTargetClearPreviousDiagnosis | 1.077869 s
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.BridgeGivesMediumDiagnosisAndTwentySecondsOfWork | 0.574409 s
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.CulvertGivesLightDiagnosisAndTenSecondsOfWork | 0.567956 s
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.FocusChangeDoesNotReplaceLastScanIdentity | 0.676584 s
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.HealthySitesGiveStableIdentityAndNoRestoration | 0.703740 s
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.HoldingScanEmitsOnceAndRescanReadsRuntimeWithoutMutatingTheProfile | 0.781707 s
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.MangroveGivesSevereDiagnosisAndThirtySecondsOfCleanup | 0.582931 s
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.MissingDataAndInactiveOrDestroyedTargetsNeverGiveADiagnosis | 0.838981 s
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.ExploresAllFiveApproachesAndReturnsThroughTheEastBoardwalk | 53.389451 s
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.FiveFutureTargetsHaveReachableSightLinesAndThreeClearWorkAreas | 0.496434 s
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.RiverCoastBridgeEdgesTreesAndBuildingsBlockTraversal | 11.453880 s
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.UsesTheApprovedPlayerAndFixedPerspectiveRig | 0.487220 s
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.AscendsRestsAndDescendsTheTwelveDegreeRamp | 4.982782 s
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.ContinuousMovementCannotCrossTheThinWallOrTreeTrunk | 3.316310 s
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.DiagonalAndCardinalShareTopSpeed | 1.494987 s
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.MovementTimestepDoesNotChangeSteadyVelocity | 2.354340 s
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.NarrowLaneRemainsTraversableAndGravityFindsGround | 2.093314 s
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.PrefabHasIndependentVisualAnchorsAndCollision | 0.479927 s
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.StartsImmediatelyReversesAndSettlesWithoutIdleDrift | 1.493234 s
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.UncapturedFramePacingDoesNotChangeSteadyVelocity | 3.027736 s
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.WasdAndArrowsMoveInAllFourCameraDirections | 3.182004 s
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.BlocksBothCrossingsAndTheStormCutAndRejectsAnEarlyDownstreamScanAndRequest | 2.509676 s
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.FailedBridgeLeavesRoutesClosedAndCanBeRetried | 12.012619 s
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.OneTeamOpensTheChainAndRestartsFromTheCompletionScreen | 29.491484 s
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DestroyedTargetAndSceneReloadDoNotCarryAWorkingReservationIntoTheNewScene | 8.084072 s
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DisabledTargetCancelsWorkAndCanBeRetriedAfterRecovery | 3.927846 s
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DuplicateReadyAndScanCannotStartAnotherTimerWhileExplorationContinues | 6.805944 s
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.InactiveWorkerCancelsWorkAndRejoinsTheTeamAfterBeingEnabled | 4.059141 s
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.InvalidWorkerPositionAndUnavailableWorksiteCancelTheirJobs | 6.733973 s
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.NoHomePathUsesTheVillageFallbackWithoutUndoingCompletion | 8.927695 s
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.OneTeamCompletesLightMediumAndSevereInOneSessionWithoutChangingTheSites | 32.997297 s
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.TimerPausesAndRemainsStableAcrossCaptureTimesteps | 6.805608 s
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.AuthoredApproachesScanAllFiveSitesAndPreserveTheApprovedRig | 0.925061 s
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.CulvertIsBlockedThenScansSuccessfullyAfterWalkingAroundTheBoulder | 4.032879 s
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.DrawsFocusBracketsShowsResultAndEndsTheMintPulse | 1.084053 s
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.FocusPrioritizesFacingResistsSmallChangesAndBreaksTiesByIdentifier | 0.910335 s
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.HoldingEOnlyScansOnceAndMovementContinuesThroughThePulse | 1.289580 s
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.MeasuresExactRadiusAndShowsAnOutOfRangeFocusWithoutScanningBeyondIt | 1.005966 s
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.NoTargetShowsFeedbackAndIgnoresObjectsWithoutAScanTarget | 0.542656 s
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.ObstructionFiltersOwnershipTriggersAndDefaultLayerThenFindsNearestBlocker | 0.703217 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.ArrowMovementContinuesWhileThePanelStaysOpen | 1.294099 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.ChangedFocusStillConfirmsTheExactDisplayedTarget | 0.714405 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.CloseButtonAndEscapeDismissThePanelThroughInputSystem | 0.787413 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.DisabledTargetIsRejectedAtConfirmationBeforeTheNextPoll | 0.655248 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.DisplaysAllDamageProfilesAndTheirAuthoredWorkDuration | 0.773800 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.EnterHeldAndRepeatedDoesNotResendOrCloseReceipt | 1.111744 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.FailedScansReplaceAnOpenDiagnosis | 0.990994 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.FreshScanTakesPrecedenceOverConfirmationQueuedInTheSameFrame | 0.809654 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.HealthyShowsConditionAndExpiresWithoutRepair | 1.384956 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.LineOfSightChangeIsCheckedAgainOnEnter | 0.977383 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.LongDiagnosisScrollsWithoutClippingTheShellOrActions | 0.659676 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.MouseDoubleClickDeliversOneRequestWithoutChangingTheEnvironment | 0.711170 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.MovingOutOfRangeDisablesRepairAndReturningRestoresAvailability | 1.092100 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.RepeatedFreshScanCannotBeAcceptedTwiceByTheValidationReceiver | 0.793574 s
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.RuntimeSeverityChangeRequiresARescan | 0.726188 s
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.BridgeFinishesOffCameraWhileThePlayerWalksAndScansAndKeepsCollisionAndReturnPath | 8.948078 s
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.DisabledWorkerRollsBackVisibleChangesAndTheSameTargetCanBeRepairedAgain | 16.142617 s
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession | 34.188455 s
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession | 7.743589 s
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry | 17.426199 s
+
+END-TO-END AUTOMATION AT 1Ã—
+STEP | Check spawn | 0.000
+PNG | Unity_01_Spawn_0of3 | 1920x1080 | t=0.333 | position=(2.00, 0.15, -21.00) | 0/3 | scene UI=Closed | modal=False
+STEP | Unity_01_Spawn_0of3 | 0.333
+STEP | Walk Village Square | 2.604
+STEP | Walk Nursery Junction | 3.943
+STEP | Walk Nursery View | 5.216
+STEP | Aim seedbed-01 | 5.492
+STEP | Scan seedbed-01 | 5.808
+SCAN | seedbed-01 | Scanned | 1.92m | 
+STEP | Validate scan seedbed-01 | 5.825
+STEP | Healthy does not add progress | 5.841
+STEP | Close nursery reading | 6.157
+STEP | Walk Nursery Junction | 7.353
+STEP | Walk Village Square | 8.707
+STEP | Walk Main Junction | 10.003
+STEP | Walk Main Bridge Turn | 11.292
+STEP | Walk Bridge South | 12.097
+PNG | Unity_02_Damaged_Bridge_Closed | 1920x1080 | t=12.111 | position=(-2.95, 0.19, -3.13) | 0/3 | scene UI=Closed | modal=False
+STEP | Unity_02_Damaged_Bridge_Closed | 12.111
+STEP | Aim bridge-03 | 12.442
+STEP | Scan bridge-03 | 12.759
+SCAN | bridge-03 | Scanned | 4.05m | 
+STEP | Validate scan bridge-03 | 12.774
+STEP | Team available bridge-03 | 12.792
+STEP | Confirm bridge-03 | 13.111
+STEP | Check assigned bridge-03 | 13.127
+STEP | Close result | 13.449
+STEP | Bridge work starts | 18.973
+STEP | Bridge closes while work active | 18.997
+PNG | Unity_03_Bridge_Work | 1920x1080 | t=19.149 | position=(-2.96, 0.22, -2.96) | 0/3 | scene UI=Closed | modal=False
+STEP | Unity_03_Bridge_Work | 19.149
+STEP | Walk Main Bridge Turn | 19.781
+STEP | Walk Main Junction | 21.024
+STEP | Walk South Link | 22.463
+STEP | Walk Bank Turn | 23.744
+STEP | Walk Riverbank View | 24.627
+STEP | Aim riverbank-02 | 24.893
+STEP | Scan riverbank-02 | 25.204
+SCAN | riverbank-02 | Scanned | 3.29m | 
+STEP | Validate scan riverbank-02 | 25.218
+STEP | Close riverbank reading | 25.526
+STEP | Walk Bank Turn | 26.329
+STEP | Walk South Link | 27.626
+STEP | Walk Main Junction | 29.079
+STEP | Walk Main Bridge Turn | 30.356
+STEP | Walk Bridge South | 31.159
+STEP | Bridge committed | 39.074
+STEP | Bridge open, coastal gates closed | 39.088
+PNG | Unity_04_Bridge_Open_1of3 | 1920x1080 | t=39.172 | position=(-2.95, 0.19, -3.12) | 1/3 | scene UI=Closed | modal=False
+STEP | Unity_04_Bridge_Open_1of3 | 39.172
+STEP | Walk Bridge Deck | 40.479
+STEP | Walk Bridge North | 41.693
+STEP | Walk North Junction | 43.024
+STEP | Walk Culvert Branch | 44.020
+STEP | Walk Culvert Behind Boulder | 44.703
+STEP | Aim culvert-04 | 44.976
+STEP | Scan culvert-04 | 45.296
+SCAN | culvert-04 | Blocked | 5.27m | Signal Obstruction Boulder
+STEP | Validate scan culvert-04 | 45.313
+PNG | Unity_05_Culvert_Blocked | 1920x1080 | t=45.330 | position=(-6.17, 0.67, 11.72) | 1/3 | scene UI=Notice | modal=False
+STEP | Unity_05_Culvert_Blocked | 45.330
+STEP | Close obstruction reading | 45.654
+STEP | Walk Culvert Branch | 46.268
+STEP | Walk Around Culvert Boulder | 47.283
+STEP | Walk Culvert Approach | 48.282
+STEP | Aim culvert-04 | 48.555
+STEP | Scan culvert-04 | 48.874
+SCAN | culvert-04 | Scanned | 2.89m | 
+STEP | Validate scan culvert-04 | 48.890
+PNG | Unity_06_Culvert_Alternate_Scan | 1920x1080 | t=48.906 | position=(-11.39, 0.17, 8.92) | 1/3 | scene UI=Damage | modal=False
+STEP | Unity_06_Culvert_Alternate_Scan | 48.906
+STEP | Team available culvert-04 | 48.923
+STEP | Confirm culvert-04 | 49.363
+STEP | Check assigned culvert-04 | 49.381
+STEP | Close result | 49.694
+STEP | Culvert work starts | 64.788
+STEP | Culvert committed | 74.791
+STEP | Inspection paths open | 74.796
+PNG | Unity_07_Culvert_Restored_2of3 | 1920x1080 | t=74.950 | position=(-11.39, 0.17, 8.92) | 2/3 | scene UI=Closed | modal=False
+STEP | Unity_07_Culvert_Restored_2of3 | 74.950
+STEP | Walk Around Culvert Boulder | 75.845
+STEP | Walk Culvert Branch | 76.776
+STEP | Walk North Junction | 77.821
+STEP | Walk Upland Bend | 79.194
+STEP | Walk Upland Ridge | 80.739
+STEP | Walk Lookout | 82.815
+STEP | Walk Inspection West | 82.831
+PNG | Unity_08_Inspection_Route_Open | 1920x1080 | t=82.848 | position=(9.76, 1.86, 20.13) | 2/3 | scene UI=Closed | modal=False
+STEP | Unity_08_Inspection_Route_Open | 82.848
+STEP | Walk Inspection East | 84.033
+STEP | Walk Coastal Turn | 85.113
+STEP | Walk Mangrove Work Clearing | 85.744
+STEP | Walk Coastal Path | 86.708
+STEP | Walk Tide Channel Approach | 87.281
+STEP | Aim mangrove-05 | 87.553
+STEP | Scan mangrove-05 | 87.860
+SCAN | mangrove-05 | Scanned | 2.60m | 
+STEP | Validate scan mangrove-05 | 87.874
+STEP | Team available mangrove-05 | 88.595
+STEP | Confirm mangrove-05 | 88.912
+STEP | Check assigned mangrove-05 | 88.927
+STEP | Close result | 89.241
+STEP | Mangrove work starts | 108.215
+STEP | Mangrove work half | 123.228
+PNG | Unity_09_Mangrove_Work | 1920x1080 | t=123.244 | position=(18.97, 0.53, 13.53) | 2/3 | scene UI=Closed | modal=False
+STEP | Unity_09_Mangrove_Work | 123.244
+STEP | Completion screen | 138.256
+STEP | All three committed | 138.270
+PLAYTHROUGH | t=138.359s | walk=42.409s | inspection=7.661s | wait=88.290s | timeScale=1.00 | actual input from Spawn
+STEP | Record end-to-end timing | 138.359
+PNG | Unity_12_Completion | 1920x1080 | t=138.381 | position=(18.97, 0.53, 13.53) | 3/3 | scene UI=Closed | modal=True
+STEP | Unity_12_Completion | 138.381
+STEP | Continue exploring | 139.144
+STEP | Explore retained restoration | 139.151
+PNG | Unity_10_Mangrove_Restored_3of3 | 1920x1080 | t=139.226 | position=(18.97, 0.53, 13.53) | 3/3 | scene UI=Closed | modal=False
+STEP | Unity_10_Mangrove_Restored_3of3 | 139.226
+STEP | Aim mangrove-05 | 139.535
+STEP | Scan mangrove-05 | 139.844
+SCAN | mangrove-05 | Scanned | 2.46m | 
+STEP | Validate scan mangrove-05 | 139.926
+PNG | Unity_11_Mangrove_Rescan | 1920x1080 | t=139.945 | position=(19.09, 0.51, 13.44) | 3/3 | scene UI=Healthy | modal=False
+STEP | Unity_11_Mangrove_Rescan | 139.945
+STEP | Return after victory | 157.183
+JOB | bridge-03 | travel=6.149s | work=20.101s | return=5.871s
+JOB | culvert-04 | travel=15.715s | work=10.003s | return=13.804s
+JOB | mangrove-05 | travel=19.592s | work=30.041s | return=18.927s
+Native gameplay clip capture requests: 63
+
+LAYOUT
+1280x720 | HUD (x:974.00, y:619.33, width:290.00, height:84.67) | scan (x:849.07, y:21.33, width:409.60, height:255.00) | banner bounds (x:21.33, y:638.00, width:320.00, height:60.67) | overlaps=False
+Unity_01_Spawn_0of3 | pixel fill ratio 0.0000, expected 0.0000
+Unity_04_Bridge_Open_1of3 | pixel fill ratio 0.3342, expected 0.3333
+Unity_07_Culvert_Restored_2of3 | pixel fill ratio 0.6658, expected 0.6667
+Unity_10_Mangrove_Restored_3of3 | pixel fill ratio 1.0000, expected 1.0000
+Completion Game View 1920x1080 | scanner disabled and focus cleared | source: focused progression Play Mode
+Final progression retest after modal focus adjustment: 3/3 in 44.7486246 s.
+
+BASELINE
+1170/1171 unchanged
+Assets/Scripts/Restoration/RestorationCoordinator.cs
+
+Files added in Assets with metadata:
+Assets/Scenes/Validation/Progression_Validation.unity
+Assets/Scenes/Validation/Progression_Validation.unity.meta
+Assets/Scripts/Progression.meta
+Assets/Scripts/Progression/AreaAccessGate.cs
+Assets/Scripts/Progression/AreaAccessGate.cs.meta
+Assets/Scripts/Progression/IslandCompletionView.cs
+Assets/Scripts/Progression/IslandCompletionView.cs.meta
+Assets/Scripts/Progression/IslandProgressView.cs
+Assets/Scripts/Progression/IslandProgressView.cs.meta
+Assets/Scripts/Progression/IslandProgression.cs
+Assets/Scripts/Progression/IslandProgression.cs.meta
+Assets/Scripts/Progression/ReTropica.Progression.asmdef
+Assets/Scripts/Progression/ReTropica.Progression.asmdef.meta
+Assets/Scripts/Progression/RestorationObjective.cs
+Assets/Scripts/Progression/RestorationObjective.cs.meta
+Assets/Scripts/Restoration/IRestorationObjectiveGate.cs
+Assets/Scripts/Restoration/IRestorationObjectiveGate.cs.meta
+Assets/Tests/PlayMode/Progression.meta
+Assets/Tests/PlayMode/Progression/ProgressionValidationPlayModeTests.cs
+Assets/Tests/PlayMode/Progression/ProgressionValidationPlayModeTests.cs.meta
+Assets/Tests/PlayMode/Progression/ReTropica.Progression.PlayModeTests.asmdef
+Assets/Tests/PlayMode/Progression/ReTropica.Progression.PlayModeTests.asmdef.meta

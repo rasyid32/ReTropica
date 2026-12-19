@@ -1,0 +1,10 @@
+{
+    "name": "ReTropica.Camera.PlayModeTests",
+    "rootNamespace": "ReTropica.Tests",
+    "references": [
+        "ReTropica.Camera",
+        "ReTropica.Player",
+        "Unity.InputSystem"
+    ],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

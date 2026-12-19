@@ -1,0 +1,34 @@
+{
+    "name": "ReTropicaScan",
+    "maps": [
+        {
+            "name": "Scanner",
+            "id": "67fb142b-dd1a-4c69-8be2-7c5d3abd9626",
+            "actions": [
+                {
+                    "name": "Scan",
+                    "type": "Button",
+                    "id": "e34a52a7-b7ae-4de1-a404-a3f3d94dc8ad",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "Press(behavior=0)",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "051fd065-b90b-4e79-8956-a24c12e77835",
+                    "path": "<Keyboard>/e",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Scan",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

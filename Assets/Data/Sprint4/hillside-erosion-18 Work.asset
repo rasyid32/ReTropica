@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 506acb285f6719f41b9f2fa62a70aba6, type: 3}
+  m_Name: hillside-erosion-18 Work
+  m_EditorClassIdentifier: ReTropica.Restoration::ReTropica.Restoration.WorkActivityProfile
+  activityName: Merawat tanah lereng
+  gesture: 0
+  cycleSeconds: 1.15
+  toolPrefab: {fileID: 4028915684087964874, guid: 02220eae3f9795f40abc04fc4fe92b0f, type: 3}

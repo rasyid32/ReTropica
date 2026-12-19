@@ -1,0 +1,12 @@
+{
+    "name": "ReTropica.Player.PlayModeTests",
+    "rootNamespace": "ReTropica.Tests",
+    "references": [
+        "ReTropica.Player",
+        "Unity.InputSystem"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "autoReferenced": false
+}

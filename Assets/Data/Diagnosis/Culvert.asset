@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c540aac677fe17b4387ef8dbb1462633, type: 3}
+  m_Name: Culvert
+  m_EditorClassIdentifier: ReTropica.Diagnosis::ReTropica.Diagnosis.DiagnosisProfile
+  environmentCategory: Saluran sungai
+  entries:
+  - severity: 0
+    assessment: Air mengalir bebas melalui saluran.
+    impact: Saluran membantu mengalirkan air dari jalur tepi sungai.
+    recommendation: Tidak diperlukan restorasi.
+  - severity: 1
+    assessment: Ranting dan endapan menghambat aliran air.
+    impact: Air lebih mudah menggenang di jalur tepi sungai.
+    recommendation: Warga membersihkan sumbatan saluran.

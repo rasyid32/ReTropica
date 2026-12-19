@@ -1,0 +1,16 @@
+{
+  "result": "Succeeded",
+  "errors": 0,
+  "warnings": 0,
+  "bytes": 197827064,
+  "duration": 270.7457786,
+  "exe": "C:\\Users\\Admin\\AppData\\Local\\Temp\\ReTropica\\Phase-6E-Windows-Development\\ReTropica_Phase_6E.exe",
+  "smoke": {
+    "managedStarted": true,
+    "log": "C:\\gamedev\\ReTropica\\Library\\ReTropicaPhase6E\\standalone_smoke_extended.log",
+    "graphicsDiagnostics": 1,
+    "engineStarted": true,
+    "errorLines": 0,
+    "processAlive": true
+  }
+}

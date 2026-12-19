@@ -1,0 +1,418 @@
+ReTropica — Phase 6A | 26 November 2026 | Blender 5.3.0 | Unity 6000.3.29f1
+Unity MCP Play Mode job 4ba89164e07e47a8a2f83aeb3cc64119
+75/79 lulus | 4 gagal | 0 skip | 313.57 s
+0 error dan 0 warning
+Nama dan file sumber seluruh tes lama dipertahankan.
+
+
+EARLIER PLAY MODE JOB 1 | f361ae8bb2a44e3cbe5de9e3ca842e9a
+73/79 lulus | 6 gagal | 0 skip
+ReTropica.Tests.PlayerMovementPlayModeTests.DiagonalAndCardinalShareTopSpeed | Expected: 3.5f +/- 0.0900000036f But was: 0.0f
+ReTropica.Tests.PlayerMovementPlayModeTests.MovementTimestepDoesNotChangeSteadyVelocity | Simulated timestep 1/30 s Expected: 3.5f +/- 0.0850000009f But was: 0.0f
+ReTropica.Tests.PlayerMovementPlayModeTests.NarrowLaneRemainsTraversableAndGravityFindsGround | Expected: greater than 2.5f But was: -2.60000014f
+ReTropica.Tests.PlayerMovementPlayModeTests.StartsImmediatelyReversesAndSettlesWithoutIdleDrift | Expected: greater than 0.00200000009f and less than 0.0350000001f But was: 0.0f
+ReTropica.Tests.PlayerMovementPlayModeTests.UncapturedFramePacingDoesNotChangeSteadyVelocity | Requested Editor frame cap 30 Hz Expected: 3.5f +/- 0.109999999f But was: 0.0f
+ReTropica.Tests.PlayerMovementPlayModeTests.WasdAndArrowsMoveInAllFourCameraDirections | W Expected: greater than 1.14999998f But was: 0.0f
+
+EARLIER PLAY MODE JOB 2 | b3f053da1a8245bc9aee12ea034c6a81
+42/79 lulus | 37 gagal | 0 skip
+ReTropica.Tests.ProgressionValidationPlayModeTests.OneTeamOpensTheChainAndRestartsFromTheCompletionScreen | Expected: Damage But was: Closed
+ReTropica.Tests.RestorationValidationPlayModeTests.DestroyedTargetAndSceneReloadDoNotCarryAWorkingReservationIntoTheNewScene | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.RestorationValidationPlayModeTests.DisabledTargetCancelsWorkAndCanBeRetriedAfterRecovery | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.RestorationValidationPlayModeTests.DuplicateReadyAndScanCannotStartAnotherTimerWhileExplorationContinues | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.RestorationValidationPlayModeTests.InactiveWorkerCancelsWorkAndRejoinsTheTeamAfterBeingEnabled | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.RestorationValidationPlayModeTests.InvalidWorkerPositionAndUnavailableWorksiteCancelTheirJobs | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.RestorationValidationPlayModeTests.NoHomePathUsesTheVillageFallbackWithoutUndoingCompletion | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.RestorationValidationPlayModeTests.OneTeamCompletesLightMediumAndSevereInOneSessionWithoutChangingTheSites | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.RestorationValidationPlayModeTests.TimerPausesAndRemainsStableAcrossCaptureTimesteps | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.ScanValidationPlayModeTests.AuthoredApproachesScanAllFiveSitesAndPreserveTheApprovedRig | No result was recorded for the E press. Expected: not <empty> But was: <empty>
+ReTropica.Tests.ScanValidationPlayModeTests.CulvertIsBlockedThenScansSuccessfullyAfterWalkingAroundTheBoulder | No result was recorded for the E press. Expected: not <empty> But was: <empty>
+ReTropica.Tests.ScanValidationPlayModeTests.DrawsFocusBracketsShowsResultAndEndsTheMintPulse | Expected: True But was: False
+ReTropica.Tests.ScanValidationPlayModeTests.FocusPrioritizesFacingResistsSmallChangesAndBreaksTiesByIdentifier | System.ArgumentOutOfRangeException : Index was out of range. Must be non-negative and less than the size of the collection. Parameter name: index
+ReTropica.Tests.ScanValidationPlayModeTests.HoldingEOnlyScansOnceAndMovementContinuesThroughThePulse | Expected: 1 But was: 0
+ReTropica.Tests.ScanValidationPlayModeTests.MeasuresExactRadiusAndShowsAnOutOfRangeFocusWithoutScanningBeyondIt | No result was recorded for the E press. Expected: not <empty> But was: <empty>
+ReTropica.Tests.ScanValidationPlayModeTests.NoTargetShowsFeedbackAndIgnoresObjectsWithoutAScanTarget | No result was recorded for the E press. Expected: not <empty> But was: <empty>
+ReTropica.Tests.ScanValidationPlayModeTests.ObstructionFiltersOwnershipTriggersAndDefaultLayerThenFindsNearestBlocker | No result was recorded for the E press. Expected: not <empty> But was: <empty>
+ReTropica.Tests.ScanUIValidationPlayModeTests.ArrowMovementContinuesWhileThePanelStaysOpen | Expected: greater than 0.600000024f But was: 0.0891572684f
+ReTropica.Tests.ScanUIValidationPlayModeTests.ChangedFocusStillConfirmsTheExactDisplayedTarget | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.ScanUIValidationPlayModeTests.CloseButtonAndEscapeDismissThePanelThroughInputSystem | Expected: Damage But was: Closed
+ReTropica.Tests.ScanUIValidationPlayModeTests.DisabledTargetIsRejectedAtConfirmationBeforeTheNextPoll | Expected: False But was: True
+ReTropica.Tests.ScanUIValidationPlayModeTests.DisplaysAllDamageProfilesAndTheirAuthoredWorkDuration | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.ScanUIValidationPlayModeTests.EnterHeldAndRepeatedDoesNotResendOrCloseReceipt | Expected: 1 But was: 0
+ReTropica.Tests.ScanUIValidationPlayModeTests.FailedScansReplaceAnOpenDiagnosis | Expected: Notice But was: Closed
+ReTropica.Tests.ScanUIValidationPlayModeTests.FreshScanTakesPrecedenceOverConfirmationQueuedInTheSameFrame | Expected: Damage But was: Closed
+ReTropica.Tests.ScanUIValidationPlayModeTests.HealthyShowsConditionAndExpiresWithoutRepair | Expected: Healthy But was: Closed
+ReTropica.Tests.ScanUIValidationPlayModeTests.LineOfSightChangeIsCheckedAgainOnEnter | Expected: False But was: True
+ReTropica.Tests.ScanUIValidationPlayModeTests.LongDiagnosisScrollsWithoutClippingTheShellOrActions | Expected: True But was: False
+ReTropica.Tests.ScanUIValidationPlayModeTests.MouseDoubleClickDeliversOneRequestWithoutChangingTheEnvironment | Expected: 1 But was: 0
+ReTropica.Tests.ScanUIValidationPlayModeTests.MovingOutOfRangeDisablesRepairAndReturningRestoresAvailability | Expected: False But was: True
+ReTropica.Tests.ScanUIValidationPlayModeTests.RepeatedFreshScanCannotBeAcceptedTwiceByTheValidationReceiver | Expected: Confirmed But was: Closed
+ReTropica.Tests.ScanUIValidationPlayModeTests.RuntimeSeverityChangeRequiresARescan | Expected: False But was: True
+ReTropica.Tests.EnvironmentalTransformationPlayModeTests.BridgeFinishesOffCameraWhileThePlayerWalksAndScansAndKeepsCollisionAndReturnPath | Expected: Confirmed But was: Closed
+ReTropica.Tests.EnvironmentalTransformationPlayModeTests.DisabledWorkerRollsBackVisibleChangesAndTheSameTargetCanBeRepairedAgain | Expected: Confirmed But was: Closed
+ReTropica.Tests.EnvironmentalTransformationPlayModeTests.OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.EnvironmentalTransformationPlayModeTests.ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession | Expected: Confirmed But was: Closed
+ReTropica.Tests.EnvironmentalTransformationPlayModeTests.UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry | Expected: Confirmed But was: Closed
+
+EARLIER PLAY MODE JOB 3 | 4885adde7d544b458467a77499bc5419
+71/79 lulus | 8 gagal | 0 skip
+ReTropica.Tests.ProgressionValidationPlayModeTests.FailedBridgeLeavesRoutesClosedAndCanBeRetried | Expected: Damage But was: Closed
+ReTropica.Tests.ProgressionValidationPlayModeTests.OneTeamOpensTheChainAndRestartsFromTheCompletionScreen | Expected: Healthy But was: Closed
+ReTropica.Tests.RestorationValidationPlayModeTests.DestroyedTargetAndSceneReloadDoNotCarryAWorkingReservationIntoTheNewScene | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.RestorationValidationPlayModeTests.DisabledTargetCancelsWorkAndCanBeRetriedAfterRecovery | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.RestorationValidationPlayModeTests.DuplicateReadyAndScanCannotStartAnotherTimerWhileExplorationContinues | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.EnvironmentalTransformationPlayModeTests.OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession | System.InvalidOperationException : Nullable object must have a value.
+ReTropica.Tests.EnvironmentalTransformationPlayModeTests.ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession | Expected: Confirmed But was: Closed
+ReTropica.Tests.EnvironmentalTransformationPlayModeTests.UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry | Expected: Confirmed But was: Closed
+
+TARGETED PLAY MODE JOB 0238fdb2cf8947e38ce02dfa663ea4ed
+4/4 lulus | 0 gagal | 0 skip
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.DisabledWorkerRollsBackVisibleChangesAndTheSameTargetCanBeRepairedAgain
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry
+
+PASSING COVERAGE ACROSS RUNS 79/79
+
+LATEST GAME VIEW FOCUS CHECK
+Editor focused=False | GameView focused=True | Play=False
+Entered InitTestScene20938b21-62f4-4a39-b1e7-ead488c94b3e | Editor=True | GameView=True
+Entered EnvironmentalTransformation_Validation | Editor=True | GameView=True
+
+DESKTOP FOCUS AND FULL-SUITE PROGRESS
+2026-11-26T09:46:16 | running | 1/79 | failures 0 | editor focus True
+2026-11-26T09:46:19 | running | 2/79 | failures 0 | editor focus True
+2026-11-26T09:46:23 | running | 4/79 | failures 0 | editor focus True
+2026-11-26T09:46:26 | running | 5/79 | failures 0 | editor focus True
+2026-11-26T09:46:33 | running | 7/79 | failures 0 | editor focus True
+2026-11-26T09:46:40 | running | 8/79 | failures 0 | editor focus True
+2026-11-26T09:46:46 | running | 9/79 | failures 0 | editor focus True
+2026-11-26T09:46:50 | running | 10/79 | failures 0 | editor focus True
+2026-11-26T09:46:53 | running | 13/79 | failures 0 | editor focus True
+2026-11-26T09:46:56 | running | 16/79 | failures 0 | editor focus True
+2026-11-26T09:47:00 | running | 17/79 | failures 0 | editor focus True
+2026-11-26T09:47:03 | running | 19/79 | failures 0 | editor focus True
+2026-11-26T09:47:06 | running | 24/79 | failures 0 | editor focus True
+2026-11-26T09:47:10 | running | 27/79 | failures 0 | editor focus True
+2026-11-26T09:48:02 | switched from explorer | AppActivate=True
+2026-11-26T09:48:03 | switched from ChatGPT | AppActivate=True
+2026-11-26T09:48:04 | running | 29/79 | failures 0 | editor focus False
+2026-11-26T09:48:18 | running | 31/79 | failures 0 | editor focus True
+2026-11-26T09:48:21 | running | 32/79 | failures 0 | editor focus True
+2026-11-26T09:48:24 | running | 33/79 | failures 0 | editor focus True
+2026-11-26T09:48:28 | running | 34/79 | failures 0 | editor focus True
+2026-11-26T09:48:31 | running | 37/79 | failures 0 | editor focus True
+2026-11-26T09:48:35 | running | 38/79 | failures 0 | editor focus True
+2026-11-26T09:48:38 | running | 39/79 | failures 0 | editor focus True
+2026-11-26T09:48:41 | running | 41/79 | failures 0 | editor focus True
+2026-11-26T09:48:55 | running | 42/79 | failures 0 | editor focus True
+2026-11-26T09:49:22 | running | 43/79 | failures 0 | editor focus True
+2026-11-26T09:49:32 | running | 44/79 | failures 0 | editor focus True
+2026-11-26T09:49:36 | running | 45/79 | failures 0 | editor focus True
+2026-11-26T09:49:42 | running | 46/79 | failures 0 | editor focus True
+2026-11-26T09:49:46 | running | 47/79 | failures 0 | editor focus True
+2026-11-26T09:49:52 | running | 48/79 | failures 0 | editor focus True
+2026-11-26T09:50:02 | running | 49/79 | failures 0 | editor focus True
+2026-11-26T09:50:36 | running | 50/79 | failures 0 | editor focus True
+2026-11-26T09:50:43 | running | 52/79 | failures 0 | editor focus True
+2026-11-26T09:50:50 | running | 55/79 | failures 0 | editor focus True
+2026-11-26T09:50:53 | running | 59/79 | failures 0 | editor focus True
+2026-11-26T09:50:56 | running | 64/79 | failures 0 | editor focus True
+2026-11-26T09:50:59 | running | 67/79 | failures 0 | editor focus True
+2026-11-26T09:51:03 | running | 71/79 | failures 0 | editor focus True
+2026-11-26T09:51:06 | running | 74/79 | failures 0 | editor focus True
+2026-11-26T09:51:16 | running | 75/79 | failures 0 | editor focus True
+2026-11-26T09:51:20 | switched from explorer | AppActivate=True
+2026-11-26T09:51:21 | switched from ChatGPT | AppActivate=True
+2026-11-26T09:51:26 | running | 76/79 | failures 1 | editor focus False
+2026-11-26T09:51:30 | failed | 79/79 | failures 4 | editor focus False
+
+NATIVE UNITY VALIDATION
+RE_6A_DEVICE | AMD Ryzen 5 5600H with Radeon Graphics  | AMD Radeon(TM) Graphics | Direct3D11 | PC_RPAsset | SRP batching True
+URP_POLICY | shadowDistance=50 | instancing enabled on 2 materials | no alpha clip
+STEP | Walk Entry | 0.474
+SHOT | Unity_01_Entry | 1920x1080 | player (-9.18, -0.12, -12.90) | camera (-15.39, 14.06, -22.83)
+INPUT_ROUTE | Entry | grounded=True | distance=0.00
+STEP | Game View Entry | 1.130
+STEP | Walk Kapur_Turn | 3.640
+SHOT | Unity_02_Kapur_Turn | 1920x1080 | player (-2.73, 0.02, -8.05) | camera (-8.94, 14.20, -17.99)
+INPUT_ROUTE | Kapur_Turn | grounded=True | distance=7.02
+STEP | Game View Kapur_Turn | 4.297
+STEP | Walk Banana_Bank | 6.464
+SHOT | Unity_03_Banana_Bank | 1920x1080 | player (0.31, 0.24, -2.26) | camera (-5.90, 14.42, -12.20)
+INPUT_ROUTE | Banana_Bank | grounded=True | distance=14.39
+STEP | Game View Banana_Bank | 7.114
+STEP | Walk Fern_Hollow | 9.947
+SHOT | Unity_04_Fern_Hollow | 1920x1080 | player (2.18, 0.62, 6.69) | camera (-4.03, 14.80, -3.25)
+INPUT_ROUTE | Fern_Hollow | grounded=True | distance=23.23
+STEP | Game View Fern_Hollow | 10.614
+STEP | Walk Palm_Opening | 13.189
+SHOT | Unity_05_Palm_Opening | 1920x1080 | player (7.06, 0.53, 13.45) | camera (0.85, 14.72, 3.50)
+INPUT_ROUTE | Palm_Opening | grounded=True | distance=31.49
+STEP | Game View Palm_Opening | 13.857
+COLLIDER | hero trunk hit=True | capsule r=0.74 h=2.75 | foliage decorations collider count=0 across 157
+SCAN_PROBE | trunk=Blocked RT_Tree_KapurHero | through fern=Scanned | radius=6
+STEP | Tree collider and decorative scan probes | 14.029
+COMPARE | TropicalBroadleaf | original height=5.552 | displayed height 5.550m | FOV 34
+STEP | Before after baseline | 14.115
+SHOT | Unity_06_Phase1D_Same_Camera | 1920x1080 | player (7.06, 0.53, 13.45) | camera (-5.03, 13.63, -10.78)
+STEP | Phase 1D still | 14.720
+COMPARE | RT_Tree_KapurHero | original height=8.193 | displayed height 5.550m | FOV 34
+STEP | Production replacement | 14.914
+SHOT | Unity_07_Phase6A_Same_Camera | 1920x1080 | player (7.06, 0.53, 13.45) | camera (-5.03, 13.63, -10.78)
+STEP | Phase 6A still | 15.526
+STEP | LOD near | 15.679
+LOD_NEAR | camera=13.8m | thresholds 0.28/0.039 | visible renderers RT_Tree_KapurHero_Canopy_LOD0,RT_Tree_KapurHero_Trunk_LOD0 | triangles 137046
+SHOT | Unity_08_AutoLOD_Near | 1920x1080 | player (7.06, 0.53, 13.45) | camera (-4.63, 12.83, -10.15)
+STEP | Observe near LOD | 16.346
+STEP | LOD far | 16.500
+LOD_FAR | camera=87.00m | bias=2 | visible renderers RT_Tree_KapurHero_Canopy_LOD1,RT_Tree_KapurHero_Trunk_LOD1 | triangles 40406
+SHOT | Unity_09_AutoLOD_Far | 1920x1080 | player (7.06, 0.53, 13.45) | camera (-31.09, 66.36, -52.48)
+STEP | Observe far LOD | 17.160
+STEP | Prepare stress 50 | 17.244
+STRESS | n=50 | 1920x1080 | samples=100 | frameMS=16.681 | p95MS=18.579 | cpuMainMS=16.627 | gpuMS=15.205 | draws=220.0 | tris=398946 | setPass=25.0 | fps=59.9
+SHOT | Unity_Stress_50 | 1920x1080 | player (7.06, 0.53, 13.45) | camera (-6.33, 14.48, -12.87)
+STEP | Sample stress 50 | 19.455
+STEP | Prepare stress 100 | 19.642
+STRESS | n=100 | 1920x1080 | samples=100 | frameMS=19.170 | p95MS=21.549 | cpuMainMS=19.124 | gpuMS=17.768 | draws=422.0 | tris=663770 | setPass=25.0 | fps=52.2
+SHOT | Unity_Stress_100 | 1920x1080 | player (7.06, 0.53, 13.45) | camera (-6.33, 14.48, -12.87)
+STEP | Sample stress 100 | 22.262
+STEP | Prepare stress 250 | 22.462
+STRESS | n=250 | 1920x1080 | samples=100 | frameMS=26.449 | p95MS=30.900 | cpuMainMS=26.474 | gpuMS=25.486 | draws=1001.0 | tris=1427020 | setPass=27.0 | fps=37.8
+SHOT | Unity_Stress_250 | 1920x1080 | player (7.06, 0.53, 13.45) | camera (-6.33, 14.48, -12.87)
+STEP | Sample stress 250 | 26.102
+WALK | 31.49m | lowest position -0.116 | clip requests 31
+
+REIMPORT
+Bank bush height from 1.417 to 1.453 m.
+Five pilot FBX GUIDs and mesh file IDs survived reimport. Their prefab GUIDs match.
+Bank bush changed FBX bytes. Its FBX .meta and prefab bytes match.
+
+BASELINE 1193/1193 exact SHA-256. Phase 1D source .blend matches.
+Assets added including .meta:
+Assets/Materials/Vegetation/Phase-6A.meta
+Assets/Materials/Vegetation/Phase-6A/RT_Veg_Foliage_URP.mat
+Assets/Materials/Vegetation/Phase-6A/RT_Veg_Foliage_URP.mat.meta
+Assets/Materials/Vegetation/Phase-6A/RT_Veg_Wood_URP.mat
+Assets/Materials/Vegetation/Phase-6A/RT_Veg_Wood_URP.mat.meta
+Assets/Materials/Vegetation/Phase-6A/Showcase_Ground.mat
+Assets/Materials/Vegetation/Phase-6A/Showcase_Ground.mat.meta
+Assets/Models/Vegetation/Phase-6A.meta
+Assets/Models/Vegetation/Phase-6A/RT_Banana_River.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Banana_River.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Banana_Young.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Banana_Young.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Bush_Bank.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Bush_Bank.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Bush_Lantern.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Bush_Lantern.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Bush_Shelf.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Bush_Shelf.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Fern_Fan.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Fern_Fan.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Fern_Sword.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Fern_Sword.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Fern_Young.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Fern_Young.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Flower_Ivory.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Flower_Ivory.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Flower_Marigold.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Flower_Marigold.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Flower_Terracotta.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Flower_Terracotta.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Grass_Edge.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Grass_Edge.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Grass_Light.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Grass_Light.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Grass_Trail.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Grass_Trail.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Grass_Wet.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Grass_Wet.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Palm_Leaning.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Palm_Leaning.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Palm_Littoral.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Palm_Littoral.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Palm_Village.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Palm_Village.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Tree_KapurHero.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Tree_KapurHero.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Tree_Payung.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Tree_Payung.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Tree_Terrace.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Tree_Terrace.fbx.meta
+Assets/Models/Vegetation/Phase-6A/RT_Tree_Windward.fbx
+Assets/Models/Vegetation/Phase-6A/RT_Tree_Windward.fbx.meta
+Assets/Models/Vegetation/Phase-6A/Showcase_Landform.asset
+Assets/Models/Vegetation/Phase-6A/Showcase_Landform.asset.meta
+Assets/Prefabs/Vegetation/Phase-6A.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Banana_River.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Banana_River.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Banana_Young.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Banana_Young.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Bush_Bank.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Bush_Bank.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Bush_Lantern.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Bush_Lantern.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Bush_Shelf.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Bush_Shelf.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Fern_Fan.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Fern_Fan.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Fern_Sword.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Fern_Sword.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Fern_Young.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Fern_Young.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Flower_Ivory.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Flower_Ivory.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Flower_Marigold.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Flower_Marigold.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Flower_Terracotta.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Flower_Terracotta.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Grass_Edge.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Grass_Edge.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Grass_Light.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Grass_Light.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Grass_Trail.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Grass_Trail.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Grass_Wet.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Grass_Wet.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Palm_Leaning.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Palm_Leaning.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Palm_Littoral.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Palm_Littoral.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Palm_Village.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Palm_Village.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Tree_KapurHero.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Tree_KapurHero.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Tree_Payung.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Tree_Payung.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Tree_Terrace.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Tree_Terrace.prefab.meta
+Assets/Prefabs/Vegetation/Phase-6A/RT_Tree_Windward.prefab
+Assets/Prefabs/Vegetation/Phase-6A/RT_Tree_Windward.prefab.meta
+Assets/Scenes/Validation/Vegetation_Showcase.unity
+Assets/Scenes/Validation/Vegetation_Showcase.unity.meta
+Assets/Textures/Vegetation/Phase-6A.meta
+Assets/Textures/Vegetation/Phase-6A/Showcase_Ground.png
+Assets/Textures/Vegetation/Phase-6A/Showcase_Ground.png.meta
+Assets/Textures/Vegetation/Phase-6A/Vegetation_Atlas.png
+Assets/Textures/Vegetation/Phase-6A/Vegetation_Atlas.png.meta
+
+BLENDER SOURCES, DOCUMENTATION AND ORIGINAL EVIDENCE
+ArtSource/Blender/Vegetation/Phase-6A/ReTropica_Vegetation_6A.blend
+ArtSource/Blender/Vegetation/Phase-6A/Vegetation_Atlas.png
+Docs/Art/Evidence/Phase-6A/Blender_01_KapurHero.png
+Docs/Art/Evidence/Phase-6A/Blender_02_CoconutPalm.png
+Docs/Art/Evidence/Phase-6A/Blender_03_Bush.png
+Docs/Art/Evidence/Phase-6A/Blender_04_Fern.png
+Docs/Art/Evidence/Phase-6A/Blender_05_Grass.png
+Docs/Art/Evidence/Phase-6A/Blender_06_Banana.png
+Docs/Art/Evidence/Phase-6A/Blender_07_Kapur_Front.png
+Docs/Art/Evidence/Phase-6A/Blender_08_Kapur_Side.png
+Docs/Art/Evidence/Phase-6A/Blender_09_Kapur_Top.png
+Docs/Art/Evidence/Phase-6A/Blender_10_Kapur_Wire.png
+Docs/Art/Evidence/Phase-6A/Blender_11_Palm_Wire.png
+Docs/Art/Evidence/Phase-6A/Blender_12_Fern_Wire.png
+Docs/Art/Evidence/Phase-6A/Unity_01_Entry.png
+Docs/Art/Evidence/Phase-6A/Unity_02_Kapur_Turn.png
+Docs/Art/Evidence/Phase-6A/Unity_03_Banana_Bank.png
+Docs/Art/Evidence/Phase-6A/Unity_04_Fern_Hollow.png
+Docs/Art/Evidence/Phase-6A/Unity_05_Palm_Opening.png
+Docs/Art/Evidence/Phase-6A/Unity_06_Phase1D_Same_Camera.png
+Docs/Art/Evidence/Phase-6A/Unity_07_Phase6A_Same_Camera.png
+Docs/Art/Evidence/Phase-6A/Unity_08_AutoLOD_Near.png
+Docs/Art/Evidence/Phase-6A/Unity_09_AutoLOD_Far.png
+Docs/Art/Evidence/Phase-6A/Unity_PlayMode_Targeted.xml
+Docs/Art/Evidence/Phase-6A/Unity_Stress_100.png
+Docs/Art/Evidence/Phase-6A/Unity_Stress_250.png
+Docs/Art/Evidence/Phase-6A/Unity_Stress_50.png
+Docs/Art/Evidence/Phase-6A/Unity_Validation_and_Stress.cs.txt
+Docs/Art/Evidence/Phase-6A/Unity_Vegetation_Exploration.gif
+Docs/Art/References/Phase-6A/ReTropica-Phase-6A-Visual-Board.png
+Docs/Art/References/Phase-6A/Referensi-Visual.md
+Docs/Art/References/Phase-6A/User-Reference-Original.png
+Docs/Art/Evidence/Phase-6A/Unity_Test_Profiling_and_Reimport.txt
+Docs/Art/Evidence/Phase-6A/Blender_Topology_UV_and_Unity_Prefabs.json
+Docs/Art/Evidence/Phase-6A/Unity_PlayMode_Regression.xml
+Docs/Art/ReTropica-Vegetation-Production.md
+Docs/Art/ReTropica-Laporan-Phase-6A.pdf
+
+TESTS
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.ComparisonLensesKeepASimilarCharacterScaleInOpenFraming
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.DampingMatchesAtThirtySixtyAndOneTwentyHertz
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.FollowsEightKeyboardDirectionsAndPreservesCameraRelativeControl
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.InitialPoseSnapsToPhase2AAnchorWithTheBaselineLens
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.ReversalAndStopKeepRotationFixedAndSettleWithoutDrift
+Passed | ReTropica.Tests.FixedAngleCameraPlayModeTests.TracksAscentAndDescentWithVerticalDamping
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.AnUnreachableWorkPositionIsRejectedThenTheSameTargetCanBeRetried
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.AStalledAgentTimesOutAfterRepathAndAlternateInsteadOfSoftlocking
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.BothVillagersUseMainBridgeAndGoAroundTheCulvertBoulder
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.BothVillagersUseTheEastBoardwalkToReachMangrove
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.DisabledTargetAbortsTheTripAndBothVillagersReturnBeforeRetry
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.DuplicateAndBusyRequestsDoNotReplaceAnAssignment
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.HealthyScanLeavesTheTeamInItsDailyRoutine
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.InactiveAgentFailsSafelyAndRecoversWhenReenabled
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.PartialPathToAnIsolatedNavMeshIslandIsRejected
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.PlayerMovesAndScansWhileTheTeamIsTraveling
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.TwoVillagersReachDifferentBridgeWorkPositions
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.UnreachablePrimaryApproachUsesTheAuthoredAlternate
+Passed | ReTropica.Tests.CommunityValidationPlayModeTests.VillagersAlreadyLiveInTheVillageAndSurfaceExcludesWater
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.BlockedOutOfRangeAndNoTargetClearPreviousDiagnosis
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.BridgeGivesMediumDiagnosisAndTwentySecondsOfWork
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.CulvertGivesLightDiagnosisAndTenSecondsOfWork
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.FocusChangeDoesNotReplaceLastScanIdentity
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.HealthySitesGiveStableIdentityAndNoRestoration
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.HoldingScanEmitsOnceAndRescanReadsRuntimeWithoutMutatingTheProfile
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.MangroveGivesSevereDiagnosisAndThirtySecondsOfCleanup
+Passed | ReTropica.Tests.DiagnosisValidationPlayModeTests.MissingDataAndInactiveOrDestroyedTargetsNeverGiveADiagnosis
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.ExploresAllFiveApproachesAndReturnsThroughTheEastBoardwalk
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.FiveFutureTargetsHaveReachableSightLinesAndThreeClearWorkAreas
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.RiverCoastBridgeEdgesTreesAndBuildingsBlockTraversal
+Passed | ReTropica.Tests.ExplorationValidationPlayModeTests.UsesTheApprovedPlayerAndFixedPerspectiveRig
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.AscendsRestsAndDescendsTheTwelveDegreeRamp
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.ContinuousMovementCannotCrossTheThinWallOrTreeTrunk
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.DiagonalAndCardinalShareTopSpeed
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.MovementTimestepDoesNotChangeSteadyVelocity
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.NarrowLaneRemainsTraversableAndGravityFindsGround
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.PrefabHasIndependentVisualAnchorsAndCollision
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.StartsImmediatelyReversesAndSettlesWithoutIdleDrift
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.UncapturedFramePacingDoesNotChangeSteadyVelocity
+Passed | ReTropica.Tests.PlayerMovementPlayModeTests.WasdAndArrowsMoveInAllFourCameraDirections
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.BlocksBothCrossingsAndTheStormCutAndRejectsAnEarlyDownstreamScanAndRequest
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.FailedBridgeLeavesRoutesClosedAndCanBeRetried
+Passed | ReTropica.Tests.ProgressionValidationPlayModeTests.OneTeamOpensTheChainAndRestartsFromTheCompletionScreen
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DestroyedTargetAndSceneReloadDoNotCarryAWorkingReservationIntoTheNewScene
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DisabledTargetCancelsWorkAndCanBeRetriedAfterRecovery
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.DuplicateReadyAndScanCannotStartAnotherTimerWhileExplorationContinues
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.InactiveWorkerCancelsWorkAndRejoinsTheTeamAfterBeingEnabled
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.InvalidWorkerPositionAndUnavailableWorksiteCancelTheirJobs
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.NoHomePathUsesTheVillageFallbackWithoutUndoingCompletion
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.OneTeamCompletesLightMediumAndSevereInOneSessionWithoutChangingTheSites
+Passed | ReTropica.Tests.RestorationValidationPlayModeTests.TimerPausesAndRemainsStableAcrossCaptureTimesteps
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.AuthoredApproachesScanAllFiveSitesAndPreserveTheApprovedRig
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.CulvertIsBlockedThenScansSuccessfullyAfterWalkingAroundTheBoulder
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.DrawsFocusBracketsShowsResultAndEndsTheMintPulse
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.FocusPrioritizesFacingResistsSmallChangesAndBreaksTiesByIdentifier
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.HoldingEOnlyScansOnceAndMovementContinuesThroughThePulse
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.MeasuresExactRadiusAndShowsAnOutOfRangeFocusWithoutScanningBeyondIt
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.NoTargetShowsFeedbackAndIgnoresObjectsWithoutAScanTarget
+Passed | ReTropica.Tests.ScanValidationPlayModeTests.ObstructionFiltersOwnershipTriggersAndDefaultLayerThenFindsNearestBlocker
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.ArrowMovementContinuesWhileThePanelStaysOpen
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.ChangedFocusStillConfirmsTheExactDisplayedTarget
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.CloseButtonAndEscapeDismissThePanelThroughInputSystem
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.DisabledTargetIsRejectedAtConfirmationBeforeTheNextPoll
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.DisplaysAllDamageProfilesAndTheirAuthoredWorkDuration
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.EnterHeldAndRepeatedDoesNotResendOrCloseReceipt
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.FailedScansReplaceAnOpenDiagnosis
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.FreshScanTakesPrecedenceOverConfirmationQueuedInTheSameFrame
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.HealthyShowsConditionAndExpiresWithoutRepair
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.LineOfSightChangeIsCheckedAgainOnEnter
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.LongDiagnosisScrollsWithoutClippingTheShellOrActions
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.MouseDoubleClickDeliversOneRequestWithoutChangingTheEnvironment
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.MovingOutOfRangeDisablesRepairAndReturningRestoresAvailability
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.RepeatedFreshScanCannotBeAcceptedTwiceByTheValidationReceiver
+Passed | ReTropica.Tests.ScanUIValidationPlayModeTests.RuntimeSeverityChangeRequiresARescan
+Passed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.BridgeFinishesOffCameraWhileThePlayerWalksAndScansAndKeepsCollisionAndReturnPath
+Failed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.DisabledWorkerRollsBackVisibleChangesAndTheSameTargetCanBeRepairedAgain | Expected: Confirmed But was: Closed
+Failed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession | System.InvalidOperationException : Nullable object must have a value.
+Failed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession | Expected: Confirmed But was: Closed
+Failed | ReTropica.Tests.EnvironmentalTransformationPlayModeTests.UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry | Expected: Confirmed But was: Closed

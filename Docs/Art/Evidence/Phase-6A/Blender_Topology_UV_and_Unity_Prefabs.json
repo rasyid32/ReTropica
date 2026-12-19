@@ -1,0 +1,2945 @@
+{
+  "unity": {
+    "RT_Banana_River": {
+      "guid": "1468dc88e2802a74d9f11260a814b3c5",
+      "prefab": "07c8f2235cd879a4cae8fec2f04dafe3",
+      "radius": "-",
+      "mesh": {
+        "RT_Banana_River_Foliage_LOD0": {
+          "id": "1576070124893814744",
+          "vertices": 831,
+          "tris": 936,
+          "dim": [
+            3.367,
+            4.149,
+            3.148
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Banana_River_Foliage_LOD1": {
+          "id": "4924094276782795996",
+          "vertices": 357,
+          "tris": 384,
+          "dim": [
+            3.361,
+            4.125,
+            3.108
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Banana_Young": {
+      "guid": "7c565198b52eb544783414b7f9126ac2",
+      "prefab": "d9e2e854f0a837a40b7648e952d940b2",
+      "radius": "-",
+      "mesh": {
+        "RT_Banana_Young_Foliage_LOD0": {
+          "id": "7090129360562085124",
+          "vertices": 723,
+          "tris": 816,
+          "dim": [
+            2.509,
+            3.473,
+            2.214
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Banana_Young_Foliage_LOD1": {
+          "id": "2044139437861910688",
+          "vertices": 310,
+          "tris": 336,
+          "dim": [
+            2.495,
+            3.452,
+            2.029
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Bush_Bank": {
+      "guid": "6e5c97c53abf9664fb593ea9f9101d10",
+      "prefab": "dd00fafe89ac6054989c9ee44c09687e",
+      "radius": "-",
+      "mesh": {
+        "RT_Bush_Bank_Foliage_LOD0": {
+          "id": "8847967651745706592",
+          "vertices": 1386,
+          "tris": 1530,
+          "dim": [
+            2.907,
+            1.453,
+            3.382
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Bush_Bank_Foliage_LOD1": {
+          "id": "6964292945848570212",
+          "vertices": 702,
+          "tris": 720,
+          "dim": [
+            2.933,
+            1.463,
+            3.382
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Bush_Lantern": {
+      "guid": "753c93cb55fa33747ad63e504bde0765",
+      "prefab": "56b6fd2c9cd0d8a48a0e38178f5e14a8",
+      "radius": "-",
+      "mesh": {
+        "RT_Bush_Lantern_Foliage_LOD0": {
+          "id": "-2472144285157195215",
+          "vertices": 1190,
+          "tris": 1318,
+          "dim": [
+            2.183,
+            1.894,
+            2.009
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Bush_Lantern_Foliage_LOD1": {
+          "id": "3365741427197474222",
+          "vertices": 634,
+          "tris": 656,
+          "dim": [
+            2.183,
+            1.892,
+            2.08
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Bush_Shelf": {
+      "guid": "dad62df084d0fa34fb3a1878118d1a03",
+      "prefab": "90123ece10ba3af44ab6d05b3a01f1b1",
+      "radius": "-",
+      "mesh": {
+        "RT_Bush_Shelf_Foliage_LOD0": {
+          "id": "4217020277646857428",
+          "vertices": 1106,
+          "tris": 1222,
+          "dim": [
+            3.05,
+            0.884,
+            3.667
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Bush_Shelf_Foliage_LOD1": {
+          "id": "386920503105300959",
+          "vertices": 568,
+          "tris": 584,
+          "dim": [
+            3.101,
+            1.017,
+            3.672
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Fern_Fan": {
+      "guid": "bfb7f60b67562a54799e52fb407bbd09",
+      "prefab": "a07017b8ba1fe28419bebe7793667aed",
+      "radius": "-",
+      "mesh": {
+        "RT_Fern_Fan_Foliage_LOD0": {
+          "id": "1697716899738265128",
+          "vertices": 994,
+          "tris": 1036,
+          "dim": [
+            2.127,
+            0.544,
+            2.041
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Fern_Fan_Foliage_LOD1": {
+          "id": "8407281332029842008",
+          "vertices": 700,
+          "tris": 700,
+          "dim": [
+            2.127,
+            0.546,
+            2.041
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Fern_Sword": {
+      "guid": "1d820e490a15dac48a07465c3c379a46",
+      "prefab": "230176c4a7d4add4d9baff32254b7bf2",
+      "radius": "-",
+      "mesh": {
+        "RT_Fern_Sword_Foliage_LOD0": {
+          "id": "2969122809734561500",
+          "vertices": 1136,
+          "tris": 1184,
+          "dim": [
+            2.543,
+            0.97,
+            2.588
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Fern_Sword_Foliage_LOD1": {
+          "id": "2619471410754172995",
+          "vertices": 800,
+          "tris": 800,
+          "dim": [
+            2.543,
+            0.971,
+            2.588
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Fern_Young": {
+      "guid": "bb762e9f90db7314c83106907f89652a",
+      "prefab": "0cdeaf218db76734498f977306d3b10a",
+      "radius": "-",
+      "mesh": {
+        "RT_Fern_Young_Foliage_LOD0": {
+          "id": "8113431865264430057",
+          "vertices": 852,
+          "tris": 888,
+          "dim": [
+            1.288,
+            0.675,
+            1.526
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Fern_Young_Foliage_LOD1": {
+          "id": "-2589691456055406243",
+          "vertices": 600,
+          "tris": 600,
+          "dim": [
+            1.288,
+            0.674,
+            1.526
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Flower_Ivory": {
+      "guid": "fcbc23023df40c54e9fb4489bff6badf",
+      "prefab": "e5ba9f2977411f84bab3b6c9cda32d9b",
+      "radius": "-",
+      "mesh": {
+        "RT_Flower_Ivory_Foliage_LOD0": {
+          "id": "3705129064504199182",
+          "vertices": 716,
+          "tris": 800,
+          "dim": [
+            0.559,
+            0.393,
+            0.579
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Flower_Marigold": {
+      "guid": "f380f12c911060c47b801f0ba2cdff1a",
+      "prefab": "fd6576cebb74bab439ada27ced0341aa",
+      "radius": "-",
+      "mesh": {
+        "RT_Flower_Marigold_Foliage_LOD0": {
+          "id": "6302779413765755240",
+          "vertices": 561,
+          "tris": 624,
+          "dim": [
+            0.559,
+            0.433,
+            0.472
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Flower_Terracotta": {
+      "guid": "94c61f206124aab4bb57160e6e7ea374",
+      "prefab": "f63f5fc0f2027bf489f6f496b1239c6c",
+      "radius": "-",
+      "mesh": {
+        "RT_Flower_Terracotta_Foliage_LOD0": {
+          "id": "-3349966805454378392",
+          "vertices": 537,
+          "tris": 600,
+          "dim": [
+            0.559,
+            0.491,
+            0.481
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Grass_Edge": {
+      "guid": "27eba5815e4e7154f81d02fc41d66fcc",
+      "prefab": "5267e41e2a3092749a9efcba909c4438",
+      "radius": "-",
+      "mesh": {
+        "RT_Grass_Edge_Foliage_LOD0": {
+          "id": "1466355504925459902",
+          "vertices": 132,
+          "tris": 144,
+          "dim": [
+            0.788,
+            0.59,
+            0.703
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Grass_Light": {
+      "guid": "27a1dc2960e6d894b80e13cb02e7c5dc",
+      "prefab": "7d546135004ffca44ae6ace77db335c7",
+      "radius": "-",
+      "mesh": {
+        "RT_Grass_Light_Foliage_LOD0": {
+          "id": "-598392422597150071",
+          "vertices": 99,
+          "tris": 108,
+          "dim": [
+            0.781,
+            0.49,
+            0.592
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Grass_Trail": {
+      "guid": "0dc757e8bc41d224d87a39be856c2f0a",
+      "prefab": "0f92af3031f548b49ad6a306af59f236",
+      "radius": "-",
+      "mesh": {
+        "RT_Grass_Trail_Foliage_LOD0": {
+          "id": "-5316905164800238075",
+          "vertices": 88,
+          "tris": 96,
+          "dim": [
+            0.643,
+            0.41,
+            0.635
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Grass_Wet": {
+      "guid": "2ef546c36b24caa46867ffd1a9a6c8a0",
+      "prefab": "877cf140bc0f78e41b5c3f25e0a2dbbe",
+      "radius": "-",
+      "mesh": {
+        "RT_Grass_Wet_Foliage_LOD0": {
+          "id": "2477192128842983283",
+          "vertices": 110,
+          "tris": 120,
+          "dim": [
+            0.721,
+            0.72,
+            0.543
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Palm_Leaning": {
+      "guid": "c3bd841e34a977c4a89c579f1bbfc6ba",
+      "prefab": "8f0f37f84319159468cbdc8a57eac2ce",
+      "radius": "0.29",
+      "mesh": {
+        "RT_Palm_Leaning_Canopy_LOD0": {
+          "id": "5260712225437694485",
+          "vertices": 2869,
+          "tris": 3128,
+          "dim": [
+            5.289,
+            3.242,
+            5.431
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Palm_Leaning_Canopy_LOD1": {
+          "id": "8320252808504925054",
+          "vertices": 1409,
+          "tris": 1524,
+          "dim": [
+            5.289,
+            2.826,
+            5.155
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Palm_Leaning_Trunk_LOD0": {
+          "id": "-3360971613212070487",
+          "vertices": 610,
+          "tris": 964,
+          "dim": [
+            3.64,
+            6.006,
+            1.524
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        },
+        "RT_Palm_Leaning_Trunk_LOD1": {
+          "id": "5283537234507359425",
+          "vertices": 234,
+          "tris": 312,
+          "dim": [
+            3.614,
+            5.98,
+            1.502
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Palm_Littoral": {
+      "guid": "26b03423097f8d64ab087d3705ea7803",
+      "prefab": "605d181387e76be46bb73176bda1d1ea",
+      "radius": "0.29",
+      "mesh": {
+        "RT_Palm_Littoral_Canopy_LOD0": {
+          "id": "931823596581038711",
+          "vertices": 2869,
+          "tris": 3128,
+          "dim": [
+            5.951,
+            3.237,
+            6.12
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Palm_Littoral_Canopy_LOD1": {
+          "id": "-1924429762895675036",
+          "vertices": 1409,
+          "tris": 1524,
+          "dim": [
+            5.951,
+            2.926,
+            6.12
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Palm_Littoral_Trunk_LOD0": {
+          "id": "-2545377879940068670",
+          "vertices": 610,
+          "tris": 964,
+          "dim": [
+            2.343,
+            6.707,
+            1.146
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        },
+        "RT_Palm_Littoral_Trunk_LOD1": {
+          "id": "849085084977969425",
+          "vertices": 234,
+          "tris": 312,
+          "dim": [
+            2.313,
+            6.697,
+            1.129
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Palm_Village": {
+      "guid": "e5990218a8074f2408ed0c08e3193369",
+      "prefab": "3be5953c1c3d41e41a84116794d9a899",
+      "radius": "0.29",
+      "mesh": {
+        "RT_Palm_Village_Canopy_LOD0": {
+          "id": "-5713683667435854368",
+          "vertices": 2869,
+          "tris": 3128,
+          "dim": [
+            5.318,
+            3.072,
+            5.989
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Palm_Village_Canopy_LOD1": {
+          "id": "-3426615239157837553",
+          "vertices": 1409,
+          "tris": 1524,
+          "dim": [
+            5.318,
+            2.801,
+            5.989
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Palm_Village_Trunk_LOD0": {
+          "id": "-716742315622064397",
+          "vertices": 610,
+          "tris": 964,
+          "dim": [
+            1.274,
+            7.981,
+            1.141
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        },
+        "RT_Palm_Village_Trunk_LOD1": {
+          "id": "-2107616151524664385",
+          "vertices": 234,
+          "tris": 312,
+          "dim": [
+            1.244,
+            7.979,
+            1.099
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Tree_KapurHero": {
+      "guid": "ed3b075e0fc211c4e84d90ab0175adf9",
+      "prefab": "909b9685359d0fb45ae662d4aaf80057",
+      "radius": "0.74",
+      "mesh": {
+        "RT_Tree_KapurHero_Canopy_LOD0": {
+          "id": "-7044626046889239675",
+          "vertices": 5733,
+          "tris": 6832,
+          "dim": [
+            10.02,
+            3.607,
+            7.45
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Tree_KapurHero_Canopy_LOD1": {
+          "id": "-2348210700926133972",
+          "vertices": 1967,
+          "tris": 2240,
+          "dim": [
+            9.702,
+            3.295,
+            7.231
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Tree_KapurHero_Trunk_LOD0": {
+          "id": "-3168863547538495314",
+          "vertices": 837,
+          "tris": 976,
+          "dim": [
+            7.137,
+            7.314,
+            5.492
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        },
+        "RT_Tree_KapurHero_Trunk_LOD1": {
+          "id": "-6376511129481130010",
+          "vertices": 437,
+          "tris": 488,
+          "dim": [
+            6.262,
+            7.298,
+            5.159
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Tree_Payung": {
+      "guid": "d990158038b5ef6458a373b3fcc4e738",
+      "prefab": "ab5774e54520cd845ba912526fd23591",
+      "radius": "0.48",
+      "mesh": {
+        "RT_Tree_Payung_Canopy_LOD0": {
+          "id": "7060423055342576408",
+          "vertices": 2850,
+          "tris": 3340,
+          "dim": [
+            7.509,
+            2.451,
+            5.877
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Tree_Payung_Canopy_LOD1": {
+          "id": "-6176167902682587135",
+          "vertices": 1405,
+          "tris": 1600,
+          "dim": [
+            7.481,
+            2.224,
+            5.831
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Tree_Payung_Trunk_LOD0": {
+          "id": "5035801843767213345",
+          "vertices": 701,
+          "tris": 792,
+          "dim": [
+            4.529,
+            5.229,
+            3.688
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        },
+        "RT_Tree_Payung_Trunk_LOD1": {
+          "id": "-4697006133177646361",
+          "vertices": 365,
+          "tris": 388,
+          "dim": [
+            4.554,
+            4.969,
+            3.538
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Tree_Terrace": {
+      "guid": "c959038bdf9bf02478dab5fa08ae13a3",
+      "prefab": "748f74924a10df04bb7fcbdd2996a033",
+      "radius": "0.48",
+      "mesh": {
+        "RT_Tree_Terrace_Canopy_LOD0": {
+          "id": "6028891835715077811",
+          "vertices": 2850,
+          "tris": 3340,
+          "dim": [
+            7.125,
+            4.258,
+            5.46
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Tree_Terrace_Canopy_LOD1": {
+          "id": "-1543394627383883962",
+          "vertices": 1405,
+          "tris": 1600,
+          "dim": [
+            6.899,
+            4.008,
+            5.493
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Tree_Terrace_Trunk_LOD0": {
+          "id": "5509747334568585252",
+          "vertices": 713,
+          "tris": 814,
+          "dim": [
+            5.127,
+            6.803,
+            3.751
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        },
+        "RT_Tree_Terrace_Trunk_LOD1": {
+          "id": "5609297086279545985",
+          "vertices": 374,
+          "tris": 404,
+          "dim": [
+            4.234,
+            6.804,
+            3.414
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        }
+      }
+    },
+    "RT_Tree_Windward": {
+      "guid": "bf5fdf4c975447d4685ebf4adef99ac9",
+      "prefab": "b49d090168ac6d14dbc01d0b913f7ad4",
+      "radius": "0.48",
+      "mesh": {
+        "RT_Tree_Windward_Canopy_LOD0": {
+          "id": "-8515857403638846982",
+          "vertices": 2280,
+          "tris": 2672,
+          "dim": [
+            6.834,
+            2.372,
+            5.67
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Tree_Windward_Canopy_LOD1": {
+          "id": "-7151760603920615229",
+          "vertices": 1124,
+          "tris": 1280,
+          "dim": [
+            6.744,
+            2.126,
+            5.629
+          ],
+          "mat": "RT_Veg_Foliage_URP",
+          "uv": true
+        },
+        "RT_Tree_Windward_Trunk_LOD0": {
+          "id": "8380838100715135319",
+          "vertices": 625,
+          "tris": 716,
+          "dim": [
+            5.322,
+            5.352,
+            4.136
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        },
+        "RT_Tree_Windward_Trunk_LOD1": {
+          "id": "-5254647653435471379",
+          "vertices": 339,
+          "tris": 368,
+          "dim": [
+            4.782,
+            4.827,
+            3.811
+          ],
+          "mat": "RT_Veg_Wood_URP",
+          "uv": true
+        }
+      }
+    }
+  },
+  "blender": {
+    "RT_Tree_KapurHero": {
+      "family": "Hero",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Tree_KapurHero_Trunk_LOD0",
+            "vertices": 522,
+            "tris": 976,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -3.4943,
+                -2.5372,
+                -0.2274
+              ],
+              [
+                3.6426,
+                2.9552,
+                7.087
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Tree_KapurHero_Canopy_LOD0",
+            "vertices": 5439,
+            "tris": 6832,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -4.8785,
+                -3.5259,
+                4.3591
+              ],
+              [
+                5.1418,
+                3.9242,
+                7.9657
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 3444,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Tree_KapurHero_Trunk_LOD1",
+            "vertices": 266,
+            "tris": 488,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -3.059,
+                -2.5389,
+                -0.2113
+              ],
+              [
+                3.2032,
+                2.6198,
+                7.0868
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Tree_KapurHero_Canopy_LOD1",
+            "vertices": 1729,
+            "tris": 2240,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -4.7726,
+                -3.4672,
+                4.4351
+              ],
+              [
+                4.9292,
+                3.7643,
+                7.7304
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 952,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Tree_Payung": {
+      "family": "Broadleaf",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Tree_Payung_Trunk_LOD0",
+            "vertices": 426,
+            "tris": 792,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -2.0849,
+                -1.7761,
+                -0.1425
+              ],
+              [
+                2.4439,
+                1.9115,
+                5.0862
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Tree_Payung_Canopy_LOD0",
+            "vertices": 2640,
+            "tris": 3340,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -3.6074,
+                -2.9822,
+                3.4445
+              ],
+              [
+                3.9014,
+                2.8949,
+                5.8953
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 1600,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Tree_Payung_Trunk_LOD1",
+            "vertices": 214,
+            "tris": 388,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -2.1035,
+                -1.78,
+                -0.1425
+              ],
+              [
+                2.4501,
+                1.7581,
+                4.8263
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Tree_Payung_Canopy_LOD1",
+            "vertices": 1235,
+            "tris": 1600,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -3.543,
+                -3.0165,
+                3.4488
+              ],
+              [
+                3.9384,
+                2.815,
+                5.6727
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 680,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Tree_Terrace": {
+      "family": "Broadleaf",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Tree_Terrace_Trunk_LOD0",
+            "vertices": 437,
+            "tris": 814,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -2.3612,
+                -1.6132,
+                -0.1324
+              ],
+              [
+                2.7655,
+                2.1379,
+                6.6704
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Tree_Terrace_Canopy_LOD0",
+            "vertices": 2640,
+            "tris": 3340,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -3.2815,
+                -2.5455,
+                3.2173
+              ],
+              [
+                3.8439,
+                2.9141,
+                7.475
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 1600,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Tree_Terrace_Trunk_LOD1",
+            "vertices": 222,
+            "tris": 404,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -1.9074,
+                -1.6158,
+                -0.1342
+              ],
+              [
+                2.3264,
+                1.7985,
+                6.6702
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Tree_Terrace_Canopy_LOD1",
+            "vertices": 1235,
+            "tris": 1600,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -3.2273,
+                -2.5661,
+                3.2213
+              ],
+              [
+                3.6718,
+                2.9274,
+                7.2288
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 680,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Tree_Windward": {
+      "family": "Broadleaf",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Tree_Windward_Trunk_LOD0",
+            "vertices": 384,
+            "tris": 716,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -1.2782,
+                -2.0795,
+                -0.1771
+              ],
+              [
+                4.0437,
+                2.0563,
+                5.1749
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Tree_Windward_Canopy_LOD0",
+            "vertices": 2112,
+            "tris": 2672,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.7199,
+                -2.9621,
+                3.0648
+              ],
+              [
+                5.1143,
+                2.7075,
+                5.4368
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 1280,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Tree_Windward_Trunk_LOD1",
+            "vertices": 202,
+            "tris": 368,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -1.1908,
+                -2.0873,
+                -0.1617
+              ],
+              [
+                3.5908,
+                1.7241,
+                4.6652
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Tree_Windward_Canopy_LOD1",
+            "vertices": 988,
+            "tris": 1280,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.6719,
+                -2.9731,
+                3.0648
+              ],
+              [
+                5.0721,
+                2.6564,
+                5.1907
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 544,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Palm_Littoral": {
+      "family": "Palm",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Palm_Littoral_Trunk_LOD0",
+            "vertices": 492,
+            "tris": 964,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -0.5927,
+                -0.7002,
+                -0.1035
+              ],
+              [
+                1.7503,
+                0.4457,
+                6.6038
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Palm_Littoral_Canopy_LOD0",
+            "vertices": 2571,
+            "tris": 3128,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.749,
+                -2.6335,
+                5.0166
+              ],
+              [
+                4.2022,
+                3.4867,
+                8.2532
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 1476,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Palm_Littoral_Trunk_LOD1",
+            "vertices": 164,
+            "tris": 312,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -0.5927,
+                -0.7002,
+                -0.0973
+              ],
+              [
+                1.7206,
+                0.4289,
+                6.5997
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Palm_Littoral_Canopy_LOD1",
+            "vertices": 1209,
+            "tris": 1524,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.749,
+                -2.6335,
+                5.0166
+              ],
+              [
+                4.2022,
+                3.4867,
+                7.9429
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 644,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Palm_Village": {
+      "family": "Palm",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Palm_Village_Trunk_LOD0",
+            "vertices": 492,
+            "tris": 964,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -0.5927,
+                -0.7002,
+                -0.0928
+              ],
+              [
+                0.6814,
+                0.4411,
+                7.8884
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Palm_Village_Canopy_LOD0",
+            "vertices": 2571,
+            "tris": 3128,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -2.1907,
+                -3.1632,
+                6.5219
+              ],
+              [
+                3.1271,
+                2.8259,
+                9.5942
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 1476,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Palm_Village_Trunk_LOD1",
+            "vertices": 164,
+            "tris": 312,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -0.5927,
+                -0.7002,
+                -0.0902
+              ],
+              [
+                0.6513,
+                0.3987,
+                7.8885
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Palm_Village_Canopy_LOD1",
+            "vertices": 1209,
+            "tris": 1524,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -2.1907,
+                -3.1632,
+                6.5219
+              ],
+              [
+                3.1271,
+                2.8259,
+                9.3233
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 644,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Palm_Leaning": {
+      "family": "Palm",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Palm_Leaning_Trunk_LOD0",
+            "vertices": 492,
+            "tris": 964,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -0.5927,
+                -0.7002,
+                -0.1174
+              ],
+              [
+                3.0468,
+                0.824,
+                5.8888
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Palm_Leaning_Canopy_LOD0",
+            "vertices": 2571,
+            "tris": 3128,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -0.046,
+                -2.0278,
+                4.1954
+              ],
+              [
+                5.2428,
+                3.4029,
+                7.4375
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 1476,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Palm_Leaning_Trunk_LOD1",
+            "vertices": 164,
+            "tris": 312,
+            "materials": [
+              "RT_Veg_Wood"
+            ],
+            "bounds": [
+              [
+                -0.5927,
+                -0.7002,
+                -0.1124
+              ],
+              [
+                3.0208,
+                0.8019,
+                5.8679
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 0,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "name": "RT_Palm_Leaning_Canopy_LOD1",
+            "vertices": 1209,
+            "tris": 1524,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -0.046,
+                -1.7521,
+                4.5555
+              ],
+              [
+                5.2428,
+                3.4029,
+                7.3812
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 644,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Bush_Bank": {
+      "family": "Bush",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Bush_Bank_Foliage_LOD0",
+            "vertices": 1269,
+            "tris": 1530,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.4672,
+                -1.7294,
+                -0.0281
+              ],
+              [
+                1.4398,
+                1.6521,
+                1.4254
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 810,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Bush_Bank_Foliage_LOD1",
+            "vertices": 603,
+            "tris": 720,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.4672,
+                -1.7294,
+                -0.0281
+              ],
+              [
+                1.4662,
+                1.6521,
+                1.4345
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 360,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Bush_Lantern": {
+      "family": "Bush",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Bush_Lantern_Foliage_LOD0",
+            "vertices": 1099,
+            "tris": 1318,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.0075,
+                -0.9936,
+                -0.0172
+              ],
+              [
+                1.1758,
+                1.0157,
+                1.8768
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 710,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Bush_Lantern_Foliage_LOD1",
+            "vertices": 557,
+            "tris": 656,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.0075,
+                -1.0291,
+                -0.015
+              ],
+              [
+                1.1758,
+                1.0509,
+                1.8768
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 344,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Bush_Shelf": {
+      "family": "Bush",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Bush_Shelf_Foliage_LOD0",
+            "vertices": 1015,
+            "tris": 1222,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.5477,
+                -1.5916,
+                -0.0354
+              ],
+              [
+                1.5024,
+                2.0753,
+                0.849
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 650,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Bush_Shelf_Foliage_LOD1",
+            "vertices": 491,
+            "tris": 584,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.5983,
+                -1.5972,
+                -0.0354
+              ],
+              [
+                1.5024,
+                2.0753,
+                0.9811
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 296,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Fern_Sword": {
+      "family": "Fern",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Fern_Sword_Foliage_LOD0",
+            "vertices": 1024,
+            "tris": 1184,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.4468,
+                -1.2322,
+                0.0043
+              ],
+              [
+                1.0966,
+                1.3561,
+                0.9741
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 624,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Fern_Sword_Foliage_LOD1",
+            "vertices": 704,
+            "tris": 800,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.4468,
+                -1.2322,
+                0.0037
+              ],
+              [
+                1.0966,
+                1.3561,
+                0.975
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 432,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Fern_Fan": {
+      "family": "Fern",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Fern_Fan_Foliage_LOD0",
+            "vertices": 896,
+            "tris": 1036,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.3855,
+                -0.7999,
+                0.0041
+              ],
+              [
+                0.7416,
+                1.2409,
+                0.5484
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 546,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Fern_Fan_Foliage_LOD1",
+            "vertices": 616,
+            "tris": 700,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.3855,
+                -0.7999,
+                0.0035
+              ],
+              [
+                0.7416,
+                1.2409,
+                0.5492
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 378,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Fern_Young": {
+      "family": "Fern",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Fern_Young_Foliage_LOD0",
+            "vertices": 768,
+            "tris": 888,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -0.6528,
+                -0.8561,
+                0.0118
+              ],
+              [
+                0.6351,
+                0.6695,
+                0.6872
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 468,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Fern_Young_Foliage_LOD1",
+            "vertices": 528,
+            "tris": 600,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -0.6528,
+                -0.8561,
+                0.0111
+              ],
+              [
+                0.6351,
+                0.6695,
+                0.685
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 324,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Grass_Edge": {
+      "family": "Grass",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Grass_Edge_Foliage_LOD0",
+            "vertices": 132,
+            "tris": 144,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -0.41,
+                -0.3378,
+                0.012
+              ],
+              [
+                0.3781,
+                0.3649,
+                0.602
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 96,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Grass_Light": {
+      "family": "Grass",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Grass_Light_Foliage_LOD0",
+            "vertices": 99,
+            "tris": 108,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -0.3627,
+                -0.3102,
+                0.012
+              ],
+              [
+                0.4186,
+                0.2815,
+                0.502
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 72,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Grass_Wet": {
+      "family": "Grass",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Grass_Wet_Foliage_LOD0",
+            "vertices": 110,
+            "tris": 120,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -0.3108,
+                -0.2699,
+                0.012
+              ],
+              [
+                0.41,
+                0.2733,
+                0.732
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 80,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Grass_Trail": {
+      "family": "Grass",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Grass_Trail_Foliage_LOD0",
+            "vertices": 88,
+            "tris": 96,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -0.3657,
+                -0.3332,
+                0.012
+              ],
+              [
+                0.2776,
+                0.3016,
+                0.4223
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 64,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Banana_River": {
+      "family": "Banana",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Banana_River_Foliage_LOD0",
+            "vertices": 603,
+            "tris": 936,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.5025,
+                -1.1984,
+                -0.0478
+              ],
+              [
+                1.864,
+                1.9497,
+                4.1013
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 196,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Banana_River_Foliage_LOD1",
+            "vertices": 242,
+            "tris": 384,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.5,
+                -1.193,
+                -0.0478
+              ],
+              [
+                1.861,
+                1.9147,
+                4.0774
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 60,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Banana_Young": {
+      "family": "Banana",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Banana_Young_Foliage_LOD0",
+            "vertices": 524,
+            "tris": 816,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.3569,
+                -0.8912,
+                -0.0504
+              ],
+              [
+                1.1524,
+                1.3233,
+                3.423
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 168,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "1": [
+          {
+            "name": "RT_Banana_Young_Foliage_LOD1",
+            "vertices": 210,
+            "tris": 336,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -1.3481,
+                -0.7142,
+                -0.0504
+              ],
+              [
+                1.1466,
+                1.3144,
+                3.4019
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 50,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Flower_Marigold": {
+      "family": "Flower",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Flower_Marigold_Foliage_LOD0",
+            "vertices": 426,
+            "tris": 624,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -0.2799,
+                -0.3163,
+                -0.0047
+              ],
+              [
+                0.2792,
+                0.1562,
+                0.4286
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 156,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Flower_Ivory": {
+      "family": "Flower",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Flower_Ivory_Foliage_LOD0",
+            "vertices": 536,
+            "tris": 800,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -0.2799,
+                -0.3163,
+                -0.0045
+              ],
+              [
+                0.2792,
+                0.2627,
+                0.3886
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 184,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "RT_Flower_Terracotta": {
+      "family": "Flower",
+      "lod": {
+        "0": [
+          {
+            "name": "RT_Flower_Terracotta_Foliage_LOD0",
+            "vertices": 402,
+            "tris": 600,
+            "materials": [
+              "RT_Veg_Foliage"
+            ],
+            "bounds": [
+              [
+                -0.2799,
+                -0.3163,
+                -0.0026
+              ],
+              [
+                0.2792,
+                0.1646,
+                0.4886
+              ]
+            ],
+            "degenerate": 0,
+            "uv": true,
+            "open_boundary": 138,
+            "overused_edge": 0,
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

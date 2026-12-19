@@ -1,0 +1,26 @@
+ReTropica | Phase 2A | Unity Play Mode
+Ringkasan dan output tes dari XML Unity Test Framework.
+Job Unity MCP 9eecef9c5c62406dbe33e33ddf34bbd4
+9/9 lulus · 0 gagal · 0 skip · 23.799 s
+
+AscendsRestsAndDescendsTheTwelveDegreeRamp — Passed
+  Ramp height 0.423 m, landing 1.017 m, idle drift 0.0000 m
+ContinuousMovementCannotCrossTheThinWallOrTreeTrunk — Passed
+  Blocked at local Z = -1.335 m (wall), 2.645 m (tree)
+DiagonalAndCardinalShareTopSpeed — Passed
+  Steady speed: cardinal 3.500 m/s, diagonal 3.500 m/s
+MovementTimestepDoesNotChangeSteadyVelocity — Passed
+  Simulated 30 Hz movement timestep: 3.500 m/s
+  Simulated 60 Hz movement timestep: 3.500 m/s
+  Simulated 120 Hz movement timestep: 3.500 m/s
+NarrowLaneRemainsTraversableAndGravityFindsGround — Passed
+  Narrow lane local X/Z = 3.750/2.773 m, landing height 0.035 m
+PrefabHasIndependentVisualAnchorsAndCollision — Passed
+StartsImmediatelyReversesAndSettlesWithoutIdleDrift — Passed
+  First frame 0.0067 m, reversal turn 12.0°, release distance 0.163 m
+UncapturedFramePacingDoesNotChangeSteadyVelocity — Passed
+  Requested 30 fps, observed 30.1 fps, speed 3.500 m/s
+  Requested 60 fps, observed 59.0 fps, speed 3.500 m/s
+  Requested 120 fps, observed 79.6 fps, speed 3.500 m/s
+WasdAndArrowsMoveInAllFourCameraDirections — Passed
+  8 key directions, minimum camera alignment dot = 1.0000

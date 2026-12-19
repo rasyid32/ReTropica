@@ -1,0 +1,274 @@
+if(!EditorApplication.isPlaying||UnityEngine.SceneManagement.SceneManager.GetActiveScene().name!="Village_Showcase")
+ throw new Exception("Play the saved Village Showcase first.");
+var gameView=EditorWindow.GetWindow(typeof(EditorWindow).Assembly.GetType("UnityEditor.GameView"));
+gameView.Show();gameView.Focus();
+var folder=System.IO.Path.GetFullPath("Library/ReTropicaPhase6B/native_release");
+if(System.IO.Directory.Exists(folder))throw new Exception("Output directory already exists.");
+System.IO.Directory.CreateDirectory(System.IO.Path.Combine(folder,"frames"));
+var log=new System.Text.StringBuilder();
+var fmt=System.Globalization.CultureInfo.InvariantCulture;
+var route=GameObject.Find("Village Viewpoints").transform;
+var forest=GameObject.Find("Village Vegetation");
+var buildings=GameObject.Find("Village Architecture");
+var props=GameObject.Find("Village Props");
+var player=UnityEngine.Object.FindFirstObjectByType<ReTropica.Player.PlayerMovement>();
+var capsule=player.GetComponent<CharacterController>();
+var scanner=player.GetComponent<ReTropica.Scanning.ScanController>();
+var cam=Camera.main;
+var follow=cam.GetComponent<ReTropica.Cameras.FixedAngleCameraFollow>();
+var pad=UnityEngine.InputSystem.InputSystem.AddDevice<UnityEngine.InputSystem.Gamepad>("Village QA pad");
+var previousBackground=Application.runInBackground;var previousSync=QualitySettings.vSyncCount;var previousRate=Application.targetFrameRate;
+Application.runInBackground=true;QualitySettings.vSyncCount=0;Application.targetFrameRate=-1;
+var pipeline=UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline;
+var shadow=pipeline.GetType().GetProperty("shadowDistance");
+log.AppendLine("DEVICE | "+SystemInfo.processorType+" | "+SystemInfo.graphicsDeviceName+" | "+SystemInfo.graphicsDeviceType+" | shadow="+shadow.GetValue(pipeline,null)+" | SRP Batcher="+UnityEngine.Rendering.GraphicsSettings.useScriptableRenderPipelineBatching);
+log.AppendLine("SCENE | architecture="+buildings.transform.childCount+" | props="+props.transform.childCount+" | vegetation="+forest.transform.childCount+" | FOV="+cam.fieldOfView);
+var stages=new List<Tuple<string,Func<bool>>>();
+Action<string,Func<bool>> add=(name,action)=>stages.Add(Tuple.Create(name,action));
+var next=Time.unscaledTime+.58f;
+var step=0;var clip=0;var walk=0f;var last=player.transform.position;var framesAt=0f;var lastFrame=-1;
+var start=Time.unscaledTime;
+var hint=cam.transform.rotation;
+var anchor=route.GetChild(2).position;
+GameObject isolated=null,stress=null,scanProbe=null;
+Action<Vector2> input=stick=>{
+ var state=new UnityEngine.InputSystem.LowLevel.GamepadState();state.leftStick=stick;
+ UnityEngine.InputSystem.InputSystem.QueueStateEvent(pad,state);
+};
+Action<Vector3> reset=at=>{
+ input(Vector2.zero);
+ player.enabled=false;capsule.enabled=false;player.transform.position=at;capsule.enabled=true;
+ player.enabled=true;Physics.SyncTransforms();follow.SnapToTarget();
+};
+Action<string> shot=name=>{
+ if(Screen.width!=1920||Screen.height!=1080)throw new Exception("Game View must be 1920x1080. Got "+Screen.width+"x"+Screen.height);
+ ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(folder,name+".png"));
+ log.AppendLine("SHOT | "+name+" | 1920x1080 | player="+player.transform.position.ToString("F3")+" | camera="+cam.transform.position.ToString("F3"));
+};
+Func<Vector3,Vector2> steer=destination=>{
+ var delta=destination-player.transform.position;
+ var right=Vector3.ProjectOnPlane(cam.transform.right,Vector3.up).normalized;
+ var forward=Vector3.ProjectOnPlane(cam.transform.forward,Vector3.up).normalized;
+ return new Vector2(Vector3.Dot(delta,right),Vector3.Dot(delta,forward));
+};
+for(int i=0;i<route.childCount;i++){
+ var marker=route.GetChild(i);
+ var destination=marker.position;
+ var number=i+1;
+ add("Walk "+marker.name,()=>{
+  var dir=steer(destination);
+  if(dir.magnitude<.25f){input(Vector2.zero);return true;}
+  if(Time.unscaledTime-next>14f)throw new Exception("Cannot reach "+marker.name+" at "+player.transform.position+" aimed "+destination);
+  input(Vector2.ClampMagnitude(dir/.8f,1));
+  walk+=Vector3.Distance(last,player.transform.position);last=player.transform.position;
+  if(Time.unscaledTime>=framesAt) {
+   ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(folder,"frames","Walk_"+(clip++).ToString("D4")+".png"));
+   framesAt=Time.unscaledTime+.27f;
+  }
+  return false;
+ });
+ add("Capture "+marker.name,()=>{
+  if(Time.unscaledTime-next<.69f)return false;
+  shot("Unity_"+number.ToString("D2")+"_"+marker.name);
+  log.AppendLine("MOVE | "+marker.name+" | grounded="+player.IsGrounded+" | distance="+walk.ToString("F2",fmt));
+  if(!player.IsGrounded)throw new Exception("Not grounded at "+marker.name);
+  last=player.transform.position;return true;
+ });
+}
+var small=buildings.transform.Find("RT_House_Small_Serambi");
+var stilt=buildings.transform.Find("RT_House_Stilt_Muara");
+var nursery=buildings.transform.Find("RT_Nursery_Bibit");
+var ramp=stilt.GetComponentsInChildren<BoxCollider>().First(c=>c.name.StartsWith("ramp"));
+var front=stilt.forward;
+var stairLength=ramp.size.z*Mathf.Abs(Vector3.Dot(ramp.transform.forward,front));
+var stairStart=ramp.transform.position-front*(stairLength*.5f+.59f);
+stairStart.y=stilt.position.y+.09f;
+var stairEnd=ramp.transform.position+front*(stairLength*.5f+.54f);
+var stairFinishY=0f;
+add("Set up real stair walk",()=>{ reset(stairStart);return true;});
+add("Walk steps via CharacterController",()=>{
+ var dir=steer(stairEnd);
+ if(dir.magnitude<.27f){input(Vector2.zero);stairFinishY=player.transform.position.y;return true;}
+ if(Time.unscaledTime-next>11f)throw new Exception("Stair ascent blocked at "+player.transform.position+" goal "+stairEnd);
+ input(Vector2.ClampMagnitude(dir/.51f,1));
+ return false;
+});
+add("Walkable terrace proof",()=>{
+ if(Time.unscaledTime-next<.63f)return false;
+ var rise=player.transform.position.y-stilt.position.y;
+ if(rise<.89f||!player.IsGrounded)throw new Exception("Player did not reach the stilt terrace: height "+rise);
+ log.AppendLine("STAIR | grounded="+player.IsGrounded+" | porch rise="+rise.ToString("F3",fmt)+"m | by Gamepad and CharacterController");
+ shot("Unity_07_Stilt_Terrace");return true;
+});
+add("Set up real wall collision",()=>{
+ reset(small.TransformPoint(new Vector3(0,.06f,2.63f)));
+ return true;
+});
+add("Push into solid rear facade",()=>{
+ var destination=small.TransformPoint(new Vector3(0,.06f,.69f));
+ if(Time.unscaledTime-next<1.40f){input(Vector2.ClampMagnitude(steer(destination),1));return false;}
+ input(Vector2.zero);
+ var surface=small.InverseTransformPoint(player.transform.position);
+ if(surface.z<1.49f||surface.z>2.25f)throw new Exception("Movement collision at unexpected local Z "+surface.z);
+ log.AppendLine("WALL_MOVE | gameplay input | stopped local z="+surface.z.ToString("F3",fmt)+" | facade depth=1.535");
+ return true;
+});
+add("Healthy nursery and compound wall obstruction",()=>{
+ var seedbed=nursery.GetComponentInChildren<ReTropica.Scanning.ScanTarget>();
+ reset(nursery.TransformPoint(new Vector3(.04f,.08f,-2.48f)));
+ var healthy=scanner.EvaluateTarget(seedbed);
+ var condition=seedbed.GetComponent<ReTropica.Diagnosis.EnvironmentalCondition>();
+ if(healthy.Status!=ReTropica.Scanning.ScanStatus.Scanned||condition.Profile==null)throw new Exception("Nursery access probe: "+healthy.Status);
+ reset(small.TransformPoint(new Vector3(0,.07f,3.38f)));
+ scanProbe=new GameObject("Assembly QA target");
+ var target=scanProbe.AddComponent<ReTropica.Scanning.ScanTarget>();
+ var cfg=new SerializedObject(target);
+ cfg.FindProperty("identifier").stringValue="village-wall-probe";
+ cfg.FindProperty("displayName").stringValue="Village wall probe";
+ cfg.FindProperty("scanAnchor").objectReferenceValue=target.transform;
+ cfg.ApplyModifiedPropertiesWithoutUndo();
+ target.transform.position=small.TransformPoint(new Vector3(.0f,1.06f,-.46f));
+ Physics.SyncTransforms();
+ var blocked=scanner.EvaluateTarget(target);
+ var basket=props.GetComponentsInChildren<LODGroup>().First(x=>x.name.StartsWith("RT_Basket"));
+ bool hasBasketCollider=basket.GetComponentInChildren<Collider>(true)!=null;
+ if(blocked.Status!=ReTropica.Scanning.ScanStatus.Blocked||blocked.Blocker.GetComponentInParent<LODGroup>()!=small.GetComponent<LODGroup>()||hasBasketCollider)
+   throw new Exception("Unexpected wall/decorative scan rules: "+blocked.Status);
+ log.AppendLine("SCAN | seedbed-01="+healthy.Status+" profile="+condition.Profile.name+" | house="+blocked.Status+" | blocker="+blocked.Blocker.name+" | basket collider="+hasBasketCollider);
+ UnityEngine.Object.Destroy(scanProbe);scanProbe=null;
+ return true;
+});
+add("Check traversal corridor with temporary NavMesh",()=>{
+ var bounds=new Bounds(anchor,new Vector3(45,9,49));
+ var sources=new List<UnityEngine.AI.NavMeshBuildSource>();
+ UnityEngine.AI.NavMeshBuilder.CollectSources(bounds,(1<<0)|(1<<LayerMask.NameToLayer("ScanObstruction")),UnityEngine.AI.NavMeshCollectGeometry.PhysicsColliders,0,new List<UnityEngine.AI.NavMeshBuildMarkup>(),sources);
+ var nav=UnityEngine.AI.NavMeshBuilder.BuildNavMeshData(UnityEngine.AI.NavMesh.GetSettingsByIndex(0),sources,bounds,Vector3.zero,Quaternion.identity);
+ if(nav==null)throw new Exception("NavMesh test data not built");
+ var handle=UnityEngine.AI.NavMesh.AddNavMeshData(nav);
+ try{
+   var path=new UnityEngine.AI.NavMeshPath();
+   UnityEngine.AI.NavMeshHit spawn,seed;
+   var entrance=route.GetChild(0).position;
+   var goal=nursery.TransformPoint(new Vector3(0,.05f,-2.30f));
+   bool ok=UnityEngine.AI.NavMesh.SamplePosition(entrance,out spawn,1.2f,UnityEngine.AI.NavMesh.AllAreas) &&
+     UnityEngine.AI.NavMesh.SamplePosition(goal,out seed,1.2f,UnityEngine.AI.NavMesh.AllAreas) &&
+     UnityEngine.AI.NavMesh.CalculatePath(spawn.position,seed.position,UnityEngine.AI.NavMesh.AllAreas,path);
+   log.AppendLine("NAV | entrance-to-nursery="+(ok?path.status.ToString():"Unavailable")+" | corners="+path.corners.Length+" | temporary physics sources="+sources.Count);
+   if(!ok||path.status!=UnityEngine.AI.NavMeshPathStatus.PathComplete)throw new Exception("Temporary NavMesh cannot route to nursery");
+ }finally{handle.Remove();UnityEngine.Object.Destroy(nav);}
+ return true;
+});
+var times=new List<double>();var cpuTimes=new List<double>();var gpuTimes=new List<double>();var calls=new List<long>();var triangles=new List<long>();var sets=new List<long>();
+var timing=new FrameTiming[1];int sampleCount=0,warm=0;
+var draw=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Render,"Draw Calls Count",32);
+var tris=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Render,"Triangles Count",32);
+var passes=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Render,"SetPass Calls Count",32);
+var cpu=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Internal,"Main Thread",32);
+Func<string,long> stats=n=>{
+ var p=typeof(UnityStats).GetProperty(n,System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.NonPublic);
+ return p!=null?Convert.ToInt64(p.GetValue(null,null)):0;
+};
+Func<List<double>,string> mean=v=>v.Count>0?v.Average().ToString("F3",fmt):"NA";
+Action clearSamples=()=>{times.Clear();cpuTimes.Clear();gpuTimes.Clear();calls.Clear();triangles.Clear();sets.Clear();sampleCount=0;warm=0;};
+Action<Vector3,float> cameraAt=(point,distance)=>{cam.transform.rotation=hint;cam.transform.position=point-hint*Vector3.forward*distance;};
+Func<string,int,int,int,bool> sample=(label,buildCount,propCount,plantCount)=>{
+ FrameTimingManager.CaptureFrameTimings();
+ if(warm++<32)return false;
+ if(sampleCount<100) {
+  times.Add(Time.unscaledDeltaTime*1000);
+  if(cpu.Valid&&cpu.LastValue>0)cpuTimes.Add(cpu.LastValue/1e6);
+  if(FrameTimingManager.GetLatestTimings(1,timing)>0&&timing[0].gpuFrameTime>0)gpuTimes.Add(timing[0].gpuFrameTime);
+  calls.Add(draw.Valid&&draw.LastValue>0?draw.LastValue:stats("drawCalls"));
+  triangles.Add(tris.Valid&&tris.LastValue>0?tris.LastValue:stats("triangles"));
+  sets.Add(passes.Valid&&passes.LastValue>0?passes.LastValue:stats("setPassCalls"));
+  sampleCount++;return false;
+ }
+ var p95=times.OrderBy(t=>t).ElementAt(94);
+ log.AppendLine(string.Format(fmt,"PROFILE | {0} | b={1} | p={2} | v={3} | samples=100 | frameMS={4} | p95MS={5:F3} | cpuMS={6} | gpuMS={7} | draws={8:F1} | tris={9:F0} | setPass={10:F1} | fps={11:F1}",label,buildCount,propCount,plantCount,mean(times),p95,mean(cpuTimes),mean(gpuTimes),calls.Average(),triangles.Average(),sets.Average(),1000/times.Average()));
+ shot("Unity_Profile_"+label);return true;
+};
+add("Profile actual village",()=>{
+ follow.enabled=false;player.gameObject.SetActive(false);
+ cameraAt(anchor+Vector3.up*.75f,18.5f);clearSamples();return true;
+});
+add("Sample actual village",()=>sample("Showcase",buildings.transform.childCount,props.transform.childCount,forest.transform.childCount));
+add("Isolate Balai for camera LOD",()=>{
+ buildings.SetActive(false);props.SetActive(false);forest.SetActive(false);
+ var a=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Architecture/Phase-6B/RT_Pavilion_Balai.prefab");
+ isolated=UnityEngine.Object.Instantiate(a,anchor,route.rotation);
+ cameraAt(anchor+Vector3.up*2.15f,13.8f);return true;
+});
+Action<string> lod=label=>{
+ var renderers=isolated.GetComponentsInChildren<MeshRenderer>();
+ log.AppendLine("LOD | "+label+" | bias="+QualitySettings.lodBias.ToString("F2",fmt)+" | distance="+Vector3.Distance(cam.transform.position,anchor+Vector3.up*2.15f).ToString("F2",fmt)+" | renderers="+string.Join(",",renderers.Where(r=>r.isVisible).Select(r=>r.name).ToArray()));
+ if(!renderers.Any(r=>r.isVisible&&r.name.EndsWith(label=="Near"?"LOD0":"LOD1")))
+  throw new Exception("Wrong camera-selected LOD at "+label);
+ shot("Unity_LOD_"+label);
+};
+add("Observe natural LOD0",()=>{if(Time.unscaledTime-next<.55f)return false;lod("Near");return true;});
+add("Move to far LOD",()=>{cameraAt(anchor+Vector3.up*2.15f,84f);return true;});
+add("Observe natural LOD1",()=>{if(Time.unscaledTime-next<.55f)return false;lod("Far");return true;});
+var samples=buildings.transform.Cast<Transform>().ToArray();
+var foliageNames=new[]{"Palm_Littoral","Banana_Young","Bush_Shelf","Fern_Young","Grass_Edge","Flower_Ivory","Bush_Bank","Grass_Trail","Tree_Payung","Fern_Fan"};
+var foliageAssets=foliageNames.Select(n=>AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Vegetation/Phase-6A/RT_"+n+".prefab")).ToArray();
+foreach(int number in new[]{50,100,250}) {
+ int count=number;int countBuild=count==50?4:count==100?8:11;int countVeg=count-countBuild;
+ add("Prepare stress "+count,()=>{
+  if(isolated!=null)isolated.SetActive(false);
+  if(stress!=null){stress.SetActive(false);UnityEngine.Object.Destroy(stress);}
+  stress=new GameObject("Village stress "+count);
+  for(int i=0;i<countBuild;i++){
+   var sampleX=samples[i];
+   var a=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Architecture/Phase-6B/"+sampleX.name+".prefab");
+   UnityEngine.Object.Instantiate(a,sampleX.position,sampleX.rotation,stress.transform);
+  }
+  for(int i=0;i<countVeg;i++){
+   int k=i*107%257;
+   float x=-14+28*((k%19+.29f*Mathf.Sin(i*1.4f))/18f);
+   float z=-10+21*((k/19+.31f*Mathf.Cos(i*2.3f))/13f);
+   var pos=anchor+route.right*x+route.forward*z;
+   RaycastHit hit;
+   if(Physics.Raycast(pos+Vector3.up*8,Vector3.down,out hit,20,1<<0,QueryTriggerInteraction.Ignore))pos=hit.point;
+   var a=foliageAssets[i%foliageAssets.Length];
+   var go=UnityEngine.Object.Instantiate(a,pos,Quaternion.Euler(0,i*137.51f,0),stress.transform);
+   go.transform.localScale*=.55f+.37f*(.5f+.5f*Mathf.Sin(i*.88f));
+  }
+  cameraAt(anchor+Vector3.up*.75f,18.5f);clearSamples();return true;
+ });
+ add("Sample stress "+count,()=>sample(count.ToString(fmt),countBuild,0,countVeg));
+}
+Action cleanup=()=>{
+ input(Vector2.zero);if(pad.added)UnityEngine.InputSystem.InputSystem.RemoveDevice(pad);
+ if(stress!=null)UnityEngine.Object.Destroy(stress);
+ if(isolated!=null)UnityEngine.Object.Destroy(isolated);
+ if(scanProbe!=null)UnityEngine.Object.Destroy(scanProbe);
+ foreach(var o in new[]{forest,buildings,props,player.gameObject})o.SetActive(true);
+ follow.enabled=true;follow.SnapToTarget();
+ draw.Dispose();tris.Dispose();passes.Dispose();cpu.Dispose();
+ Application.runInBackground=previousBackground;QualitySettings.vSyncCount=previousSync;Application.targetFrameRate=previousRate;
+};
+EditorApplication.CallbackFunction tick=null;
+tick=()=>{
+ if(!EditorApplication.isPlaying){EditorApplication.update-=tick;return;}
+ if(Time.frameCount==lastFrame||Time.unscaledTime<next)return;
+ lastFrame=Time.frameCount;
+ try{
+  if(Time.unscaledTime-start>155f)throw new Exception("Deadline at stage "+step);
+  if(step==stages.Count){
+   EditorApplication.update-=tick;cleanup();
+   log.AppendLine("WALK | distance="+walk.ToString("F2",fmt)+"m | clip frames="+clip);
+   System.IO.File.WriteAllText(System.IO.Path.Combine(folder,"validation.txt"),log.ToString());
+   return;
+  }
+  if(stages[step].Item2()){
+   log.AppendLine("STEP | "+stages[step].Item1+" | "+(Time.unscaledTime-start).ToString("F3",fmt));
+   step++;next=Time.unscaledTime+.065f;
+  }
+ }catch(Exception e){
+  EditorApplication.update-=tick;cleanup();
+  System.IO.File.WriteAllText(System.IO.Path.Combine(folder,"error.txt"),e+Environment.NewLine+log);
+ }
+};
+EditorApplication.update+=tick;
+return "Native Village walk, stairs, scan, navigation, LOD and profiles scheduled";
+

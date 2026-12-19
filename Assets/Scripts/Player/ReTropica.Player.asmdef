@@ -1,0 +1,7 @@
+{
+    "name": "ReTropica.Player",
+    "rootNamespace": "ReTropica.Player",
+    "references": [
+        "Unity.InputSystem"
+    ]
+}

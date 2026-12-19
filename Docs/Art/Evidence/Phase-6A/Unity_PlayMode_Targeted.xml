@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Passed" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-26 02:54:35Z" end-time="2026-11-26 02:56:00Z" duration="84.8889467">
+  <test-suite type="TestSuite" id="1123" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="79" result="Passed" start-time="2026-11-26 02:54:35Z" end-time="2026-11-26 02:56:00Z" duration="84.888947" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1117" name="ReTropica.Transformation.PlayModeTests.dll" fullname="C:/gamedev/ReTropica/Library/ScriptAssemblies/ReTropica.Transformation.PlayModeTests.dll" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-26 02:54:35Z" end-time="2026-11-26 02:56:00Z" duration="84.871476" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="21596" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1118" name="ReTropica" fullname="ReTropica" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-26 02:54:35Z" end-time="2026-11-26 02:56:00Z" duration="84.867292" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1119" name="Tests" fullname="ReTropica.Tests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-26 02:54:35Z" end-time="2026-11-26 02:56:00Z" duration="84.863253" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1111" name="EnvironmentalTransformationPlayModeTests" fullname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests" classname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-26 02:54:35Z" end-time="2026-11-26 02:56:00Z" duration="84.854212" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1113" name="DisabledWorkerRollsBackVisibleChangesAndTheSameTargetCanBeRepairedAgain" fullname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests.DisabledWorkerRollsBackVisibleChangesAndTheSameTargetCanBeRepairedAgain" methodname="DisabledWorkerRollsBackVisibleChangesAndTheSameTargetCanBeRepairedAgain" classname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests" runstate="Runnable" seed="853428878" result="Passed" start-time="2026-11-26 02:54:35Z" end-time="2026-11-26 02:54:54Z" duration="19.031196" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1112" name="OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession" fullname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests.OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession" methodname="OneTeamRestoresThreeSitesAfterPhysicalMilestonesAndRescansThemInOneSession" classname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests" runstate="Runnable" seed="1846385816" result="Passed" start-time="2026-11-26 02:54:54Z" end-time="2026-11-26 02:55:32Z" duration="38.164626" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[TRANSFORM | culvert-04 | travel=15.600s | work=10.000s | return=13.733s
+TRANSFORM | bridge-03 | travel=6.400s | work=20.067s | return=5.867s
+TRANSFORM | mangrove-05 | travel=19.600s | work=30.000s | return=19.000s
+]]></output>
+            </test-case>
+            <test-case id="1116" name="ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession" fullname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests.ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession" methodname="ReloadClearsTheRestoredConditionAndCompletionLedgerForANewSession" classname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests" runstate="Runnable" seed="1882518259" result="Passed" start-time="2026-11-26 02:55:32Z" end-time="2026-11-26 02:55:41Z" duration="8.591173" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1114" name="UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry" fullname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests.UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry" methodname="UnavailableFinalGeometryRejectsCompletionWithoutLedgerEntryAndAllowsRetry" classname="ReTropica.Tests.EnvironmentalTransformationPlayModeTests" runstate="Runnable" seed="973991599" result="Passed" start-time="2026-11-26 02:55:41Z" end-time="2026-11-26 02:56:00Z" duration="18.986695" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/ReTropica\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

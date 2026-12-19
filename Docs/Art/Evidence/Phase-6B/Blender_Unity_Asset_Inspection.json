@@ -1,0 +1,3445 @@
+{
+  "blender": {
+    "RT_House_Small_Serambi": {
+      "family": "House",
+      "meshes": [
+        {
+          "mesh": "RT_House_Small_Serambi_Structure_LOD0",
+          "lod": 0,
+          "vertices": 2660,
+          "tris": 4544,
+          "bounds": [
+            [
+              -2.274,
+              -3.7666,
+              -0.0382
+            ],
+            [
+              2.274,
+              1.929,
+              3.7952
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Small_Serambi_Roof_LOD0",
+          "lod": 0,
+          "vertices": 1680,
+          "tris": 2756,
+          "bounds": [
+            [
+              -2.5,
+              -3.311,
+              2.218
+            ],
+            [
+              2.5,
+              2.182,
+              4.1842
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Small_Serambi_Structure_LOD1",
+          "lod": 1,
+          "vertices": 1420,
+          "tris": 2468,
+          "bounds": [
+            [
+              -2.274,
+              -3.7666,
+              -0.0382
+            ],
+            [
+              2.274,
+              1.929,
+              3.7535
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Small_Serambi_Roof_LOD1",
+          "lod": 1,
+          "vertices": 352,
+          "tris": 568,
+          "bounds": [
+            [
+              -2.4451,
+              -3.2611,
+              2.218
+            ],
+            [
+              2.4451,
+              2.182,
+              4.1843
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "box",
+          0,
+          0,
+          1.455,
+          3.6799999999999997,
+          2.9899999999999998,
+          2.265,
+          0
+        ],
+        [
+          "box",
+          0,
+          0,
+          0.293,
+          3.92,
+          3.23,
+          0.21,
+          0
+        ],
+        [
+          "box",
+          -0.29,
+          -2.2399999999999998,
+          0.293,
+          2.9704,
+          1.52,
+          0.21,
+          0
+        ],
+        [
+          "ramp",
+          -0.42,
+          -3.3257999999999996,
+          0.18,
+          0.88,
+          0.7916000000000001,
+          0.12,
+          24.454860368528216
+        ]
+      ]
+    },
+    "RT_House_Small_Rumbia": {
+      "family": "House",
+      "meshes": [
+        {
+          "mesh": "RT_House_Small_Rumbia_Structure_LOD0",
+          "lod": 0,
+          "vertices": 2408,
+          "tris": 4184,
+          "bounds": [
+            [
+              -2.114,
+              -3.6607,
+              -0.0366
+            ],
+            [
+              2.114,
+              2.089,
+              2.74
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Small_Rumbia_Roof_LOD0",
+          "lod": 0,
+          "vertices": 1772,
+          "tris": 2908,
+          "bounds": [
+            [
+              -2.3417,
+              -3.061,
+              2.328
+            ],
+            [
+              2.3417,
+              2.342,
+              4.2355
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Small_Rumbia_Structure_LOD1",
+          "lod": 1,
+          "vertices": 1424,
+          "tris": 2480,
+          "bounds": [
+            [
+              -2.114,
+              -3.6607,
+              -0.0366
+            ],
+            [
+              2.114,
+              2.089,
+              2.74
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Small_Rumbia_Roof_LOD1",
+          "lod": 1,
+          "vertices": 460,
+          "tris": 744,
+          "bounds": [
+            [
+              -2.3332,
+              -3.0136,
+              2.328
+            ],
+            [
+              2.3332,
+              2.342,
+              4.2356
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "box",
+          0,
+          0,
+          1.605,
+          3.36,
+          3.31,
+          2.345,
+          0
+        ],
+        [
+          "box",
+          0,
+          0,
+          0.40299999999999997,
+          3.6,
+          3.5500000000000003,
+          0.21,
+          0
+        ],
+        [
+          "box",
+          0.24,
+          -2.195,
+          0.40299999999999997,
+          2.7176,
+          1.11,
+          0.21,
+          0
+        ],
+        [
+          "ramp",
+          0.42,
+          -3.14785,
+          0.235,
+          0.88,
+          0.9357,
+          0.12,
+          26.67027522035222
+        ]
+      ]
+    },
+    "RT_House_Stilt_Muara": {
+      "family": "House",
+      "meshes": [
+        {
+          "mesh": "RT_House_Stilt_Muara_Structure_LOD0",
+          "lod": 0,
+          "vertices": 2848,
+          "tris": 4872,
+          "bounds": [
+            [
+              -2.544,
+              -5.1679,
+              -0.032
+            ],
+            [
+              2.544,
+              2.254,
+              3.2
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Stilt_Muara_Roof_LOD0",
+          "lod": 0,
+          "vertices": 1772,
+          "tris": 2908,
+          "bounds": [
+            [
+              -2.7724,
+              -3.756,
+              2.948
+            ],
+            [
+              2.7724,
+              2.507,
+              5.0142
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Stilt_Muara_Structure_LOD1",
+          "lod": 1,
+          "vertices": 1680,
+          "tris": 2928,
+          "bounds": [
+            [
+              -2.544,
+              -5.1679,
+              -0.032
+            ],
+            [
+              2.544,
+              2.254,
+              3.2
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Stilt_Muara_Roof_LOD1",
+          "lod": 1,
+          "vertices": 460,
+          "tris": 744,
+          "bounds": [
+            [
+              -2.7653,
+              -3.7055,
+              2.948
+            ],
+            [
+              2.7653,
+              2.507,
+              5.0143
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "box",
+          0,
+          0,
+          2.145,
+          4.22,
+          3.64,
+          2.185,
+          0
+        ],
+        [
+          "box",
+          0,
+          0,
+          1.0230000000000001,
+          4.46,
+          3.8800000000000003,
+          0.21,
+          0
+        ],
+        [
+          "box",
+          -2.021,
+          -1.7112,
+          0.545,
+          0.23,
+          0.23,
+          1.09,
+          0
+        ],
+        [
+          "box",
+          -2.021,
+          1.6368,
+          0.545,
+          0.23,
+          0.23,
+          1.09,
+          0
+        ],
+        [
+          "box",
+          2.021,
+          -1.7112,
+          0.545,
+          0.23,
+          0.23,
+          1.09,
+          0
+        ],
+        [
+          "box",
+          2.021,
+          1.6368,
+          0.545,
+          0.23,
+          0.23,
+          1.09,
+          0
+        ],
+        [
+          "box",
+          -0.43,
+          -2.625,
+          1.0230000000000001,
+          3.397,
+          1.64,
+          0.21,
+          0
+        ],
+        [
+          "ramp",
+          -1.1,
+          -4.24895,
+          0.545,
+          1.04,
+          1.7479000000000002,
+          0.12,
+          31.94789049841561
+        ],
+        [
+          "box",
+          -1.8596949999999999,
+          -3.365,
+          1.4700000000000002,
+          0.3337899999999996,
+          0.107,
+          0.73,
+          0
+        ],
+        [
+          "box",
+          0.32969499999999985,
+          -3.365,
+          1.4700000000000002,
+          1.67379,
+          0.107,
+          0.73,
+          0
+        ]
+      ]
+    },
+    "RT_House_Stilt_Bantaran": {
+      "family": "House",
+      "meshes": [
+        {
+          "mesh": "RT_House_Stilt_Bantaran_Structure_LOD0",
+          "lod": 0,
+          "vertices": 4220,
+          "tris": 7332,
+          "bounds": [
+            [
+              -3.496,
+              -4.8718,
+              -0.0313
+            ],
+            [
+              2.454,
+              2.216,
+              4.8147
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Stilt_Bantaran_Roof_LOD0",
+          "lod": 0,
+          "vertices": 3308,
+          "tris": 5436,
+          "bounds": [
+            [
+              -3.7665,
+              -3.211,
+              2.4012
+            ],
+            [
+              2.68,
+              2.557,
+              5.2484
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Stilt_Bantaran_Structure_LOD1",
+          "lod": 1,
+          "vertices": 2292,
+          "tris": 3988,
+          "bounds": [
+            [
+              -3.4915,
+              -4.8718,
+              -0.0313
+            ],
+            [
+              2.454,
+              2.2115,
+              4.7733
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Stilt_Bantaran_Roof_LOD1",
+          "lod": 1,
+          "vertices": 732,
+          "tris": 1184,
+          "bounds": [
+            [
+              -3.7572,
+              -3.1618,
+              2.4595
+            ],
+            [
+              2.6273,
+              2.557,
+              5.2484
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "box",
+          0,
+          0,
+          2.4000000000000004,
+          4.04,
+          3.05,
+          2.3150000000000004,
+          0
+        ],
+        [
+          "box",
+          0,
+          0,
+          1.213,
+          4.28,
+          3.29,
+          0.21,
+          0
+        ],
+        [
+          "box",
+          -1.9364,
+          -1.4398,
+          0.64,
+          0.23,
+          0.23,
+          1.28,
+          0
+        ],
+        [
+          "box",
+          -1.9364,
+          1.3772,
+          0.64,
+          0.23,
+          0.23,
+          1.28,
+          0
+        ],
+        [
+          "box",
+          1.9364,
+          -1.4398,
+          0.64,
+          0.23,
+          0.23,
+          1.28,
+          0
+        ],
+        [
+          "box",
+          1.9364,
+          1.3772,
+          0.64,
+          0.23,
+          0.23,
+          1.28,
+          0
+        ],
+        [
+          "box",
+          0.34,
+          -2.2049999999999996,
+          1.213,
+          3.2548000000000004,
+          1.39,
+          0.21,
+          0
+        ],
+        [
+          "ramp",
+          0.68,
+          -3.8284000000000002,
+          0.64,
+          1.04,
+          1.9968000000000001,
+          0.12,
+          32.6609127216738
+        ],
+        [
+          "box",
+          -0.5512779999999999,
+          -2.8200000000000003,
+          1.6600000000000001,
+          1.2769560000000002,
+          0.107,
+          0.73,
+          0
+        ],
+        [
+          "box",
+          1.5712780000000002,
+          -2.8200000000000003,
+          1.6600000000000001,
+          0.596956,
+          0.107,
+          0.73,
+          0
+        ],
+        [
+          "box",
+          -2.32,
+          0.7,
+          1.6564,
+          2.08,
+          2.76,
+          1.89,
+          0
+        ]
+      ]
+    },
+    "RT_House_Medium_Kebun": {
+      "family": "House",
+      "meshes": [
+        {
+          "mesh": "RT_House_Medium_Kebun_Structure_LOD0",
+          "lod": 0,
+          "vertices": 3648,
+          "tris": 6320,
+          "bounds": [
+            [
+              -3.084,
+              -4.3607,
+              -0.0366
+            ],
+            [
+              4.04,
+              2.219,
+              2.89
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Medium_Kebun_Roof_LOD0",
+          "lod": 0,
+          "vertices": 3592,
+          "tris": 5876,
+          "bounds": [
+            [
+              -3.3127,
+              -3.761,
+              2.1483
+            ],
+            [
+              4.0369,
+              2.472,
+              4.8842
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Medium_Kebun_Structure_LOD1",
+          "lod": 1,
+          "vertices": 2008,
+          "tris": 3496,
+          "bounds": [
+            [
+              -3.084,
+              -4.3607,
+              -0.0366
+            ],
+            [
+              4.04,
+              2.219,
+              2.89
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Medium_Kebun_Roof_LOD1",
+          "lod": 1,
+          "vertices": 840,
+          "tris": 1360,
+          "bounds": [
+            [
+              -3.3049,
+              -3.7104,
+              2.1992
+            ],
+            [
+              4.0277,
+              2.472,
+              4.8843
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "box",
+          0,
+          0,
+          1.68,
+          5.3,
+          3.57,
+          2.495,
+          0
+        ],
+        [
+          "box",
+          0,
+          0,
+          0.40299999999999997,
+          5.54,
+          3.81,
+          0.21,
+          0
+        ],
+        [
+          "box",
+          -0.61,
+          -2.61,
+          0.40299999999999997,
+          4.2502,
+          1.68,
+          0.21,
+          0
+        ],
+        [
+          "ramp",
+          -0.7,
+          -3.8478499999999998,
+          0.235,
+          0.88,
+          0.9357,
+          0.12,
+          26.67027522035222
+        ],
+        [
+          "box",
+          2.23,
+          0.4,
+          1.2711,
+          2.8,
+          3.06,
+          2.14,
+          0
+        ]
+      ]
+    },
+    "RT_House_Medium_Saung": {
+      "family": "House",
+      "meshes": [
+        {
+          "mesh": "RT_House_Medium_Saung_Structure_LOD0",
+          "lod": 0,
+          "vertices": 3980,
+          "tris": 6728,
+          "bounds": [
+            [
+              -3.915,
+              -4.8115,
+              -0.0346
+            ],
+            [
+              3.354,
+              2.88,
+              4.6359
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Medium_Saung_Roof_LOD0",
+          "lod": 0,
+          "vertices": 3308,
+          "tris": 5436,
+          "bounds": [
+            [
+              -4.1983,
+              -3.976,
+              2.508
+            ],
+            [
+              3.58,
+              3.232,
+              5.146
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Medium_Saung_Structure_LOD1",
+          "lod": 1,
+          "vertices": 2036,
+          "tris": 3540,
+          "bounds": [
+            [
+              -3.9215,
+              -4.8115,
+              -0.0346
+            ],
+            [
+              3.354,
+              2.8865,
+              4.5953
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_House_Medium_Saung_Roof_LOD1",
+          "lod": 1,
+          "vertices": 732,
+          "tris": 1184,
+          "bounds": [
+            [
+              -4.1899,
+              -3.9247,
+              2.508
+            ],
+            [
+              3.5259,
+              3.232,
+              5.1461
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "box",
+          0,
+          0,
+          1.83,
+          5.84,
+          3.6999999999999997,
+          2.435,
+          0
+        ],
+        [
+          "box",
+          0,
+          0,
+          0.583,
+          6.08,
+          3.94,
+          0.21,
+          0
+        ],
+        [
+          "box",
+          0.52,
+          -2.7499999999999996,
+          0.583,
+          4.6768,
+          1.83,
+          0.21,
+          0
+        ],
+        [
+          "ramp",
+          0.72,
+          -4.18075,
+          0.325,
+          0.88,
+          1.1715,
+          0.12,
+          29.0234504177055
+        ],
+        [
+          "box",
+          -2.0,
+          1.68,
+          1.5645,
+          3.58,
+          2.15,
+          2.5,
+          0
+        ]
+      ]
+    },
+    "RT_Pavilion_Balai": {
+      "family": "Pavilion",
+      "meshes": [
+        {
+          "mesh": "RT_Pavilion_Balai_Structure_LOD0",
+          "lod": 0,
+          "vertices": 1104,
+          "tris": 1900,
+          "bounds": [
+            [
+              -3.19,
+              -2.925,
+              -0.0398
+            ],
+            [
+              3.19,
+              2.9381,
+              4.3086
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_Pavilion_Balai_Roof_LOD0",
+          "lod": 0,
+          "vertices": 3352,
+          "tris": 5504,
+          "bounds": [
+            [
+              -3.7753,
+              -2.902,
+              2.8884
+            ],
+            [
+              3.7753,
+              2.902,
+              5.6562
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_Pavilion_Balai_Structure_LOD1",
+          "lod": 1,
+          "vertices": 680,
+          "tris": 1184,
+          "bounds": [
+            [
+              -3.19,
+              -2.925,
+              -0.0398
+            ],
+            [
+              3.19,
+              2.9381,
+              3.0013
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_Pavilion_Balai_Roof_LOD1",
+          "lod": 1,
+          "vertices": 760,
+          "tris": 1232,
+          "bounds": [
+            [
+              -3.7675,
+              -2.902,
+              2.9498
+            ],
+            [
+              3.7675,
+              2.902,
+              5.6563
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "box",
+          0,
+          0,
+          0.23299999999999998,
+          6.38,
+          4.4,
+          0.21,
+          0
+        ],
+        [
+          "ramp",
+          0.1,
+          -2.5300000000000002,
+          0.15,
+          3.16,
+          0.7,
+          0.12,
+          23.19859051364819
+        ],
+        [
+          "ramp",
+          0.05,
+          2.5300000000000002,
+          0.15,
+          2.35,
+          0.7,
+          0.12,
+          -23.19859051364819
+        ],
+        [
+          "box",
+          -2.84,
+          -1.88,
+          1.38,
+          0.28,
+          0.28,
+          2.75,
+          0
+        ],
+        [
+          "box",
+          -2.84,
+          1.88,
+          1.38,
+          0.28,
+          0.28,
+          2.75,
+          0
+        ],
+        [
+          "box",
+          0,
+          -1.88,
+          1.38,
+          0.28,
+          0.28,
+          2.75,
+          0
+        ],
+        [
+          "box",
+          0,
+          1.88,
+          1.38,
+          0.28,
+          0.28,
+          2.75,
+          0
+        ],
+        [
+          "box",
+          2.84,
+          -1.88,
+          1.38,
+          0.28,
+          0.28,
+          2.75,
+          0
+        ],
+        [
+          "box",
+          2.84,
+          1.88,
+          1.38,
+          0.28,
+          0.28,
+          2.75,
+          0
+        ]
+      ]
+    },
+    "RT_Nursery_Bibit": {
+      "family": "Nursery",
+      "meshes": [
+        {
+          "mesh": "RT_Nursery_Bibit_Structure_LOD0",
+          "lod": 0,
+          "vertices": 1488,
+          "tris": 2472,
+          "bounds": [
+            [
+              -2.592,
+              -2.1226,
+              -0.016
+            ],
+            [
+              2.592,
+              2.1726,
+              2.763
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_Nursery_Bibit_Roof_LOD0",
+          "lod": 0,
+          "vertices": 144,
+          "tris": 228,
+          "bounds": [
+            [
+              -2.675,
+              -2.321,
+              2.558
+            ],
+            [
+              -0.315,
+              2.3115,
+              2.823
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_Nursery_Bibit_Structure_LOD1",
+          "lod": 1,
+          "vertices": 912,
+          "tris": 1540,
+          "bounds": [
+            [
+              -2.592,
+              -2.1226,
+              -0.016
+            ],
+            [
+              2.592,
+              2.1726,
+              2.763
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_Nursery_Bibit_Roof_LOD1",
+          "lod": 1,
+          "vertices": 80,
+          "tris": 128,
+          "bounds": [
+            [
+              -2.675,
+              -2.2615,
+              2.558
+            ],
+            [
+              -0.315,
+              2.3115,
+              2.823
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "box",
+          -2.46,
+          -1.75,
+          1.13,
+          0.19,
+          0.19,
+          2.26,
+          0
+        ],
+        [
+          "box",
+          -2.46,
+          1.84,
+          1.13,
+          0.19,
+          0.19,
+          2.26,
+          0
+        ],
+        [
+          "box",
+          2.46,
+          -1.75,
+          1.13,
+          0.19,
+          0.19,
+          2.26,
+          0
+        ],
+        [
+          "box",
+          2.46,
+          1.84,
+          1.13,
+          0.19,
+          0.19,
+          2.26,
+          0
+        ],
+        [
+          "box",
+          -1.55,
+          0.12,
+          0.14,
+          1.08,
+          3.34,
+          0.28,
+          0
+        ],
+        [
+          "box",
+          1.55,
+          0.12,
+          0.14,
+          1.08,
+          3.34,
+          0.28,
+          0
+        ]
+      ]
+    },
+    "RT_Store_Gudang": {
+      "family": "Store",
+      "meshes": [
+        {
+          "mesh": "RT_Store_Gudang_Structure_LOD0",
+          "lod": 0,
+          "vertices": 2088,
+          "tris": 3564,
+          "bounds": [
+            [
+              -1.984,
+              -2.02,
+              -0.02
+            ],
+            [
+              1.984,
+              1.819,
+              2.4308
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_Store_Gudang_Roof_LOD0",
+          "lod": 0,
+          "vertices": 1868,
+          "tris": 3052,
+          "bounds": [
+            [
+              -2.0423,
+              -2.191,
+              1.978
+            ],
+            [
+              2.0423,
+              1.852,
+              3.4789
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_Store_Gudang_Structure_LOD1",
+          "lod": 1,
+          "vertices": 1144,
+          "tris": 1996,
+          "bounds": [
+            [
+              -1.984,
+              -2.02,
+              -0.02
+            ],
+            [
+              1.984,
+              1.819,
+              2.4308
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        },
+        {
+          "mesh": "RT_Store_Gudang_Roof_LOD1",
+          "lod": 1,
+          "vertices": 460,
+          "tris": 744,
+          "bounds": [
+            [
+              -2.0334,
+              -2.1482,
+              1.978
+            ],
+            [
+              2.0334,
+              1.852,
+              3.4789
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "box",
+          0,
+          0,
+          1.18,
+          3.14,
+          2.81,
+          2.36,
+          0
+        ],
+        [
+          "box",
+          0,
+          -1.69,
+          0.11299999999999999,
+          3.41,
+          0.66,
+          0.21,
+          0
+        ]
+      ]
+    },
+    "RT_Fence_Straight": {
+      "family": "Fence",
+      "meshes": [
+        {
+          "mesh": "RT_Fence_Straight_Prop_LOD0",
+          "lod": 0,
+          "vertices": 144,
+          "tris": 252,
+          "bounds": [
+            [
+              -0.0867,
+              -0.099,
+              0.0378
+            ],
+            [
+              2.0867,
+              0.0982,
+              1.025
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "horizontal",
+          1.0,
+          0.0,
+          0.43,
+          2.0,
+          0.13,
+          0.83,
+          0.0
+        ]
+      ]
+    },
+    "RT_Fence_Corner": {
+      "family": "Fence",
+      "meshes": [
+        {
+          "mesh": "RT_Fence_Corner_Prop_LOD0",
+          "lod": 0,
+          "vertices": 240,
+          "tris": 420,
+          "bounds": [
+            [
+              -0.0867,
+              -0.099,
+              0.0378
+            ],
+            [
+              1.2298,
+              1.2064,
+              1.025
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "horizontal",
+          0.57,
+          0.0,
+          0.43,
+          1.14,
+          0.13,
+          0.83,
+          0.0
+        ],
+        [
+          "horizontal",
+          1.14,
+          0.56,
+          0.43,
+          1.12,
+          0.13,
+          0.83,
+          90.0
+        ]
+      ]
+    },
+    "RT_Fence_End": {
+      "family": "Fence",
+      "meshes": [
+        {
+          "mesh": "RT_Fence_End_Prop_LOD0",
+          "lod": 0,
+          "vertices": 144,
+          "tris": 252,
+          "bounds": [
+            [
+              -0.0867,
+              -0.099,
+              0.0378
+            ],
+            [
+              1.3367,
+              0.0982,
+              1.025
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "horizontal",
+          0.625,
+          0.0,
+          0.43,
+          1.25,
+          0.13,
+          0.83,
+          0.0
+        ]
+      ]
+    },
+    "RT_Bench_Serambi": {
+      "family": "Bench",
+      "meshes": [
+        {
+          "mesh": "RT_Bench_Serambi_Prop_LOD0",
+          "lod": 0,
+          "vertices": 240,
+          "tris": 420,
+          "bounds": [
+            [
+              -1.0,
+              -0.3737,
+              -0.0348
+            ],
+            [
+              0.9973,
+              0.509,
+              1.083
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "box",
+          0,
+          0,
+          0.24,
+          1.74,
+          0.64,
+          0.5,
+          0
+        ]
+      ]
+    },
+    "RT_Bench_Rendah": {
+      "family": "Bench",
+      "meshes": [
+        {
+          "mesh": "RT_Bench_Rendah_Prop_LOD0",
+          "lod": 0,
+          "vertices": 128,
+          "tris": 224,
+          "bounds": [
+            [
+              -0.9636,
+              -0.3737,
+              -0.0348
+            ],
+            [
+              0.9973,
+              0.3858,
+              0.591
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": [
+        [
+          "box",
+          0,
+          0,
+          0.24,
+          1.74,
+          0.64,
+          0.5,
+          0
+        ]
+      ]
+    },
+    "RT_Sign_Balai": {
+      "family": "Sign",
+      "meshes": [
+        {
+          "mesh": "RT_Sign_Balai_Prop_LOD0",
+          "lod": 0,
+          "vertices": 100,
+          "tris": 172,
+          "bounds": [
+            [
+              -0.79,
+              -0.2075,
+              -0.0035
+            ],
+            [
+              0.79,
+              0.165,
+              2.1801
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": []
+    },
+    "RT_Sign_Jalur": {
+      "family": "Sign",
+      "meshes": [
+        {
+          "mesh": "RT_Sign_Jalur_Prop_LOD0",
+          "lod": 0,
+          "vertices": 100,
+          "tris": 172,
+          "bounds": [
+            [
+              -0.79,
+              -0.2075,
+              -0.0035
+            ],
+            [
+              0.79,
+              0.165,
+              1.9102
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": []
+    },
+    "RT_Basket_Anyam": {
+      "family": "Basket",
+      "meshes": [
+        {
+          "mesh": "RT_Basket_Anyam_Prop_LOD0",
+          "lod": 0,
+          "vertices": 896,
+          "tris": 1540,
+          "bounds": [
+            [
+              -0.5145,
+              -0.449,
+              0.0105
+            ],
+            [
+              0.5145,
+              0.449,
+              0.5535
+            ]
+          ],
+          "degenerate": 0,
+          "uv": true,
+          "materials": 1
+        }
+      ],
+      "colliders": []
+    }
+  },
+  "unity": {
+    "RT_Basket_Anyam": {
+      "guid": "654c45b348f6a3a48afbcb40a4712a20",
+      "prefab": "ed7d89a086ecd6140a3fd3048c812093",
+      "colliders": 0,
+      "meshes": {
+        "RT_Basket_Anyam_Prop_LOD0": {
+          "local_id": "4809758397528956452",
+          "vertices": 2688,
+          "tris": 1540,
+          "min": [
+            -0.515,
+            0.01,
+            -0.449
+          ],
+          "max": [
+            0.515,
+            0.553,
+            0.449
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_Bench_Rendah": {
+      "guid": "8d4a340100cf2a84c96417944ba6c89a",
+      "prefab": "c5645f5d3b5c1a645a0719610ad635d0",
+      "colliders": 1,
+      "meshes": {
+        "RT_Bench_Rendah_Prop_LOD0": {
+          "local_id": "-5567418403982952806",
+          "vertices": 384,
+          "tris": 224,
+          "min": [
+            -0.964,
+            -0.035,
+            -0.374
+          ],
+          "max": [
+            0.997,
+            0.591,
+            0.386
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_Bench_Serambi": {
+      "guid": "ec6db931c0553604290427802651db11",
+      "prefab": "447ff8f980c5946488c6e647a5f024f4",
+      "colliders": 1,
+      "meshes": {
+        "RT_Bench_Serambi_Prop_LOD0": {
+          "local_id": "5014979287437401400",
+          "vertices": 720,
+          "tris": 420,
+          "min": [
+            -1.0,
+            -0.035,
+            -0.374
+          ],
+          "max": [
+            0.997,
+            1.083,
+            0.509
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_Fence_Corner": {
+      "guid": "153d80a088eca8b4980fd11cc490a8d6",
+      "prefab": "af80b984c99852d459d361ac70c5507c",
+      "colliders": 2,
+      "meshes": {
+        "RT_Fence_Corner_Prop_LOD0": {
+          "local_id": "4987026245401955246",
+          "vertices": 720,
+          "tris": 420,
+          "min": [
+            -0.087,
+            0.038,
+            -0.099
+          ],
+          "max": [
+            1.23,
+            1.025,
+            1.206
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_Fence_End": {
+      "guid": "957a9ea9c5837f74ca8b566d690e78d2",
+      "prefab": "5f890d6d82168a64a86266ead57080ef",
+      "colliders": 1,
+      "meshes": {
+        "RT_Fence_End_Prop_LOD0": {
+          "local_id": "-6963642994086550343",
+          "vertices": 432,
+          "tris": 252,
+          "min": [
+            -0.087,
+            0.038,
+            -0.099
+          ],
+          "max": [
+            1.337,
+            1.025,
+            0.098
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_Fence_Straight": {
+      "guid": "2c72289ff23396b44af3e30472395fb9",
+      "prefab": "0bf1719815b8092459b12e33d878d544",
+      "colliders": 1,
+      "meshes": {
+        "RT_Fence_Straight_Prop_LOD0": {
+          "local_id": "3926166201340767071",
+          "vertices": 432,
+          "tris": 252,
+          "min": [
+            -0.087,
+            0.038,
+            -0.099
+          ],
+          "max": [
+            2.087,
+            1.025,
+            0.098
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_House_Medium_Kebun": {
+      "guid": "3a34b0655e3aeaa449d82ae0a0466418",
+      "prefab": "33a36f13bd6289c4097341be350a256c",
+      "colliders": 5,
+      "meshes": {
+        "RT_House_Medium_Kebun_Roof_LOD0": {
+          "local_id": "3881631074445392713",
+          "vertices": 10776,
+          "tris": 5876,
+          "min": [
+            -3.313,
+            2.148,
+            -3.761
+          ],
+          "max": [
+            4.037,
+            4.884,
+            2.472
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Medium_Kebun_Roof_LOD1": {
+          "local_id": "-205636794835362520",
+          "vertices": 2520,
+          "tris": 1360,
+          "min": [
+            -3.305,
+            2.199,
+            -3.71
+          ],
+          "max": [
+            4.028,
+            4.884,
+            2.472
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Medium_Kebun_Structure_LOD0": {
+          "local_id": "-3881760862939359707",
+          "vertices": 10944,
+          "tris": 6320,
+          "min": [
+            -3.084,
+            -0.037,
+            -4.361
+          ],
+          "max": [
+            4.04,
+            2.89,
+            2.219
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Medium_Kebun_Structure_LOD1": {
+          "local_id": "4127834620091792806",
+          "vertices": 6024,
+          "tris": 3496,
+          "min": [
+            -3.084,
+            -0.037,
+            -4.361
+          ],
+          "max": [
+            4.04,
+            2.89,
+            2.219
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_House_Medium_Saung": {
+      "guid": "4d15be722f0049d4e95674205a7064ae",
+      "prefab": "b35644a44c67424479219ea5710765fa",
+      "colliders": 5,
+      "meshes": {
+        "RT_House_Medium_Saung_Roof_LOD0": {
+          "local_id": "-1479140380293805218",
+          "vertices": 9924,
+          "tris": 5436,
+          "min": [
+            -4.198,
+            2.508,
+            -3.976
+          ],
+          "max": [
+            3.58,
+            5.146,
+            3.232
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Medium_Saung_Roof_LOD1": {
+          "local_id": "3837325529498261790",
+          "vertices": 2196,
+          "tris": 1184,
+          "min": [
+            -4.19,
+            2.508,
+            -3.925
+          ],
+          "max": [
+            3.526,
+            5.146,
+            3.232
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Medium_Saung_Structure_LOD0": {
+          "local_id": "6729111828541912740",
+          "vertices": 11940,
+          "tris": 6728,
+          "min": [
+            -3.915,
+            -0.035,
+            -4.811
+          ],
+          "max": [
+            3.354,
+            4.636,
+            2.88
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Medium_Saung_Structure_LOD1": {
+          "local_id": "3289498334413921054",
+          "vertices": 6108,
+          "tris": 3540,
+          "min": [
+            -3.922,
+            -0.035,
+            -4.811
+          ],
+          "max": [
+            3.354,
+            4.595,
+            2.887
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_House_Small_Rumbia": {
+      "guid": "b943b72b299a3584ab0776274ebfaa39",
+      "prefab": "1cd2f3b70afda0a4092a7656f916f738",
+      "colliders": 4,
+      "meshes": {
+        "RT_House_Small_Rumbia_Roof_LOD0": {
+          "local_id": "-8986795509126730273",
+          "vertices": 5316,
+          "tris": 2908,
+          "min": [
+            -2.342,
+            2.328,
+            -3.061
+          ],
+          "max": [
+            2.342,
+            4.236,
+            2.342
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Small_Rumbia_Roof_LOD1": {
+          "local_id": "-4288017658428070542",
+          "vertices": 1380,
+          "tris": 744,
+          "min": [
+            -2.333,
+            2.328,
+            -3.014
+          ],
+          "max": [
+            2.333,
+            4.236,
+            2.342
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Small_Rumbia_Structure_LOD0": {
+          "local_id": "3544896659207775235",
+          "vertices": 7224,
+          "tris": 4184,
+          "min": [
+            -2.114,
+            -0.037,
+            -3.661
+          ],
+          "max": [
+            2.114,
+            2.74,
+            2.089
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Small_Rumbia_Structure_LOD1": {
+          "local_id": "-7847606656541708922",
+          "vertices": 4272,
+          "tris": 2480,
+          "min": [
+            -2.114,
+            -0.037,
+            -3.661
+          ],
+          "max": [
+            2.114,
+            2.74,
+            2.089
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_House_Small_Serambi": {
+      "guid": "2365a7676db00eb4684193da9eb3ba15",
+      "prefab": "fc74dcf6f00a77e40aa17e99e66f90e1",
+      "colliders": 4,
+      "meshes": {
+        "RT_House_Small_Serambi_Roof_LOD0": {
+          "local_id": "7100950990793687325",
+          "vertices": 5040,
+          "tris": 2756,
+          "min": [
+            -2.5,
+            2.218,
+            -3.311
+          ],
+          "max": [
+            2.5,
+            4.184,
+            2.182
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Small_Serambi_Roof_LOD1": {
+          "local_id": "7449482416305359183",
+          "vertices": 1056,
+          "tris": 568,
+          "min": [
+            -2.445,
+            2.218,
+            -3.261
+          ],
+          "max": [
+            2.445,
+            4.184,
+            2.182
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Small_Serambi_Structure_LOD0": {
+          "local_id": "2060804300830359421",
+          "vertices": 7980,
+          "tris": 4544,
+          "min": [
+            -2.274,
+            -0.038,
+            -3.767
+          ],
+          "max": [
+            2.274,
+            3.795,
+            1.929
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Small_Serambi_Structure_LOD1": {
+          "local_id": "9125884135699555139",
+          "vertices": 4260,
+          "tris": 2468,
+          "min": [
+            -2.274,
+            -0.038,
+            -3.767
+          ],
+          "max": [
+            2.274,
+            3.754,
+            1.929
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_House_Stilt_Bantaran": {
+      "guid": "a5629c3f6ff9c3c408d0ae14871fc9cf",
+      "prefab": "7eea7bc0aeda48b41ae074efeadd8d48",
+      "colliders": 11,
+      "meshes": {
+        "RT_House_Stilt_Bantaran_Roof_LOD0": {
+          "local_id": "3853467966858373987",
+          "vertices": 9924,
+          "tris": 5436,
+          "min": [
+            -3.766,
+            2.401,
+            -3.211
+          ],
+          "max": [
+            2.68,
+            5.248,
+            2.557
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Stilt_Bantaran_Roof_LOD1": {
+          "local_id": "-5268180249443154321",
+          "vertices": 2196,
+          "tris": 1184,
+          "min": [
+            -3.757,
+            2.46,
+            -3.162
+          ],
+          "max": [
+            2.627,
+            5.248,
+            2.557
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Stilt_Bantaran_Structure_LOD0": {
+          "local_id": "-6707351306148375",
+          "vertices": 12660,
+          "tris": 7332,
+          "min": [
+            -3.496,
+            -0.031,
+            -4.872
+          ],
+          "max": [
+            2.454,
+            4.815,
+            2.216
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Stilt_Bantaran_Structure_LOD1": {
+          "local_id": "-2845182541329042313",
+          "vertices": 6876,
+          "tris": 3988,
+          "min": [
+            -3.492,
+            -0.031,
+            -4.872
+          ],
+          "max": [
+            2.454,
+            4.773,
+            2.212
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_House_Stilt_Muara": {
+      "guid": "be4f235b7bb0e024fa366172fbf8fd92",
+      "prefab": "0be58819ee796db41a8c371824c4e661",
+      "colliders": 10,
+      "meshes": {
+        "RT_House_Stilt_Muara_Roof_LOD0": {
+          "local_id": "2333732794532949807",
+          "vertices": 5316,
+          "tris": 2908,
+          "min": [
+            -2.772,
+            2.948,
+            -3.756
+          ],
+          "max": [
+            2.772,
+            5.014,
+            2.507
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Stilt_Muara_Roof_LOD1": {
+          "local_id": "-1591402910863480764",
+          "vertices": 1380,
+          "tris": 744,
+          "min": [
+            -2.765,
+            2.948,
+            -3.706
+          ],
+          "max": [
+            2.765,
+            5.014,
+            2.507
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Stilt_Muara_Structure_LOD0": {
+          "local_id": "6515303993630303747",
+          "vertices": 8544,
+          "tris": 4872,
+          "min": [
+            -2.544,
+            -0.032,
+            -5.168
+          ],
+          "max": [
+            2.544,
+            3.2,
+            2.254
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_House_Stilt_Muara_Structure_LOD1": {
+          "local_id": "1551196110051264152",
+          "vertices": 5040,
+          "tris": 2928,
+          "min": [
+            -2.544,
+            -0.032,
+            -5.168
+          ],
+          "max": [
+            2.544,
+            3.2,
+            2.254
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_Nursery_Bibit": {
+      "guid": "b65f4b0d2f15906449b0f7e603940f3f",
+      "prefab": "2f3c9f79184839745ae2e7e508ab54d0",
+      "colliders": 6,
+      "meshes": {
+        "RT_Nursery_Bibit_Roof_LOD0": {
+          "local_id": "-3216342320431542450",
+          "vertices": 432,
+          "tris": 228,
+          "min": [
+            -2.675,
+            2.558,
+            -2.321
+          ],
+          "max": [
+            -0.315,
+            2.823,
+            2.312
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_Nursery_Bibit_Roof_LOD1": {
+          "local_id": "-3240127062070030212",
+          "vertices": 240,
+          "tris": 128,
+          "min": [
+            -2.675,
+            2.558,
+            -2.262
+          ],
+          "max": [
+            -0.315,
+            2.823,
+            2.312
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_Nursery_Bibit_Structure_LOD0": {
+          "local_id": "4708533207056297721",
+          "vertices": 4464,
+          "tris": 2472,
+          "min": [
+            -2.592,
+            -0.016,
+            -2.123
+          ],
+          "max": [
+            2.592,
+            2.763,
+            2.173
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_Nursery_Bibit_Structure_LOD1": {
+          "local_id": "-7148234947561818809",
+          "vertices": 2736,
+          "tris": 1540,
+          "min": [
+            -2.592,
+            -0.016,
+            -2.123
+          ],
+          "max": [
+            2.592,
+            2.763,
+            2.173
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_Pavilion_Balai": {
+      "guid": "03078164e24276f44b89f5cfc10b9e37",
+      "prefab": "c34531705009dc046ab69426942a851d",
+      "colliders": 9,
+      "meshes": {
+        "RT_Pavilion_Balai_Roof_LOD0": {
+          "local_id": "-7818810544138782497",
+          "vertices": 10056,
+          "tris": 5504,
+          "min": [
+            -3.775,
+            2.888,
+            -2.902
+          ],
+          "max": [
+            3.775,
+            5.656,
+            2.902
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_Pavilion_Balai_Roof_LOD1": {
+          "local_id": "-3822221641668022367",
+          "vertices": 2280,
+          "tris": 1232,
+          "min": [
+            -3.767,
+            2.95,
+            -2.902
+          ],
+          "max": [
+            3.767,
+            5.656,
+            2.902
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_Pavilion_Balai_Structure_LOD0": {
+          "local_id": "1708856539407426807",
+          "vertices": 3312,
+          "tris": 1900,
+          "min": [
+            -3.19,
+            -0.04,
+            -2.925
+          ],
+          "max": [
+            3.19,
+            4.309,
+            2.938
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_Pavilion_Balai_Structure_LOD1": {
+          "local_id": "1377869261070453570",
+          "vertices": 2040,
+          "tris": 1184,
+          "min": [
+            -3.19,
+            -0.04,
+            -2.925
+          ],
+          "max": [
+            3.19,
+            3.001,
+            2.938
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_Sign_Balai": {
+      "guid": "7abb104bb48a2984895b3b5e2a9ffee4",
+      "prefab": "c1371a2ba59fd774eb31080812c2ba75",
+      "colliders": 0,
+      "meshes": {
+        "RT_Sign_Balai_Prop_LOD0": {
+          "local_id": "3135969111686772709",
+          "vertices": 300,
+          "tris": 172,
+          "min": [
+            -0.79,
+            -0.003,
+            -0.208
+          ],
+          "max": [
+            0.79,
+            2.18,
+            0.165
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_Sign_Jalur": {
+      "guid": "3d48c57e2a5153048909e2bd6be8d506",
+      "prefab": "af4d3966616131c4c99c0988251797cc",
+      "colliders": 0,
+      "meshes": {
+        "RT_Sign_Jalur_Prop_LOD0": {
+          "local_id": "2782383252924907442",
+          "vertices": 300,
+          "tris": 172,
+          "min": [
+            -0.79,
+            -0.003,
+            -0.208
+          ],
+          "max": [
+            0.79,
+            1.91,
+            0.165
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "RT_Store_Gudang": {
+      "guid": "168842fc26d6da64782981265d8e9cc9",
+      "prefab": "890c74314c1123c4c8c346ba18a99800",
+      "colliders": 2,
+      "meshes": {
+        "RT_Store_Gudang_Roof_LOD0": {
+          "local_id": "-6704284733769419068",
+          "vertices": 5604,
+          "tris": 3052,
+          "min": [
+            -2.042,
+            1.978,
+            -2.191
+          ],
+          "max": [
+            2.042,
+            3.479,
+            1.852
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_Store_Gudang_Roof_LOD1": {
+          "local_id": "-1496338661140950039",
+          "vertices": 1380,
+          "tris": 744,
+          "min": [
+            -2.033,
+            1.978,
+            -2.148
+          ],
+          "max": [
+            2.033,
+            3.479,
+            1.852
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_Store_Gudang_Structure_LOD0": {
+          "local_id": "-2357518172678284133",
+          "vertices": 6264,
+          "tris": 3564,
+          "min": [
+            -1.984,
+            -0.02,
+            -2.02
+          ],
+          "max": [
+            1.984,
+            2.431,
+            1.819
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "RT_Store_Gudang_Structure_LOD1": {
+          "local_id": "-2035426421520167052",
+          "vertices": 3432,
+          "tris": 1996,
+          "min": [
+            -1.984,
+            -0.02,
+            -2.02
+          ],
+          "max": [
+            1.984,
+            2.431,
+            1.819
+          ],
+          "material": "RT_Village_URP",
+          "uv0": true,
+          "normals": true,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "file": "C:\\gamedev\\ReTropica\\ArtSource\\Blender\\Architecture\\Phase-6B\\ReTropica_Village_6B.blend",
+    "bytes": 1231379,
+    "scene": "Village Architecture | Phase 6B",
+    "collections": [
+      "RT_Basket_Anyam",
+      "RT_Bench_Rendah",
+      "RT_Bench_Serambi",
+      "RT_Fence_Corner",
+      "RT_Fence_End",
+      "RT_Fence_Straight",
+      "RT_House_Medium_Kebun",
+      "RT_House_Medium_Saung",
+      "RT_House_Small_Rumbia",
+      "RT_House_Small_Serambi",
+      "RT_House_Stilt_Bantaran",
+      "RT_House_Stilt_Muara",
+      "RT_Nursery_Bibit",
+      "RT_Pavilion_Balai",
+      "RT_Sign_Balai",
+      "RT_Sign_Jalur",
+      "RT_Store_Gudang"
+    ],
+    "objects": 44,
+    "meshes": {
+      "RT_House_Small_Serambi_Structure_LOD0": {
+        "tris": 4544,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Small_Serambi_Roof_LOD0": {
+        "tris": 2756,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Small_Serambi_Structure_LOD1": {
+        "tris": 2468,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Small_Serambi_Roof_LOD1": {
+        "tris": 568,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Small_Rumbia_Structure_LOD0": {
+        "tris": 4184,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Small_Rumbia_Roof_LOD0": {
+        "tris": 2908,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Small_Rumbia_Structure_LOD1": {
+        "tris": 2480,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Small_Rumbia_Roof_LOD1": {
+        "tris": 744,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Stilt_Muara_Structure_LOD0": {
+        "tris": 4872,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Stilt_Muara_Roof_LOD0": {
+        "tris": 2908,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Stilt_Muara_Structure_LOD1": {
+        "tris": 2928,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Stilt_Muara_Roof_LOD1": {
+        "tris": 744,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Stilt_Bantaran_Structure_LOD0": {
+        "tris": 7332,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Stilt_Bantaran_Roof_LOD0": {
+        "tris": 5436,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Stilt_Bantaran_Structure_LOD1": {
+        "tris": 3988,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Stilt_Bantaran_Roof_LOD1": {
+        "tris": 1184,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Medium_Kebun_Structure_LOD0": {
+        "tris": 6320,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Medium_Kebun_Roof_LOD0": {
+        "tris": 5876,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Medium_Kebun_Structure_LOD1": {
+        "tris": 3496,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Medium_Kebun_Roof_LOD1": {
+        "tris": 1360,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Medium_Saung_Structure_LOD0": {
+        "tris": 6728,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Medium_Saung_Roof_LOD0": {
+        "tris": 5436,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Medium_Saung_Structure_LOD1": {
+        "tris": 3540,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_House_Medium_Saung_Roof_LOD1": {
+        "tris": 1184,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Pavilion_Balai_Structure_LOD0": {
+        "tris": 1900,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Pavilion_Balai_Roof_LOD0": {
+        "tris": 5504,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Pavilion_Balai_Structure_LOD1": {
+        "tris": 1184,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Pavilion_Balai_Roof_LOD1": {
+        "tris": 1232,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Nursery_Bibit_Structure_LOD0": {
+        "tris": 2472,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Nursery_Bibit_Roof_LOD0": {
+        "tris": 228,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Nursery_Bibit_Structure_LOD1": {
+        "tris": 1540,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Nursery_Bibit_Roof_LOD1": {
+        "tris": 128,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Store_Gudang_Structure_LOD0": {
+        "tris": 3564,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Store_Gudang_Roof_LOD0": {
+        "tris": 3052,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Store_Gudang_Structure_LOD1": {
+        "tris": 1996,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Store_Gudang_Roof_LOD1": {
+        "tris": 744,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Fence_Straight_Prop_LOD0": {
+        "tris": 252,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Fence_Corner_Prop_LOD0": {
+        "tris": 420,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Fence_End_Prop_LOD0": {
+        "tris": 252,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Bench_Serambi_Prop_LOD0": {
+        "tris": 420,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Bench_Rendah_Prop_LOD0": {
+        "tris": 224,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Basket_Anyam_Prop_LOD0": {
+        "tris": 1540,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Sign_Balai_Prop_LOD0": {
+        "tris": 172,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RT_Sign_Jalur_Prop_LOD0": {
+        "tris": 172,
+        "bad_edges": 0,
+        "degenerate": 0,
+        "UV0": "AtlasUV",
+        "materials": 1,
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "packed_atlas": "RT_Village_Atlas_6B",
+    "packed_texture_size": [
+      2048,
+      2048
+    ],
+    "packed_bytes": 206950,
+    "dirty": false,
+    "saved": "2026-11-26T14:16:31.593733+07:00",
+    "sha256": "932d068808ddbd7fa89ca83e5e5bd9aa57ed1f422b1014e9b7a1f28bd89c87d1",
+    "version": "5.3.0"
+  },
+  "pilot_reimport": {
+    "Assets/Models/Architecture/Phase-6B/RT_House_Small_Serambi.fbx": [
+      "770c451230450525ba58dc130d16feba34a7f226c0b630d6d0704d43559ca32f",
+      "875de85bc88f74a2e27018c0614412f5a06a687b2470bd2aace5583bd7d73e2d"
+    ],
+    "Assets/Models/Architecture/Phase-6B/RT_House_Small_Serambi.fbx.meta": [
+      "f50d0472523dbcc6dbb9701f0ac3e6751b22cb01b61c550dd2459f9b13925e4b",
+      "f50d0472523dbcc6dbb9701f0ac3e6751b22cb01b61c550dd2459f9b13925e4b"
+    ],
+    "Assets/Prefabs/Architecture/Phase-6B/RT_House_Small_Serambi.prefab": [
+      "2bb8553306f3111e97bb7ad52754fe0c37e68567fe2c376189e877f528c916b4",
+      "2bb8553306f3111e97bb7ad52754fe0c37e68567fe2c376189e877f528c916b4"
+    ],
+    "Assets/Prefabs/Architecture/Phase-6B/RT_House_Small_Serambi.prefab.meta": [
+      "d95559f4bc5de61f387bcc2463ada05d74636350b570ac4ea09a667c0e97e80d",
+      "d95559f4bc5de61f387bcc2463ada05d74636350b570ac4ea09a667c0e97e80d"
+    ],
+    "Assets/Models/Architecture/Phase-6B/RT_House_Stilt_Muara.fbx": [
+      "1e4e994ee6f34a6e3086bc28a0b2a80fd5879573972e551186d3f89f1dbce625",
+      "5368a8ae3b0cc7665436c2abf50253d21d32d3e8e0ceaa399a377f06da711074"
+    ],
+    "Assets/Models/Architecture/Phase-6B/RT_House_Stilt_Muara.fbx.meta": [
+      "84123b11196c745afc8c5843ea27b5fc1ddb6cf3d5d94139871ded2ba208ff09",
+      "84123b11196c745afc8c5843ea27b5fc1ddb6cf3d5d94139871ded2ba208ff09"
+    ],
+    "Assets/Prefabs/Architecture/Phase-6B/RT_House_Stilt_Muara.prefab": [
+      "0b21b43f81fde9d0b4347666303d1114e043a0ec3be70961688f0d256f7f2a8b",
+      "0b21b43f81fde9d0b4347666303d1114e043a0ec3be70961688f0d256f7f2a8b"
+    ],
+    "Assets/Prefabs/Architecture/Phase-6B/RT_House_Stilt_Muara.prefab.meta": [
+      "e308cebdd9d58a6d50537cf1ae9e4cd7a23c6006ded054dd9429aabd63ce39a5",
+      "e308cebdd9d58a6d50537cf1ae9e4cd7a23c6006ded054dd9429aabd63ce39a5"
+    ],
+    "Assets/Models/Architecture/Phase-6B/RT_Pavilion_Balai.fbx": [
+      "8a6e9536bfb0ee3a5bc5a06b2cf7b504ba94b55c29e9f427af98110c1cb45b12",
+      "503d584032512cba599ea824bee8ddd31798c9fd2d60ecb518af842e616c12b0"
+    ],
+    "Assets/Models/Architecture/Phase-6B/RT_Pavilion_Balai.fbx.meta": [
+      "bd7871fc6c851512f096bca74c02cc87c5f3628720ce756ad5650ab124bc6d6f",
+      "bd7871fc6c851512f096bca74c02cc87c5f3628720ce756ad5650ab124bc6d6f"
+    ],
+    "Assets/Prefabs/Architecture/Phase-6B/RT_Pavilion_Balai.prefab": [
+      "6c343e367429d2fa29a4f2c889428bcb01be7177070dc5eb6025fd17bc9f995c",
+      "6c343e367429d2fa29a4f2c889428bcb01be7177070dc5eb6025fd17bc9f995c"
+    ],
+    "Assets/Prefabs/Architecture/Phase-6B/RT_Pavilion_Balai.prefab.meta": [
+      "a4e996d9e117c6ffab691428d7da9ce3847633c91c53debf9626b34f58543552",
+      "a4e996d9e117c6ffab691428d7da9ce3847633c91c53debf9626b34f58543552"
+    ],
+    "Assets/Models/Architecture/Phase-6B/RT_Fence_Straight.fbx": [
+      "15b9b558c94e163c3034fd31e41b7c4430e3f2a0cc35008f39fa314def9f7733",
+      "e89cd4afd4c73358d0c4a7fa3d378b2878a0a12f9c274919ff82d1b94144aef4"
+    ],
+    "Assets/Models/Architecture/Phase-6B/RT_Fence_Straight.fbx.meta": [
+      "d0026897c04b768211df41885bedb68f0fc71bc31f2567a2c9448ba2a5bddc87",
+      "d0026897c04b768211df41885bedb68f0fc71bc31f2567a2c9448ba2a5bddc87"
+    ],
+    "Assets/Prefabs/Architecture/Phase-6B/RT_Fence_Straight.prefab": [
+      "218d9c2bf11b25d5d52d16674ce0b0345729a8b18ad6b8e2ecdcbee5082692aa",
+      "218d9c2bf11b25d5d52d16674ce0b0345729a8b18ad6b8e2ecdcbee5082692aa"
+    ],
+    "Assets/Prefabs/Architecture/Phase-6B/RT_Fence_Straight.prefab.meta": [
+      "854fd0a5a434b12137298f2874c3c75bb82274113250d268b0039cf31fa17165",
+      "854fd0a5a434b12137298f2874c3c75bb82274113250d268b0039cf31fa17165"
+    ],
+    "Assets/Models/Architecture/Phase-6B/RT_Basket_Anyam.fbx": [
+      "a4ba58b8f929b6977397ffa3c2defb68db7e3ca19ac6d5c6e9ceaed788b52335",
+      "40fe51593fc4f4e820128e4213cdf709e67a04a2f5ad0f1f8ff53ebf8bc13c39"
+    ],
+    "Assets/Models/Architecture/Phase-6B/RT_Basket_Anyam.fbx.meta": [
+      "f2ca645dbe54ca0dddb9a5ce02a3cbf97c50179746fa10acd5a972b634c76b30",
+      "f2ca645dbe54ca0dddb9a5ce02a3cbf97c50179746fa10acd5a972b634c76b30"
+    ],
+    "Assets/Prefabs/Architecture/Phase-6B/RT_Basket_Anyam.prefab": [
+      "77a01f53fa5069b0c909009294c593aa8183ee3cf2d2ed11df499985bc7c1901",
+      "77a01f53fa5069b0c909009294c593aa8183ee3cf2d2ed11df499985bc7c1901"
+    ],
+    "Assets/Prefabs/Architecture/Phase-6B/RT_Basket_Anyam.prefab.meta": [
+      "741594f222bda29e53d02e5c68990901e1a1c0a04a5540b4f46308c716c15a13",
+      "741594f222bda29e53d02e5c68990901e1a1c0a04a5540b4f46308c716c15a13"
+    ]
+  },
+  "lod": "RT_House_Medium_Kebun | 0.245 -> 0.345 | 33a36f13bd6289c4097341be350a256c\nRT_House_Medium_Saung | 0.245 -> 0.345 | b35644a44c67424479219ea5710765fa\nRT_House_Small_Rumbia | 0.245 -> 0.345 | 1cd2f3b70afda0a4092a7656f916f738\nRT_House_Small_Serambi | 0.245 -> 0.345 | fc74dcf6f00a77e40aa17e99e66f90e1\nRT_House_Stilt_Bantaran | 0.245 -> 0.345 | 7eea7bc0aeda48b41ae074efeadd8d48\nRT_House_Stilt_Muara | 0.245 -> 0.345 | 0be58819ee796db41a8c371824c4e661\nRT_Nursery_Bibit | 0.245 -> 0.345 | 2f3c9f79184839745ae2e7e508ab54d0\nRT_Pavilion_Balai | 0.245 -> 0.345 | c34531705009dc046ab69426942a851d\nRT_Store_Gudang | 0.245 -> 0.345 | 890c74314c1123c4c8c346ba18a99800\n"
+}

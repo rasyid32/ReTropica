@@ -1,0 +1,2096 @@
+{
+  "rigs": {
+    "scene": "ReTropica | Rigged 6E release.001",
+    "actors": {
+      "Player": {
+        "bone_count": 27,
+        "deform": 23,
+        "parts": {
+          "Body": {
+            "vertices": 1644,
+            "triangles": 3172,
+            "max_influences": 4,
+            "unweighted": 0,
+            "max_error": 4.0512531995773315e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Clothing": {
+            "vertices": 598,
+            "triangles": 1128,
+            "max_influences": 2,
+            "unweighted": 0,
+            "max_error": 2.9802322387695312e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Hair": {
+            "vertices": 451,
+            "triangles": 874,
+            "max_influences": 1,
+            "unweighted": 0,
+            "max_error": 0.0,
+            "uv": "ReTropica_Atlas"
+          }
+        },
+        "data": {
+          "height": 1.45,
+          "hip": 0.61625,
+          "chin": 0.97852,
+          "shoulder": 0.89652,
+          "child": false,
+          "feet": {
+            "L": 0.09544284299015998,
+            "R": -0.09544284299015998
+          }
+        },
+        "group": "Player",
+        "mesh_offset": [
+          -4.550000190734863,
+          0.0,
+          0.0
+        ],
+        "stress": {
+          "reach": {
+            "body_span_height": 1.309,
+            "p95_edge_stretch": 1.028,
+            "max_edge_stretch": 3.531,
+            "max_right_grip_height": 0.949
+          },
+          "strike": {
+            "body_span_height": 1.2725,
+            "p95_edge_stretch": 1.095,
+            "max_edge_stretch": 5.19,
+            "max_right_grip_height": 1.14
+          },
+          "rake": {
+            "body_span_height": 1.1972,
+            "p95_edge_stretch": 1.127,
+            "max_edge_stretch": 3.851,
+            "max_right_grip_height": 0.667
+          },
+          "bend": {
+            "body_span_height": 1.1219,
+            "p95_edge_stretch": 1.142,
+            "max_edge_stretch": 3.663,
+            "max_right_grip_height": 0.528
+          },
+          "seat": {
+            "body_span_height": 1.1231,
+            "p95_edge_stretch": 1.066,
+            "max_edge_stretch": 2.833,
+            "max_right_grip_height": 0.515
+          },
+          "stride": {
+            "body_span_height": 1.2221,
+            "p95_edge_stretch": 1.113,
+            "max_edge_stretch": 2.887,
+            "max_right_grip_height": 0.603
+          },
+          "run": {
+            "body_span_height": 1.3063,
+            "p95_edge_stretch": 1.038,
+            "max_edge_stretch": 1.713,
+            "max_right_grip_height": 0.575
+          },
+          "jump": {
+            "body_span_height": 1.3034,
+            "p95_edge_stretch": 1.059,
+            "max_edge_stretch": 1.732,
+            "max_right_grip_height": 0.823
+          }
+        },
+        "fbx": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6E\\Player\\RT6E_Player.fbx"
+      },
+      "Worker01": {
+        "bone_count": 27,
+        "deform": 23,
+        "parts": {
+          "Body": {
+            "vertices": 1327,
+            "triangles": 2566,
+            "max_influences": 4,
+            "unweighted": 0,
+            "max_error": 4.470348358154297e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Clothing": {
+            "vertices": 246,
+            "triangles": 464,
+            "max_influences": 2,
+            "unweighted": 0,
+            "max_error": 2.9802322387695312e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Hair": {
+            "vertices": 364,
+            "triangles": 720,
+            "max_influences": 1,
+            "unweighted": 0,
+            "max_error": 0.0,
+            "uv": "ReTropica_Atlas"
+          }
+        },
+        "data": {
+          "height": 1.5,
+          "hip": 0.6375,
+          "chin": 1.0651899999999999,
+          "shoulder": 0.9831899999999999,
+          "child": false,
+          "feet": {
+            "L": 0.11466181829571724,
+            "R": -0.11466181829571724
+          }
+        },
+        "group": "Restoration Workers",
+        "mesh_offset": [
+          -3.640000104904175,
+          0.0,
+          0.0
+        ],
+        "stress": {
+          "reach": {
+            "body_span_height": 1.2931,
+            "p95_edge_stretch": 1.032,
+            "max_edge_stretch": 3.573,
+            "max_right_grip_height": 1.035
+          },
+          "strike": {
+            "body_span_height": 1.2574,
+            "p95_edge_stretch": 1.101,
+            "max_edge_stretch": 5.3,
+            "max_right_grip_height": 1.226
+          },
+          "rake": {
+            "body_span_height": 1.2015,
+            "p95_edge_stretch": 1.135,
+            "max_edge_stretch": 3.902,
+            "max_right_grip_height": 0.761
+          },
+          "bend": {
+            "body_span_height": 1.147,
+            "p95_edge_stretch": 1.166,
+            "max_edge_stretch": 3.425,
+            "max_right_grip_height": 0.625
+          },
+          "seat": {
+            "body_span_height": 1.0993,
+            "p95_edge_stretch": 1.055,
+            "max_edge_stretch": 2.68,
+            "max_right_grip_height": 0.557
+          },
+          "stride": {
+            "body_span_height": 1.2056,
+            "p95_edge_stretch": 1.125,
+            "max_edge_stretch": 2.911,
+            "max_right_grip_height": 0.689
+          },
+          "run": {
+            "body_span_height": 1.2902,
+            "p95_edge_stretch": 1.038,
+            "max_edge_stretch": 1.702,
+            "max_right_grip_height": 0.662
+          },
+          "jump": {
+            "body_span_height": 1.2877,
+            "p95_edge_stretch": 1.066,
+            "max_edge_stretch": 1.716,
+            "max_right_grip_height": 0.91
+          }
+        },
+        "fbx": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6E\\RestorationWorkers\\RT6E_Worker01.fbx"
+      },
+      "Worker02": {
+        "bone_count": 27,
+        "deform": 23,
+        "parts": {
+          "Body": {
+            "vertices": 1327,
+            "triangles": 2566,
+            "max_influences": 4,
+            "unweighted": 0,
+            "max_error": 4.0978193283081055e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Clothing": {
+            "vertices": 228,
+            "triangles": 432,
+            "max_influences": 2,
+            "unweighted": 0,
+            "max_error": 2.9802322387695312e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Hair": {
+            "vertices": 238,
+            "triangles": 464,
+            "max_influences": 1,
+            "unweighted": 0,
+            "max_error": 0.0,
+            "uv": "ReTropica_Atlas"
+          }
+        },
+        "data": {
+          "height": 1.46,
+          "hip": 0.6204999999999999,
+          "chin": 1.0194,
+          "shoulder": 0.9374000000000001,
+          "child": false,
+          "feet": {
+            "L": 0.09435180872678757,
+            "R": -0.09435180872678757
+          }
+        },
+        "group": "Restoration Workers",
+        "mesh_offset": [
+          -2.7300000190734863,
+          0.0,
+          0.0
+        ],
+        "stress": {
+          "reach": {
+            "body_span_height": 1.3193,
+            "p95_edge_stretch": 1.03,
+            "max_edge_stretch": 3.551,
+            "max_right_grip_height": 0.989
+          },
+          "strike": {
+            "body_span_height": 1.2825,
+            "p95_edge_stretch": 1.1,
+            "max_edge_stretch": 5.245,
+            "max_right_grip_height": 1.181
+          },
+          "rake": {
+            "body_span_height": 1.2079,
+            "p95_edge_stretch": 1.132,
+            "max_edge_stretch": 3.876,
+            "max_right_grip_height": 0.712
+          },
+          "bend": {
+            "body_span_height": 1.1336,
+            "p95_edge_stretch": 1.163,
+            "max_edge_stretch": 3.506,
+            "max_right_grip_height": 0.575
+          },
+          "seat": {
+            "body_span_height": 1.1318,
+            "p95_edge_stretch": 1.062,
+            "max_edge_stretch": 2.725,
+            "max_right_grip_height": 0.53
+          },
+          "stride": {
+            "body_span_height": 1.232,
+            "p95_edge_stretch": 1.128,
+            "max_edge_stretch": 2.901,
+            "max_right_grip_height": 0.644
+          },
+          "run": {
+            "body_span_height": 1.3165,
+            "p95_edge_stretch": 1.039,
+            "max_edge_stretch": 1.712,
+            "max_right_grip_height": 0.616
+          },
+          "jump": {
+            "body_span_height": 1.3134,
+            "p95_edge_stretch": 1.066,
+            "max_edge_stretch": 1.726,
+            "max_right_grip_height": 0.864
+          }
+        },
+        "fbx": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6E\\RestorationWorkers\\RT6E_Worker02.fbx"
+      },
+      "Worker03": {
+        "bone_count": 27,
+        "deform": 23,
+        "parts": {
+          "Body": {
+            "vertices": 1327,
+            "triangles": 2566,
+            "max_influences": 4,
+            "unweighted": 0,
+            "max_error": 4.17931005358696e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Clothing": {
+            "vertices": 312,
+            "triangles": 592,
+            "max_influences": 2,
+            "unweighted": 0,
+            "max_error": 2.9802322387695312e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Hair": {
+            "vertices": 146,
+            "triangles": 288,
+            "max_influences": 1,
+            "unweighted": 0,
+            "max_error": 0.0,
+            "uv": "ReTropica_Atlas"
+          }
+        },
+        "data": {
+          "height": 1.63,
+          "hip": 0.69275,
+          "chin": 1.17396,
+          "shoulder": 1.0919599999999998,
+          "child": false,
+          "feet": {
+            "L": 0.15462334483861923,
+            "R": -0.15462334483861923
+          }
+        },
+        "group": "Restoration Workers",
+        "mesh_offset": [
+          -1.8200000524520874,
+          0.0,
+          0.0
+        ],
+        "stress": {
+          "reach": {
+            "body_span_height": 1.4896,
+            "p95_edge_stretch": 1.037,
+            "max_edge_stretch": 3.691,
+            "max_right_grip_height": 1.147
+          },
+          "strike": {
+            "body_span_height": 1.4531,
+            "p95_edge_stretch": 1.09,
+            "max_edge_stretch": 5.505,
+            "max_right_grip_height": 1.336
+          },
+          "rake": {
+            "body_span_height": 1.3779,
+            "p95_edge_stretch": 1.126,
+            "max_edge_stretch": 4.008,
+            "max_right_grip_height": 0.875
+          },
+          "bend": {
+            "body_span_height": 1.3021,
+            "p95_edge_stretch": 1.156,
+            "max_edge_stretch": 3.43,
+            "max_right_grip_height": 0.742
+          },
+          "seat": {
+            "body_span_height": 1.2761,
+            "p95_edge_stretch": 1.059,
+            "max_edge_stretch": 2.739,
+            "max_right_grip_height": 0.637
+          },
+          "stride": {
+            "body_span_height": 1.4009,
+            "p95_edge_stretch": 1.118,
+            "max_edge_stretch": 2.926,
+            "max_right_grip_height": 0.798
+          },
+          "run": {
+            "body_span_height": 1.4866,
+            "p95_edge_stretch": 1.038,
+            "max_edge_stretch": 1.676,
+            "max_right_grip_height": 0.772
+          },
+          "jump": {
+            "body_span_height": 1.4837,
+            "p95_edge_stretch": 1.056,
+            "max_edge_stretch": 1.657,
+            "max_right_grip_height": 1.02
+          }
+        },
+        "fbx": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6E\\RestorationWorkers\\RT6E_Worker03.fbx"
+      },
+      "Worker04": {
+        "bone_count": 27,
+        "deform": 23,
+        "parts": {
+          "Body": {
+            "vertices": 1327,
+            "triangles": 2566,
+            "max_influences": 4,
+            "unweighted": 0,
+            "max_error": 4.941830411553383e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Clothing": {
+            "vertices": 228,
+            "triangles": 432,
+            "max_influences": 2,
+            "unweighted": 0,
+            "max_error": 2.9802322387695312e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Hair": {
+            "vertices": 331,
+            "triangles": 638,
+            "max_influences": 1,
+            "unweighted": 0,
+            "max_error": 0.0,
+            "uv": "ReTropica_Atlas"
+          }
+        },
+        "data": {
+          "height": 1.49,
+          "hip": 0.63325,
+          "chin": 1.04361,
+          "shoulder": 0.96161,
+          "child": false,
+          "feet": {
+            "L": 0.06535872146487236,
+            "R": -0.06535872146487236
+          }
+        },
+        "group": "Restoration Workers",
+        "mesh_offset": [
+          -0.9100000262260437,
+          0.0,
+          0.0
+        ],
+        "stress": {
+          "reach": {
+            "body_span_height": 1.349,
+            "p95_edge_stretch": 1.029,
+            "max_edge_stretch": 3.503,
+            "max_right_grip_height": 1.014
+          },
+          "strike": {
+            "body_span_height": 1.3114,
+            "p95_edge_stretch": 1.098,
+            "max_edge_stretch": 5.119,
+            "max_right_grip_height": 1.204
+          },
+          "rake": {
+            "body_span_height": 1.2346,
+            "p95_edge_stretch": 1.135,
+            "max_edge_stretch": 3.806,
+            "max_right_grip_height": 0.731
+          },
+          "bend": {
+            "body_span_height": 1.1585,
+            "p95_edge_stretch": 1.157,
+            "max_edge_stretch": 3.426,
+            "max_right_grip_height": 0.595
+          },
+          "seat": {
+            "body_span_height": 1.157,
+            "p95_edge_stretch": 1.074,
+            "max_edge_stretch": 2.574,
+            "max_right_grip_height": 0.541
+          },
+          "stride": {
+            "body_span_height": 1.2613,
+            "p95_edge_stretch": 1.129,
+            "max_edge_stretch": 2.899,
+            "max_right_grip_height": 0.668
+          },
+          "run": {
+            "body_span_height": 1.3462,
+            "p95_edge_stretch": 1.04,
+            "max_edge_stretch": 1.729,
+            "max_right_grip_height": 0.64
+          },
+          "jump": {
+            "body_span_height": 1.3429,
+            "p95_edge_stretch": 1.066,
+            "max_edge_stretch": 1.778,
+            "max_right_grip_height": 0.888
+          }
+        },
+        "fbx": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6E\\RestorationWorkers\\RT6E_Worker04.fbx"
+      },
+      "Villager01": {
+        "bone_count": 29,
+        "deform": 25,
+        "parts": {
+          "Body": {
+            "vertices": 1373,
+            "triangles": 2650,
+            "max_influences": 4,
+            "unweighted": 0,
+            "max_error": 4.062894731760025e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Clothing": {
+            "vertices": 348,
+            "triangles": 656,
+            "max_influences": 2,
+            "unweighted": 0,
+            "max_error": 2.9802322387695312e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Hair": {
+            "vertices": 475,
+            "triangles": 906,
+            "max_influences": 2,
+            "unweighted": 0,
+            "max_error": 2.9802322387695312e-08,
+            "uv": "ReTropica_Atlas"
+          }
+        },
+        "data": {
+          "height": 1.44,
+          "hip": 0.612,
+          "chin": 0.9916799999999999,
+          "shoulder": 0.9096799999999999,
+          "child": false,
+          "feet": {
+            "L": 0.09370622768998146,
+            "R": -0.09370622768998146
+          }
+        },
+        "group": "Female Villagers",
+        "mesh_offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "stress": {
+          "reach": {
+            "body_span_height": 1.2992,
+            "p95_edge_stretch": 1.03,
+            "max_edge_stretch": 3.507,
+            "max_right_grip_height": 0.962
+          },
+          "strike": {
+            "body_span_height": 1.2622,
+            "p95_edge_stretch": 1.101,
+            "max_edge_stretch": 5.129,
+            "max_right_grip_height": 1.153
+          },
+          "rake": {
+            "body_span_height": 1.1864,
+            "p95_edge_stretch": 1.139,
+            "max_edge_stretch": 3.815,
+            "max_right_grip_height": 0.678
+          },
+          "bend": {
+            "body_span_height": 1.1114,
+            "p95_edge_stretch": 1.154,
+            "max_edge_stretch": 3.55,
+            "max_right_grip_height": 0.541
+          },
+          "seat": {
+            "body_span_height": 1.1147,
+            "p95_edge_stretch": 1.072,
+            "max_edge_stretch": 2.686,
+            "max_right_grip_height": 0.513
+          },
+          "stride": {
+            "body_span_height": 1.212,
+            "p95_edge_stretch": 1.128,
+            "max_edge_stretch": 2.891,
+            "max_right_grip_height": 0.616
+          },
+          "run": {
+            "body_span_height": 1.2964,
+            "p95_edge_stretch": 1.04,
+            "max_edge_stretch": 1.716,
+            "max_right_grip_height": 0.588
+          },
+          "jump": {
+            "body_span_height": 1.2931,
+            "p95_edge_stretch": 1.066,
+            "max_edge_stretch": 1.763,
+            "max_right_grip_height": 0.836
+          }
+        },
+        "fbx": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6E\\FemaleVillagers\\RT6E_Villager01.fbx"
+      },
+      "Villager02": {
+        "bone_count": 27,
+        "deform": 23,
+        "parts": {
+          "Body": {
+            "vertices": 1327,
+            "triangles": 2566,
+            "max_influences": 4,
+            "unweighted": 0,
+            "max_error": 4.17931005358696e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Clothing": {
+            "vertices": 286,
+            "triangles": 544,
+            "max_influences": 2,
+            "unweighted": 0,
+            "max_error": 2.9802322387695312e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Hair": {
+            "vertices": 364,
+            "triangles": 700,
+            "max_influences": 1,
+            "unweighted": 0,
+            "max_error": 0.0,
+            "uv": "ReTropica_Atlas"
+          }
+        },
+        "data": {
+          "height": 1.42,
+          "hip": 0.6034999999999999,
+          "chin": 0.9832599999999999,
+          "shoulder": 0.90126,
+          "child": false,
+          "feet": {
+            "L": 0.07519739121198654,
+            "R": -0.07519739121198654
+          }
+        },
+        "group": "Female Villagers",
+        "mesh_offset": [
+          0.9100000262260437,
+          0.0,
+          0.0
+        ],
+        "stress": {
+          "reach": {
+            "body_span_height": 1.2792,
+            "p95_edge_stretch": 1.029,
+            "max_edge_stretch": 3.5,
+            "max_right_grip_height": 0.954
+          },
+          "strike": {
+            "body_span_height": 1.2423,
+            "p95_edge_stretch": 1.1,
+            "max_edge_stretch": 5.108,
+            "max_right_grip_height": 1.144
+          },
+          "rake": {
+            "body_span_height": 1.1678,
+            "p95_edge_stretch": 1.141,
+            "max_edge_stretch": 3.802,
+            "max_right_grip_height": 0.669
+          },
+          "bend": {
+            "body_span_height": 1.094,
+            "p95_edge_stretch": 1.154,
+            "max_edge_stretch": 3.537,
+            "max_right_grip_height": 0.532
+          },
+          "seat": {
+            "body_span_height": 1.098,
+            "p95_edge_stretch": 1.076,
+            "max_edge_stretch": 2.652,
+            "max_right_grip_height": 0.505
+          },
+          "stride": {
+            "body_span_height": 1.1923,
+            "p95_edge_stretch": 1.129,
+            "max_edge_stretch": 2.891,
+            "max_right_grip_height": 0.608
+          },
+          "run": {
+            "body_span_height": 1.2765,
+            "p95_edge_stretch": 1.041,
+            "max_edge_stretch": 1.735,
+            "max_right_grip_height": 0.579
+          },
+          "jump": {
+            "body_span_height": 1.2733,
+            "p95_edge_stretch": 1.067,
+            "max_edge_stretch": 1.773,
+            "max_right_grip_height": 0.827
+          }
+        },
+        "fbx": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6E\\FemaleVillagers\\RT6E_Villager02.fbx"
+      },
+      "Villager03": {
+        "bone_count": 27,
+        "deform": 23,
+        "parts": {
+          "Body": {
+            "vertices": 1327,
+            "triangles": 2566,
+            "max_influences": 4,
+            "unweighted": 0,
+            "max_error": 3.7369318306446075e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Clothing": {
+            "vertices": 286,
+            "triangles": 544,
+            "max_influences": 2,
+            "unweighted": 0,
+            "max_error": 2.9802322387695312e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Hair": {
+            "vertices": 432,
+            "triangles": 848,
+            "max_influences": 1,
+            "unweighted": 0,
+            "max_error": 0.0,
+            "uv": "ReTropica_Atlas"
+          }
+        },
+        "data": {
+          "height": 1.49,
+          "hip": 0.63325,
+          "chin": 1.0358899999999998,
+          "shoulder": 0.9538899999999998,
+          "child": false,
+          "feet": {
+            "L": 0.10880638867616653,
+            "R": -0.10880638867616653
+          }
+        },
+        "group": "Female Villagers",
+        "mesh_offset": [
+          1.8200000524520874,
+          0.0,
+          0.0
+        ],
+        "stress": {
+          "reach": {
+            "body_span_height": 1.2797,
+            "p95_edge_stretch": 1.03,
+            "max_edge_stretch": 3.546,
+            "max_right_grip_height": 1.006
+          },
+          "strike": {
+            "body_span_height": 1.2435,
+            "p95_edge_stretch": 1.102,
+            "max_edge_stretch": 5.233,
+            "max_right_grip_height": 1.197
+          },
+          "rake": {
+            "body_span_height": 1.184,
+            "p95_edge_stretch": 1.137,
+            "max_edge_stretch": 3.87,
+            "max_right_grip_height": 0.728
+          },
+          "bend": {
+            "body_span_height": 1.126,
+            "p95_edge_stretch": 1.163,
+            "max_edge_stretch": 3.496,
+            "max_right_grip_height": 0.591
+          },
+          "seat": {
+            "body_span_height": 1.0875,
+            "p95_edge_stretch": 1.06,
+            "max_edge_stretch": 2.716,
+            "max_right_grip_height": 0.543
+          },
+          "stride": {
+            "body_span_height": 1.1922,
+            "p95_edge_stretch": 1.126,
+            "max_edge_stretch": 2.901,
+            "max_right_grip_height": 0.66
+          },
+          "run": {
+            "body_span_height": 1.2769,
+            "p95_edge_stretch": 1.039,
+            "max_edge_stretch": 1.705,
+            "max_right_grip_height": 0.633
+          },
+          "jump": {
+            "body_span_height": 1.2741,
+            "p95_edge_stretch": 1.067,
+            "max_edge_stretch": 1.73,
+            "max_right_grip_height": 0.881
+          }
+        },
+        "fbx": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6E\\FemaleVillagers\\RT6E_Villager03.fbx"
+      },
+      "Villager04": {
+        "bone_count": 27,
+        "deform": 23,
+        "parts": {
+          "Body": {
+            "vertices": 1511,
+            "triangles": 2902,
+            "max_influences": 4,
+            "unweighted": 0,
+            "max_error": 4.17931005358696e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Clothing": {
+            "vertices": 286,
+            "triangles": 544,
+            "max_influences": 2,
+            "unweighted": 0,
+            "max_error": 2.9802322387695312e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Hair": {
+            "vertices": 364,
+            "triangles": 700,
+            "max_influences": 1,
+            "unweighted": 0,
+            "max_error": 0.0,
+            "uv": "ReTropica_Atlas"
+          }
+        },
+        "data": {
+          "height": 1.38,
+          "hip": 0.5864999999999999,
+          "chin": 0.9413299999999998,
+          "shoulder": 0.8593299999999998,
+          "child": false,
+          "feet": {
+            "L": 0.10380958512425423,
+            "R": -0.10380958512425423
+          }
+        },
+        "group": "Female Villagers",
+        "mesh_offset": [
+          2.7300000190734863,
+          0.0,
+          0.0
+        ],
+        "stress": {
+          "reach": {
+            "body_span_height": 1.2394,
+            "p95_edge_stretch": 1.029,
+            "max_edge_stretch": 3.501,
+            "max_right_grip_height": 0.912
+          },
+          "strike": {
+            "body_span_height": 1.2033,
+            "p95_edge_stretch": 1.103,
+            "max_edge_stretch": 5.111,
+            "max_right_grip_height": 1.102
+          },
+          "rake": {
+            "body_span_height": 1.1304,
+            "p95_edge_stretch": 1.145,
+            "max_edge_stretch": 3.806,
+            "max_right_grip_height": 0.626
+          },
+          "bend": {
+            "body_span_height": 1.0583,
+            "p95_edge_stretch": 1.152,
+            "max_edge_stretch": 3.654,
+            "max_right_grip_height": 0.488
+          },
+          "seat": {
+            "body_span_height": 1.0643,
+            "p95_edge_stretch": 1.075,
+            "max_edge_stretch": 2.743,
+            "max_right_grip_height": 0.483
+          },
+          "stride": {
+            "body_span_height": 1.1531,
+            "p95_edge_stretch": 1.128,
+            "max_edge_stretch": 2.884,
+            "max_right_grip_height": 0.566
+          },
+          "run": {
+            "body_span_height": 1.2367,
+            "p95_edge_stretch": 1.041,
+            "max_edge_stretch": 1.724,
+            "max_right_grip_height": 0.537
+          },
+          "jump": {
+            "body_span_height": 1.2337,
+            "p95_edge_stretch": 1.066,
+            "max_edge_stretch": 1.764,
+            "max_right_grip_height": 0.785
+          }
+        },
+        "fbx": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6E\\FemaleVillagers\\RT6E_Villager04.fbx"
+      },
+      "Child01": {
+        "bone_count": 27,
+        "deform": 23,
+        "parts": {
+          "Body": {
+            "vertices": 1414,
+            "triangles": 2712,
+            "max_influences": 4,
+            "unweighted": 0,
+            "max_error": 3.725290298461914e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Clothing": {
+            "vertices": 156,
+            "triangles": 292,
+            "max_influences": 3,
+            "unweighted": 0,
+            "max_error": 2.9802322387695312e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Hair": {
+            "vertices": 268,
+            "triangles": 516,
+            "max_influences": 1,
+            "unweighted": 0,
+            "max_error": 0.0,
+            "uv": "ReTropica_Atlas"
+          }
+        },
+        "data": {
+          "height": 1.08,
+          "hip": 0.44496,
+          "chin": 0.6567700000000001,
+          "shoulder": 0.5747700000000001,
+          "child": true,
+          "feet": {
+            "L": 0.05740875868420852,
+            "R": -0.05740875868420852
+          }
+        },
+        "group": "Children",
+        "mesh_offset": [
+          3.640000104904175,
+          0.0,
+          0.0
+        ],
+        "stress": {
+          "reach": {
+            "body_span_height": 0.9483,
+            "p95_edge_stretch": 1.019,
+            "max_edge_stretch": 1.538,
+            "max_right_grip_height": 0.622
+          },
+          "strike": {
+            "body_span_height": 0.9132,
+            "p95_edge_stretch": 1.103,
+            "max_edge_stretch": 1.727,
+            "max_right_grip_height": 0.771
+          },
+          "rake": {
+            "body_span_height": 0.8418,
+            "p95_edge_stretch": 1.131,
+            "max_edge_stretch": 1.573,
+            "max_right_grip_height": 0.319
+          },
+          "bend": {
+            "body_span_height": 0.7821,
+            "p95_edge_stretch": 1.167,
+            "max_edge_stretch": 1.742,
+            "max_right_grip_height": 0.247
+          },
+          "seat": {
+            "body_span_height": 0.8064,
+            "p95_edge_stretch": 1.09,
+            "max_edge_stretch": 1.844,
+            "max_right_grip_height": 0.345
+          },
+          "stride": {
+            "body_span_height": 0.8655,
+            "p95_edge_stretch": 1.12,
+            "max_edge_stretch": 1.856,
+            "max_right_grip_height": 0.331
+          },
+          "run": {
+            "body_span_height": 0.9456,
+            "p95_edge_stretch": 1.047,
+            "max_edge_stretch": 1.698,
+            "max_right_grip_height": 0.303
+          },
+          "jump": {
+            "body_span_height": 0.9409,
+            "p95_edge_stretch": 1.064,
+            "max_edge_stretch": 1.473,
+            "max_right_grip_height": 0.548
+          }
+        },
+        "fbx": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6E\\Children\\RT6E_Child01.fbx"
+      },
+      "Child02": {
+        "bone_count": 27,
+        "deform": 23,
+        "parts": {
+          "Body": {
+            "vertices": 1414,
+            "triangles": 2712,
+            "max_influences": 4,
+            "unweighted": 0,
+            "max_error": 4.1443854570388794e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Clothing": {
+            "vertices": 262,
+            "triangles": 492,
+            "max_influences": 3,
+            "unweighted": 0,
+            "max_error": 2.9802322387695312e-08,
+            "uv": "ReTropica_Atlas"
+          },
+          "Hair": {
+            "vertices": 334,
+            "triangles": 640,
+            "max_influences": 1,
+            "unweighted": 0,
+            "max_error": 0.0,
+            "uv": "ReTropica_Atlas"
+          }
+        },
+        "data": {
+          "height": 1.01,
+          "hip": 0.41612,
+          "chin": 0.5944900000000001,
+          "shoulder": 0.5124900000000001,
+          "child": true,
+          "feet": {
+            "L": 0.06304108172655105,
+            "R": -0.06304108172655105
+          }
+        },
+        "group": "Children",
+        "mesh_offset": [
+          4.550000190734863,
+          0.0,
+          0.0
+        ],
+        "stress": {
+          "reach": {
+            "body_span_height": 0.8784,
+            "p95_edge_stretch": 1.025,
+            "max_edge_stretch": 3.761,
+            "max_right_grip_height": 0.559
+          },
+          "strike": {
+            "body_span_height": 0.8425,
+            "p95_edge_stretch": 1.128,
+            "max_edge_stretch": 4.906,
+            "max_right_grip_height": 0.705
+          },
+          "rake": {
+            "body_span_height": 0.7789,
+            "p95_edge_stretch": 1.18,
+            "max_edge_stretch": 3.077,
+            "max_right_grip_height": 0.258
+          },
+          "bend": {
+            "body_span_height": 0.7243,
+            "p95_edge_stretch": 1.207,
+            "max_edge_stretch": 2.5,
+            "max_right_grip_height": 0.189
+          },
+          "seat": {
+            "body_span_height": 0.7459,
+            "p95_edge_stretch": 1.136,
+            "max_edge_stretch": 3.395,
+            "max_right_grip_height": 0.314
+          },
+          "stride": {
+            "body_span_height": 0.798,
+            "p95_edge_stretch": 1.147,
+            "max_edge_stretch": 3.16,
+            "max_right_grip_height": 0.268
+          },
+          "run": {
+            "body_span_height": 0.8758,
+            "p95_edge_stretch": 1.057,
+            "max_edge_stretch": 1.731,
+            "max_right_grip_height": 0.241
+          },
+          "jump": {
+            "body_span_height": 0.871,
+            "p95_edge_stretch": 1.082,
+            "max_edge_stretch": 1.99,
+            "max_right_grip_height": 0.485
+          }
+        },
+        "fbx": "C:\\gamedev\\ReTropica\\Assets\\Models\\Characters\\Phase-6E\\Children\\RT6E_Child02.fbx"
+      }
+    },
+    "clips": {
+      "Player_Idle": {
+        "role": "Player",
+        "actor": "Player",
+        "frames": 85,
+        "loop": true,
+        "seconds": 2.8
+      },
+      "Player_Walk": {
+        "role": "Player",
+        "actor": "Player",
+        "frames": 21,
+        "loop": true,
+        "seconds": 0.6666666666666666
+      },
+      "Player_Scan": {
+        "role": "Player",
+        "actor": "Player",
+        "frames": 49,
+        "loop": false,
+        "seconds": 1.6
+      },
+      "Player_HoldingScanner": {
+        "role": "Player",
+        "actor": "Player",
+        "frames": 69,
+        "loop": true,
+        "seconds": 2.2666666666666666
+      },
+      "Player_LookAround": {
+        "role": "Player",
+        "actor": "Player",
+        "frames": 91,
+        "loop": false,
+        "seconds": 3.0
+      },
+      "Worker_Idle": {
+        "role": "Workers",
+        "actor": "Worker01",
+        "frames": 95,
+        "loop": true,
+        "seconds": 3.1333333333333333
+      },
+      "Worker_Walk": {
+        "role": "Workers",
+        "actor": "Worker01",
+        "frames": 29,
+        "loop": true,
+        "seconds": 0.9333333333333333
+      },
+      "Worker_CarryTools": {
+        "role": "Workers",
+        "actor": "Worker01",
+        "frames": 31,
+        "loop": true,
+        "seconds": 1.0
+      },
+      "Worker_Hammering": {
+        "role": "Workers",
+        "actor": "Worker01",
+        "frames": 46,
+        "loop": true,
+        "seconds": 1.5
+      },
+      "Worker_Raking": {
+        "role": "Workers",
+        "actor": "Worker01",
+        "frames": 67,
+        "loop": true,
+        "seconds": 2.2
+      },
+      "Worker_PickingDebris": {
+        "role": "Workers",
+        "actor": "Worker01",
+        "frames": 79,
+        "loop": true,
+        "seconds": 2.6
+      },
+      "Worker_Lifting": {
+        "role": "Workers",
+        "actor": "Worker01",
+        "frames": 66,
+        "loop": false,
+        "seconds": 2.1666666666666665
+      },
+      "Worker_Celebration": {
+        "role": "Workers",
+        "actor": "Worker01",
+        "frames": 58,
+        "loop": false,
+        "seconds": 1.9
+      },
+      "Villager_Idle": {
+        "role": "Villagers",
+        "actor": "Villager02",
+        "frames": 111,
+        "loop": true,
+        "seconds": 3.6666666666666665
+      },
+      "Villager_Walk": {
+        "role": "Villagers",
+        "actor": "Villager02",
+        "frames": 34,
+        "loop": true,
+        "seconds": 1.1
+      },
+      "Villager_LookAround": {
+        "role": "Villagers",
+        "actor": "Villager02",
+        "frames": 88,
+        "loop": false,
+        "seconds": 2.9
+      },
+      "Villager_SitDown": {
+        "role": "Villagers",
+        "actor": "Villager02",
+        "frames": 40,
+        "loop": false,
+        "seconds": 1.3
+      },
+      "Villager_SittingIdle": {
+        "role": "Villagers",
+        "actor": "Villager02",
+        "frames": 115,
+        "loop": true,
+        "seconds": 3.8
+      },
+      "Villager_StandUp": {
+        "role": "Villagers",
+        "actor": "Villager02",
+        "frames": 42,
+        "loop": false,
+        "seconds": 1.3666666666666667
+      },
+      "Villager_Wave": {
+        "role": "Villagers",
+        "actor": "Villager02",
+        "frames": 63,
+        "loop": false,
+        "seconds": 2.066666666666667
+      },
+      "Child_Idle": {
+        "role": "Children",
+        "actor": "Child01",
+        "frames": 84,
+        "loop": true,
+        "seconds": 2.7666666666666666
+      },
+      "Child_Walk": {
+        "role": "Children",
+        "actor": "Child01",
+        "frames": 27,
+        "loop": true,
+        "seconds": 0.8666666666666667
+      },
+      "Child_Run": {
+        "role": "Children",
+        "actor": "Child01",
+        "frames": 20,
+        "loop": true,
+        "seconds": 0.6333333333333333
+      },
+      "Child_Playing": {
+        "role": "Children",
+        "actor": "Child01",
+        "frames": 105,
+        "loop": true,
+        "seconds": 3.466666666666667
+      },
+      "Child_PlayfulJump": {
+        "role": "Children",
+        "actor": "Child01",
+        "frames": 46,
+        "loop": false,
+        "seconds": 1.5
+      },
+      "Child_Laugh": {
+        "role": "Children",
+        "actor": "Child01",
+        "frames": 52,
+        "loop": false,
+        "seconds": 1.7
+      },
+      "Child_Wave": {
+        "role": "Children",
+        "actor": "Child01",
+        "frames": 48,
+        "loop": false,
+        "seconds": 1.5666666666666667
+      }
+    },
+    "source_sha256": "f1b993ae6ca486ea55faecb750d3939e95e155d44d98289f83e975e1fd49d99d"
+  },
+  "source": {
+    "source": "C:\\gamedev\\ReTropica\\ArtSource\\Blender\\Characters\\Phase-6E\\ReTropica_Characters_Rigged_6E.blend",
+    "bytes": 2876892,
+    "sha256": "15972a8be885a6f18d30c9b0c29c2c2659f43a89b33db49bf3d6ffa084ca90b1",
+    "saved": "2026-11-26T17:23:38.383770+07:00",
+    "blender": "5.3.0",
+    "scene": "ReTropica | Rigged Characters 6E",
+    "texture_packed_bytes": 78476,
+    "objects": 119,
+    "collections": 25,
+    "rigs": {
+      "RT6E_Player_Rig": {
+        "family": "Adult",
+        "joints": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "Neck",
+          "Head",
+          "BackSocket",
+          "Shoulder.L",
+          "UpperArm.L",
+          "LowerArm.L",
+          "Hand.L",
+          "Thumb.L",
+          "LeftHandSocket",
+          "Shoulder.R",
+          "UpperArm.R",
+          "LowerArm.R",
+          "Hand.R",
+          "Thumb.R",
+          "RightHandSocket",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L",
+          "Toes.L",
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Toes.R"
+        ],
+        "skin": [
+          "RT6E_Player_Body",
+          "RT6E_Player_Clothing",
+          "RT6E_Player_Hair"
+        ]
+      },
+      "RT6E_Worker01_Rig": {
+        "family": "Adult",
+        "joints": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "Neck",
+          "Head",
+          "BackSocket",
+          "Shoulder.L",
+          "UpperArm.L",
+          "LowerArm.L",
+          "Hand.L",
+          "Thumb.L",
+          "LeftHandSocket",
+          "Shoulder.R",
+          "UpperArm.R",
+          "LowerArm.R",
+          "Hand.R",
+          "Thumb.R",
+          "RightHandSocket",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L",
+          "Toes.L",
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Toes.R"
+        ],
+        "skin": [
+          "RT6E_Worker01_Body",
+          "RT6E_Worker01_Clothing",
+          "RT6E_Worker01_Hair"
+        ]
+      },
+      "RT6E_Worker02_Rig": {
+        "family": "Adult",
+        "joints": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "Neck",
+          "Head",
+          "BackSocket",
+          "Shoulder.L",
+          "UpperArm.L",
+          "LowerArm.L",
+          "Hand.L",
+          "Thumb.L",
+          "LeftHandSocket",
+          "Shoulder.R",
+          "UpperArm.R",
+          "LowerArm.R",
+          "Hand.R",
+          "Thumb.R",
+          "RightHandSocket",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L",
+          "Toes.L",
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Toes.R"
+        ],
+        "skin": [
+          "RT6E_Worker02_Body",
+          "RT6E_Worker02_Clothing",
+          "RT6E_Worker02_Hair"
+        ]
+      },
+      "RT6E_Worker03_Rig": {
+        "family": "Adult",
+        "joints": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "Neck",
+          "Head",
+          "BackSocket",
+          "Shoulder.L",
+          "UpperArm.L",
+          "LowerArm.L",
+          "Hand.L",
+          "Thumb.L",
+          "LeftHandSocket",
+          "Shoulder.R",
+          "UpperArm.R",
+          "LowerArm.R",
+          "Hand.R",
+          "Thumb.R",
+          "RightHandSocket",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L",
+          "Toes.L",
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Toes.R"
+        ],
+        "skin": [
+          "RT6E_Worker03_Body",
+          "RT6E_Worker03_Clothing",
+          "RT6E_Worker03_Hair"
+        ]
+      },
+      "RT6E_Worker04_Rig": {
+        "family": "Adult",
+        "joints": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "Neck",
+          "Head",
+          "BackSocket",
+          "Shoulder.L",
+          "UpperArm.L",
+          "LowerArm.L",
+          "Hand.L",
+          "Thumb.L",
+          "LeftHandSocket",
+          "Shoulder.R",
+          "UpperArm.R",
+          "LowerArm.R",
+          "Hand.R",
+          "Thumb.R",
+          "RightHandSocket",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L",
+          "Toes.L",
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Toes.R"
+        ],
+        "skin": [
+          "RT6E_Worker04_Body",
+          "RT6E_Worker04_Clothing",
+          "RT6E_Worker04_Hair"
+        ]
+      },
+      "RT6E_Villager01_Rig": {
+        "family": "Adult",
+        "joints": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "Neck",
+          "Head",
+          "Braid.01",
+          "Braid.02",
+          "BackSocket",
+          "Shoulder.L",
+          "UpperArm.L",
+          "LowerArm.L",
+          "Hand.L",
+          "Thumb.L",
+          "LeftHandSocket",
+          "Shoulder.R",
+          "UpperArm.R",
+          "LowerArm.R",
+          "Hand.R",
+          "Thumb.R",
+          "RightHandSocket",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L",
+          "Toes.L",
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Toes.R"
+        ],
+        "skin": [
+          "RT6E_Villager01_Body",
+          "RT6E_Villager01_Clothing",
+          "RT6E_Villager01_Hair"
+        ]
+      },
+      "RT6E_Villager02_Rig": {
+        "family": "Adult",
+        "joints": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "Neck",
+          "Head",
+          "BackSocket",
+          "Shoulder.L",
+          "UpperArm.L",
+          "LowerArm.L",
+          "Hand.L",
+          "Thumb.L",
+          "LeftHandSocket",
+          "Shoulder.R",
+          "UpperArm.R",
+          "LowerArm.R",
+          "Hand.R",
+          "Thumb.R",
+          "RightHandSocket",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L",
+          "Toes.L",
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Toes.R"
+        ],
+        "skin": [
+          "RT6E_Villager02_Body",
+          "RT6E_Villager02_Clothing",
+          "RT6E_Villager02_Hair"
+        ]
+      },
+      "RT6E_Villager03_Rig": {
+        "family": "Adult",
+        "joints": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "Neck",
+          "Head",
+          "BackSocket",
+          "Shoulder.L",
+          "UpperArm.L",
+          "LowerArm.L",
+          "Hand.L",
+          "Thumb.L",
+          "LeftHandSocket",
+          "Shoulder.R",
+          "UpperArm.R",
+          "LowerArm.R",
+          "Hand.R",
+          "Thumb.R",
+          "RightHandSocket",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L",
+          "Toes.L",
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Toes.R"
+        ],
+        "skin": [
+          "RT6E_Villager03_Body",
+          "RT6E_Villager03_Clothing",
+          "RT6E_Villager03_Hair"
+        ]
+      },
+      "RT6E_Villager04_Rig": {
+        "family": "Adult",
+        "joints": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "Neck",
+          "Head",
+          "BackSocket",
+          "Shoulder.L",
+          "UpperArm.L",
+          "LowerArm.L",
+          "Hand.L",
+          "Thumb.L",
+          "LeftHandSocket",
+          "Shoulder.R",
+          "UpperArm.R",
+          "LowerArm.R",
+          "Hand.R",
+          "Thumb.R",
+          "RightHandSocket",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L",
+          "Toes.L",
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Toes.R"
+        ],
+        "skin": [
+          "RT6E_Villager04_Body",
+          "RT6E_Villager04_Clothing",
+          "RT6E_Villager04_Hair"
+        ]
+      },
+      "RT6E_Child01_Rig": {
+        "family": "Child",
+        "joints": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "Neck",
+          "Head",
+          "BackSocket",
+          "Shoulder.L",
+          "UpperArm.L",
+          "LowerArm.L",
+          "Hand.L",
+          "Thumb.L",
+          "LeftHandSocket",
+          "Shoulder.R",
+          "UpperArm.R",
+          "LowerArm.R",
+          "Hand.R",
+          "Thumb.R",
+          "RightHandSocket",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L",
+          "Toes.L",
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Toes.R"
+        ],
+        "skin": [
+          "RT6E_Child01_Body",
+          "RT6E_Child01_Clothing",
+          "RT6E_Child01_Hair"
+        ]
+      },
+      "RT6E_Child02_Rig": {
+        "family": "Child",
+        "joints": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "Neck",
+          "Head",
+          "BackSocket",
+          "Shoulder.L",
+          "UpperArm.L",
+          "LowerArm.L",
+          "Hand.L",
+          "Thumb.L",
+          "LeftHandSocket",
+          "Shoulder.R",
+          "UpperArm.R",
+          "LowerArm.R",
+          "Hand.R",
+          "Thumb.R",
+          "RightHandSocket",
+          "Thigh.L",
+          "Shin.L",
+          "Foot.L",
+          "Toes.L",
+          "Thigh.R",
+          "Shin.R",
+          "Foot.R",
+          "Toes.R"
+        ],
+        "skin": [
+          "RT6E_Child02_Body",
+          "RT6E_Child02_Clothing",
+          "RT6E_Child02_Hair"
+        ]
+      }
+    },
+    "actions": {
+      "Child_Idle": 84,
+      "Child_Laugh": 52,
+      "Child_PlayfulJump": 46,
+      "Child_Playing": 105,
+      "Child_Run": 20,
+      "Child_Walk": 27,
+      "Child_Wave": 48,
+      "Player_HoldingScanner": 69,
+      "Player_Idle": 85,
+      "Player_LookAround": 91,
+      "Player_Scan": 49,
+      "Player_Walk": 21,
+      "Villager_Idle": 111,
+      "Villager_LookAround": 88,
+      "Villager_SitDown": 40,
+      "Villager_SittingIdle": 115,
+      "Villager_StandUp": 42,
+      "Villager_Walk": 34,
+      "Villager_Wave": 63,
+      "Worker_CarryTools": 31,
+      "Worker_Celebration": 58,
+      "Worker_Hammering": 46,
+      "Worker_Idle": 95,
+      "Worker_Lifting": 66,
+      "Worker_PickingDebris": 79,
+      "Worker_Raking": 67,
+      "Worker_Walk": 29
+    }
+  },
+  "rigImport": {
+    "RT6E_Child01": [
+      "RIG",
+      "RT6E_Child01",
+      "1fd8e9da9ca87144a8db30a66517cc51",
+      "686053ef9c9493d48b91168888100c03",
+      "human=True",
+      "valid=True",
+      "footForward=(0.0000, -0.5257, -0.8507)",
+      "humanoid=21",
+      "RT6E_Child01_Body,-998426594096095600,3112,2712,27;RT6E_Child01_Clothing,6614607634203806338,394,292,27;RT6E_Child01_Hair,-7912560143497484269,556,516,27"
+    ],
+    "RT6E_Child02": [
+      "RIG",
+      "RT6E_Child02",
+      "55546d215acf02d4cb7e18769d39a214",
+      "38dfbf956d026384fbd1943ac4d3b856",
+      "human=True",
+      "valid=True",
+      "footForward=(0.0000, -0.5257, -0.8507)",
+      "humanoid=21",
+      "RT6E_Child02_Body,7304950530736378554,3113,2712,27;RT6E_Child02_Clothing,6334801822077107446,635,492,27;RT6E_Child02_Hair,5048034531466192629,711,640,27"
+    ],
+    "RT6E_Villager01": [
+      "RIG",
+      "RT6E_Villager01",
+      "2cd853a5e518fdd4db7e9b2a4a2f1746",
+      "dfeb89a2c73b99446a35c1dcc865acc5",
+      "human=True",
+      "valid=True",
+      "footForward=(0.0000, -0.4822, -0.8760)",
+      "humanoid=21",
+      "RT6E_Villager01_Body,-3235744591537845235,2913,2650,29;RT6E_Villager01_Clothing,23283680890978421,899,656,29;RT6E_Villager01_Hair,-2427419449482469226,1012,906,29"
+    ],
+    "RT6E_Villager02": [
+      "RIG",
+      "RT6E_Villager02",
+      "63702aad8be939045a559f75196bda67",
+      "42ef8616a2339df478b4b49c124aaf97",
+      "human=True",
+      "valid=True",
+      "footForward=(0.0000, -0.4822, -0.8760)",
+      "humanoid=20",
+      "RT6E_Villager02_Body,450470902630288885,2781,2566,27;RT6E_Villager02_Clothing,-2855481935476854004,709,544,27;RT6E_Villager02_Hair,-1846833203442234394,788,700,27"
+    ],
+    "RT6E_Villager03": [
+      "RIG",
+      "RT6E_Villager03",
+      "bb278080b15c7014bb2974cb3d054655",
+      "8228ff70891cd7841bf331af0824dca0",
+      "human=True",
+      "valid=True",
+      "footForward=(0.0000, -0.4822, -0.8760)",
+      "humanoid=20",
+      "RT6E_Villager03_Body,-8174069353091190420,2781,2566,27;RT6E_Villager03_Clothing,1432364413042797202,709,544,27;RT6E_Villager03_Hair,8656749098671763856,941,848,27"
+    ],
+    "RT6E_Villager04": [
+      "RIG",
+      "RT6E_Villager04",
+      "25ce3979e4b347347b6a04a65651b7f1",
+      "fbff75445f5237b4f894ecf120a00085",
+      "human=True",
+      "valid=True",
+      "footForward=(0.0000, -0.4822, -0.8760)",
+      "humanoid=21",
+      "RT6E_Villager04_Body,7719617466293285200,3309,2902,27;RT6E_Villager04_Clothing,2621231936036440801,709,544,27;RT6E_Villager04_Hair,-4896310395461452680,788,700,27"
+    ],
+    "RT6E_Player": [
+      "RIG",
+      "RT6E_Player",
+      "bf74151af68156143a6ee48923d80d16",
+      "d7ae1f81a2545e149aef24ac2bec963a",
+      "human=True",
+      "valid=True",
+      "footForward=(0.0000, -0.4822, -0.8760)",
+      "humanoid=21",
+      "RT6E_Player_Body,8021401635644529930,3525,3172,27;RT6E_Player_Clothing,2833567567549796316,1599,1128,27;RT6E_Player_Hair,5578336578240478871,938,874,27"
+    ],
+    "RT6E_Worker01": [
+      "RIG",
+      "RT6E_Worker01",
+      "b24507f086a8bf546b042a62d40360e2",
+      "0d05e7d855fb14649b4953734987111c",
+      "human=True",
+      "valid=True",
+      "footForward=(0.0000, -0.4822, -0.8760)",
+      "humanoid=20",
+      "RT6E_Worker01_Body,2089338807307674355,2851,2566,27;RT6E_Worker01_Clothing,-7790084337248594316,641,464,27;RT6E_Worker01_Hair,7362420991377272007,773,720,27"
+    ],
+    "RT6E_Worker02": [
+      "RIG",
+      "RT6E_Worker02",
+      "261477530bf85204c8d25a289d5e6aef",
+      "a3aea59b087f4cf498fa3927f28f3acf",
+      "human=True",
+      "valid=True",
+      "footForward=(0.0000, -0.4822, -0.8760)",
+      "humanoid=20",
+      "RT6E_Worker02_Body,3062175987700151731,2781,2566,27;RT6E_Worker02_Clothing,6469823846696844995,550,432,27;RT6E_Worker02_Hair,8748182721127845384,557,464,27"
+    ],
+    "RT6E_Worker03": [
+      "RIG",
+      "RT6E_Worker03",
+      "d9273ddb9dd98ba46b0a7d024916fe63",
+      "2020e2a215e78b64eaac5589188fd48f",
+      "human=True",
+      "valid=True",
+      "footForward=(0.0000, -0.4822, -0.8760)",
+      "humanoid=20",
+      "RT6E_Worker03_Body,5979409927119724509,2781,2566,27;RT6E_Worker03_Clothing,558532790577222003,734,592,27;RT6E_Worker03_Hair,-4981768010733549706,279,288,27"
+    ],
+    "RT6E_Worker04": [
+      "RIG",
+      "RT6E_Worker04",
+      "d2471c578c0e60b42b7a925a5594d6c6",
+      "3037b0250fccce64683367f02cecd217",
+      "human=True",
+      "valid=True",
+      "footForward=(0.0000, -0.4822, -0.8760)",
+      "humanoid=20",
+      "RT6E_Worker04_Body,410916172054398160,2851,2566,27;RT6E_Worker04_Clothing,-5634464097281696772,550,432,27;RT6E_Worker04_Hair,-4939217084806686444,689,638,27"
+    ]
+  },
+  "animationImport": {
+    "Child_Idle": [
+      "CLIP",
+      "Child_Idle",
+      "717a5d8226684114685ff7e7ced23f03",
+      "-5306431490886366619",
+      "2.7667",
+      "loop=True",
+      "RT6E_Child01"
+    ],
+    "Child_Laugh": [
+      "CLIP",
+      "Child_Laugh",
+      "acbb05f7d8372b14988105a70964c4be",
+      "-5306431490886366619",
+      "1.7000",
+      "loop=False",
+      "RT6E_Child01"
+    ],
+    "Child_PlayfulJump": [
+      "CLIP",
+      "Child_PlayfulJump",
+      "e9f803c53560e0b46afabe9b7e790706",
+      "-5306431490886366619",
+      "1.5000",
+      "loop=False",
+      "RT6E_Child01"
+    ],
+    "Child_Playing": [
+      "CLIP",
+      "Child_Playing",
+      "7a4efb7f976f70b4a94a9e43670c9d12",
+      "-5306431490886366619",
+      "3.4667",
+      "loop=True",
+      "RT6E_Child01"
+    ],
+    "Child_Run": [
+      "CLIP",
+      "Child_Run",
+      "5b5f05b34e336484aacbd6152d505e4e",
+      "2293193204015992829",
+      "0.6333",
+      "loop=True",
+      "RT6E_Child01"
+    ],
+    "Child_Walk": [
+      "CLIP",
+      "Child_Walk",
+      "f6a46dc46eced5f4b94a3ce9d8e0f52f",
+      "-5306431490886366619",
+      "0.8667",
+      "loop=True",
+      "RT6E_Child01"
+    ],
+    "Child_Wave": [
+      "CLIP",
+      "Child_Wave",
+      "f81ed5c7ba5a3ec42bae24f48b71dde6",
+      "-5306431490886366619",
+      "1.5667",
+      "loop=False",
+      "RT6E_Child01"
+    ],
+    "Player_HoldingScanner": [
+      "CLIP",
+      "Player_HoldingScanner",
+      "811ccc92195c43644ae1d88502733d22",
+      "-5306431490886366619",
+      "2.2667",
+      "loop=True",
+      "RT6E_Player"
+    ],
+    "Player_Idle": [
+      "CLIP",
+      "Player_Idle",
+      "ac23767bf17e3494ca16fb8ab6f41763",
+      "-5306431490886366619",
+      "2.8000",
+      "loop=True",
+      "RT6E_Player"
+    ],
+    "Player_LookAround": [
+      "CLIP",
+      "Player_LookAround",
+      "e9c3a4efb404fd84481cb49204f7f000",
+      "-5306431490886366619",
+      "3.0000",
+      "loop=False",
+      "RT6E_Player"
+    ],
+    "Player_Scan": [
+      "CLIP",
+      "Player_Scan",
+      "ef9a3a04fa921e540a0bd7f587b87ec8",
+      "2293193204015992829",
+      "1.6000",
+      "loop=False",
+      "RT6E_Player"
+    ],
+    "Player_Walk": [
+      "CLIP",
+      "Player_Walk",
+      "e6261fc1178a17847a4a0c198f8a9533",
+      "-4130380716297156955",
+      "0.6667",
+      "loop=True",
+      "RT6E_Player"
+    ],
+    "Villager_Idle": [
+      "CLIP",
+      "Villager_Idle",
+      "8bba5a0b792990447a16cd8bd84264e9",
+      "-5306431490886366619",
+      "3.6667",
+      "loop=True",
+      "RT6E_Villager02"
+    ],
+    "Villager_LookAround": [
+      "CLIP",
+      "Villager_LookAround",
+      "c3e2af4955d84d347ab316ef369ebc5c",
+      "-5306431490886366619",
+      "2.9000",
+      "loop=False",
+      "RT6E_Villager02"
+    ],
+    "Villager_SitDown": [
+      "CLIP",
+      "Villager_SitDown",
+      "f5a8e50f35c2613429718e2992e88f45",
+      "2293193204015992829",
+      "1.3000",
+      "loop=False",
+      "RT6E_Villager02"
+    ],
+    "Villager_SittingIdle": [
+      "CLIP",
+      "Villager_SittingIdle",
+      "1042b3027c3b5d948b37e961b9f009aa",
+      "-5306431490886366619",
+      "3.8000",
+      "loop=True",
+      "RT6E_Villager02"
+    ],
+    "Villager_StandUp": [
+      "CLIP",
+      "Villager_StandUp",
+      "d2b1e66946c638a4387b3efa0c6ccd20",
+      "-5306431490886366619",
+      "1.3667",
+      "loop=False",
+      "RT6E_Villager02"
+    ],
+    "Villager_Walk": [
+      "CLIP",
+      "Villager_Walk",
+      "e7c4246dc1e742b4bb6669d925fb6bd6",
+      "-5306431490886366619",
+      "1.1000",
+      "loop=True",
+      "RT6E_Villager02"
+    ],
+    "Villager_Wave": [
+      "CLIP",
+      "Villager_Wave",
+      "af38461daca08394cafe93c8dca49789",
+      "-5306431490886366619",
+      "2.0667",
+      "loop=False",
+      "RT6E_Villager02"
+    ],
+    "Worker_CarryTools": [
+      "CLIP",
+      "Worker_CarryTools",
+      "5aad7c179373be14998885582986af70",
+      "-5306431490886366619",
+      "1.0000",
+      "loop=True",
+      "RT6E_Worker01"
+    ],
+    "Worker_Celebration": [
+      "CLIP",
+      "Worker_Celebration",
+      "24afb5ef7cb2e1140977e75eb2ab0934",
+      "-5306431490886366619",
+      "1.9000",
+      "loop=False",
+      "RT6E_Worker01"
+    ],
+    "Worker_Hammering": [
+      "CLIP",
+      "Worker_Hammering",
+      "0af31e4658bcfaa4e87b54412e8b1f05",
+      "2293193204015992829",
+      "1.5000",
+      "loop=True",
+      "RT6E_Worker01"
+    ],
+    "Worker_Idle": [
+      "CLIP",
+      "Worker_Idle",
+      "420dd5eecd270df429b5bb1e1387d92c",
+      "-5306431490886366619",
+      "3.1333",
+      "loop=True",
+      "RT6E_Worker01"
+    ],
+    "Worker_Lifting": [
+      "CLIP",
+      "Worker_Lifting",
+      "d38dd869a352b46448b99fd60051d7c5",
+      "-5306431490886366619",
+      "2.1667",
+      "loop=False",
+      "RT6E_Worker01"
+    ],
+    "Worker_PickingDebris": [
+      "CLIP",
+      "Worker_PickingDebris",
+      "d89d2f796489ee04bbd3c97e5c5db382",
+      "-5306431490886366619",
+      "2.6000",
+      "loop=True",
+      "RT6E_Worker01"
+    ],
+    "Worker_Raking": [
+      "CLIP",
+      "Worker_Raking",
+      "da8775875bd6b6e4ba300bda89918128",
+      "2293193204015992829",
+      "2.2000",
+      "loop=True",
+      "RT6E_Worker01"
+    ],
+    "Worker_Walk": [
+      "CLIP",
+      "Worker_Walk",
+      "b7e4842550665b44ea955066291b4f69",
+      "-5306431490886366619",
+      "0.9333",
+      "loop=True",
+      "RT6E_Worker01"
+    ]
+  }
+}

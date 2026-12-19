@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c540aac677fe17b4387ef8dbb1462633, type: 3}
+  m_Name: forest-vegetation-17
+  m_EditorClassIdentifier: ReTropica.Diagnosis::ReTropica.Diagnosis.DiagnosisProfile
+  environmentCategory: Vegetasi hutan tropis
+  entries:
+  - severity: 0
+    statusLabel: Lingkungan sehat
+    assessment: Pakis dan rumpun muda tumbuh dengan daun hijau.
+    impact: Kondisi setempat mendukung habitat hutan.
+    recommendation: Tidak diperlukan restorasi.
+  - severity: 1
+    statusLabel: Kerusakan ringan
+    assessment: Sebagian daun mulai menguning.
+    impact: Tumbuhan yang mengering mengurangi naungan dan penutup tanah.
+    recommendation: Warga merawat tanah serta mengganti tumbuhan rusak dengan bibit.
+  - severity: 2
+    statusLabel: Kerusakan sedang
+    assessment: Beberapa rumpun mengering dan tutupan menipis.
+    impact: Tumbuhan yang mengering mengurangi naungan dan penutup tanah.
+    recommendation: Warga merawat tanah serta mengganti tumbuhan rusak dengan bibit.
+  - severity: 3
+    statusLabel: Kerusakan parah
+    assessment: Banyak tumbuhan layu dan lantai hutan kehilangan penutup.
+    impact: Tumbuhan yang mengering mengurangi naungan dan penutup tanah.
+    recommendation: Warga merawat tanah serta mengganti tumbuhan rusak dengan bibit.

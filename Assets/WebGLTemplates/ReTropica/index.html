@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{{ PRODUCT_NAME }}}</title>
+  <link rel="icon" href="data:,">
+  <style>
+    html, body { height: 100%; margin: 0; overflow: hidden; }
+    body { display: grid; place-items: center; background: #162b24; color: #f7edcd; font: 16px system-ui, sans-serif; }
+    #stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+    #stage:fullscreen { display: grid; place-items: center; width: 100%; height: 100%; background: #162b24; }
+    #unity-canvas { display: block; width: 100%; height: 100%; outline: none; }
+    #stage:fullscreen #unity-canvas { width: min(100vw, calc(100vh * 16 / 9)); height: auto; }
+    #status { position: absolute; inset: 0; display: grid; place-items: center; padding: 1rem; text-align: center; pointer-events: none; }
+    #fullscreen { position: absolute; right: 8px; bottom: 8px; width: 32px; height: 32px; border: 1px solid #f7edcd88;
+      border-radius: 6px; color: inherit; background: #182f29e8; cursor: pointer; align-items: center; justify-content: center; }
+    #fullscreen:not([hidden]) { display: flex; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main id="stage">
+    <canvas id="unity-canvas" tabindex="0" width="{{{ WIDTH }}}" height="{{{ HEIGHT }}}" aria-label="Game ReTropica"></canvas>
+    <div id="status" role="status" aria-live="polite">Memuat ReTropica…</div>
+    <button id="fullscreen" type="button" aria-label="Layar penuh" title="Layar penuh" hidden>
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M9 4H4v5m11-5h5v5m0 6v5h-5m-6 0H4v-5"/>
+      </svg>
+    </button>
+  </main>
+  <script src="Build/{{{ LOADER_FILENAME }}}"></script>
+  <script>
+    const stage = document.getElementById("stage");
+    const canvas = document.getElementById("unity-canvas");
+    const status = document.getElementById("status");
+    const fullscreen = document.getElementById("fullscreen");
+    const focusGame = () => canvas.focus({ preventScroll: true });
+    let instance;
+
+    function suspend() {
+      instance?.SendMessage("ReTropica Web Session", "Suspend");
+    }
+
+    canvas.addEventListener("pointerdown", focusGame);
+    canvas.addEventListener("keydown", event => {
+      if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Space"].includes(event.code)) event.preventDefault();
+    });
+    canvas.addEventListener("blur", suspend);
+    window.addEventListener("blur", suspend);
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) suspend();
+    });
+
+    fullscreen.addEventListener("pointerdown", event => event.preventDefault());
+    fullscreen.addEventListener("click", async () => {
+      try {
+        if (document.fullscreenElement) await document.exitFullscreen();
+        else await stage.requestFullscreen();
+      } catch (error) {
+        console.warn("Layar penuh tidak tersedia.", error.message);
+      }
+      focusGame();
+    });
+    document.addEventListener("fullscreenchange", () => {
+      const label = document.fullscreenElement ? "Keluar dari layar penuh" : "Layar penuh";
+      fullscreen.setAttribute("aria-label", label);
+      fullscreen.title = label;
+    });
+
+    createUnityInstance(canvas, {
+      dataUrl: "Build/{{{ DATA_FILENAME }}}",
+      frameworkUrl: "Build/{{{ FRAMEWORK_FILENAME }}}",
+      codeUrl: "Build/{{{ CODE_FILENAME }}}",
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+      productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+      productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+      autoSyncPersistentDataPath: true,
+      matchWebGLToCanvasSize: false
+    }, progress => {
+      status.textContent = "Memuat ReTropica… " + Math.round(progress * 100) + "%";
+    }).then(game => {
+      instance = game;
+      status.hidden = true;
+      fullscreen.hidden = !document.fullscreenEnabled;
+    }).catch(error => {
+      status.textContent = "ReTropica gagal dimuat. Muat ulang halaman untuk mencoba lagi.";
+      console.error(error);
+    });
+  </script>
+</body>
+</html>

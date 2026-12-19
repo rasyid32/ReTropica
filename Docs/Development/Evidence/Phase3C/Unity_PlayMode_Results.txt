@@ -1,0 +1,156 @@
+ReTropica — Phase 3C | Unity Play Mode | 25 November 2026
+Unity 6000.3.29f1 | ReTropica@d58038ec2569f5b0 | Windows Editor / DX11
+Unity MCP job f472449e081844a191b5858993c70237
+Total 50 | lulus 50 | gagal 0 | skip 0 | 88.31 s
+Console akhir memuat 0 error dan 0 warning. Peringatan WebSocket MCP muncul saat refresh awal. Pengujian gameplay dan tangkapan tetap berjalan.
+
+Hasil Unity Test Framework
+Passed ReTropica.Tests.FixedAngleCameraPlayModeTests.ComparisonLensesKeepASimilarCharacterScaleInOpenFraming (0.512 s)
+    Perspective silhouette 9.89 %, center top 55.35 %; orthographic silhouette 9.90 %, center top 55.33 %.
+Passed ReTropica.Tests.FixedAngleCameraPlayModeTests.DampingMatchesAtThirtySixtyAndOneTwentyHertz (1.013 s)
+    30 Hz at 0.30 s: camera Δx 1.9364 m, Δy 0.6901 m, Δz -1.1757 m.
+    60 Hz at 0.30 s: camera Δx 1.9364 m, Δy 0.6901 m, Δz -1.1757 m.
+    120 Hz at 0.30 s: camera Δx 1.9364 m, Δy 0.6901 m, Δz -1.1757 m.
+Passed ReTropica.Tests.FixedAngleCameraPlayModeTests.FollowsEightKeyboardDirectionsAndPreservesCameraRelativeControl (2.480 s)
+    8 directions; movement and camera dot 1.0000/1.0000.
+    Anchor viewport X 0.467–0.533, Y from top 0.505–0.618.
+Passed ReTropica.Tests.FixedAngleCameraPlayModeTests.InitialPoseSnapsToPhase2AAnchorWithTheBaselineLens (0.428 s)
+    Enable snaps to the anchor; subsequent startup displacement 0.0000 m.
+Passed ReTropica.Tests.FixedAngleCameraPlayModeTests.ReversalAndStopKeepRotationFixedAndSettleWithoutDrift (1.906 s)
+    Reversal moved camera back 0.575 m; peak step 0.0533 m/frame, settle residual 0.0002 m, idle drift 0.0002 m.
+Passed ReTropica.Tests.FixedAngleCameraPlayModeTests.TracksAscentAndDescentWithVerticalDamping (4.118 s)
+    Ramp 12°; player rise 1.013 m, camera rise 1.013 m, maximum vertical step 0.0123 m/frame.
+Passed ReTropica.Tests.DiagnosisValidationPlayModeTests.BlockedOutOfRangeAndNoTargetClearPreviousDiagnosis (0.812 s)
+Passed ReTropica.Tests.DiagnosisValidationPlayModeTests.BridgeGivesMediumDiagnosisAndTwentySecondsOfWork (0.503 s)
+    bridge-03 | Medium | 20 s | eligible=True
+Passed ReTropica.Tests.DiagnosisValidationPlayModeTests.CulvertGivesLightDiagnosisAndTenSecondsOfWork (0.504 s)
+    culvert-04 | Light | 10 s | eligible=True
+Passed ReTropica.Tests.DiagnosisValidationPlayModeTests.FocusChangeDoesNotReplaceLastScanIdentity (0.544 s)
+Passed ReTropica.Tests.DiagnosisValidationPlayModeTests.HealthySitesGiveStableIdentityAndNoRestoration (0.610 s)
+    seedbed-01 | Healthy | 0 s | eligible=False
+    riverbank-02 | Healthy | 0 s | eligible=False
+Passed ReTropica.Tests.DiagnosisValidationPlayModeTests.HoldingScanEmitsOnceAndRescanReadsRuntimeWithoutMutatingTheProfile (0.605 s)
+Passed ReTropica.Tests.DiagnosisValidationPlayModeTests.MangroveGivesSevereDiagnosisAndThirtySecondsOfCleanup (0.504 s)
+    mangrove-05 | Severe | 30 s | eligible=True
+Passed ReTropica.Tests.DiagnosisValidationPlayModeTests.MissingDataAndInactiveOrDestroyedTargetsNeverGiveADiagnosis (0.628 s)
+Passed ReTropica.Tests.ExplorationValidationPlayModeTests.ExploresAllFiveApproachesAndReturnsThroughTheEastBoardwalk (29.489 s)
+    46 visits, 187.8 m traversed, height -0.03–1.85 m.
+    Anchor X 46.3 %–53.7 %, Y from top 48.6 %–63.7 %; max camera step 0.0592 m.
+Passed ReTropica.Tests.ExplorationValidationPlayModeTests.FiveFutureTargetsHaveReachableSightLinesAndThreeClearWorkAreas (0.633 s)
+    01 Healthy Seedbed: 2.02 m with clear line.
+    02 Healthy Riverbank: 3.38 m with clear line.
+    03 Damaged Bridge: 4.18 m with clear line.
+    04 Blocked Culvert: 3.16 m with clear line.
+    05 Blocked Mangrove Channel: 2.84 m with clear line.
+    Culvert blocked position: 5.47 m, first hit Signal Obstruction Boulder.
+    03 Damaged Bridge: 4.0 × 4.0 m obstacle clearance.
+    04 Blocked Culvert: 4.5 × 4.0 m obstacle clearance.
+    05 Blocked Mangrove Channel: 4.0 × 4.0 m obstacle clearance.
+Passed ReTropica.Tests.ExplorationValidationPlayModeTests.RiverCoastBridgeEdgesTreesAndBuildingsBlockTraversal (6.744 s)
+    river edge: stop local (8.375, 0.247, 0.645), residual 0.0168 m.
+    shoreline: shore offset 1.231 m, lateral motion 0.429 m along bank.
+    main bridge rail: stop local (-1.901, 0.400, 1.416), residual 0.0000 m.
+    storehouse wall: stop local (5.196, 0.105, -16.793), residual 0.0000 m.
+    Phase 1D tree trunk: stop local (2.850, 0.112, -5.527), residual 0.0000 m.
+    south limit: stop local (0.000, 0.220, -25.195), residual 0.0000 m.
+Passed ReTropica.Tests.ExplorationValidationPlayModeTests.UsesTheApprovedPlayerAndFixedPerspectiveRig (0.452 s)
+Passed ReTropica.Tests.PlayerMovementPlayModeTests.AscendsRestsAndDescendsTheTwelveDegreeRamp (3.555 s)
+    Ramp height 0.423 m, landing 1.017 m, idle drift 0.0000 m
+Passed ReTropica.Tests.PlayerMovementPlayModeTests.ContinuousMovementCannotCrossTheThinWallOrTreeTrunk (2.364 s)
+    Blocked at local Z = -1.335 m (wall), 2.645 m (tree)
+Passed ReTropica.Tests.PlayerMovementPlayModeTests.DiagonalAndCardinalShareTopSpeed (1.147 s)
+    Steady speed: cardinal 3.500 m/s, diagonal 3.500 m/s
+Passed ReTropica.Tests.PlayerMovementPlayModeTests.MovementTimestepDoesNotChangeSteadyVelocity (1.738 s)
+    Simulated 30 Hz movement timestep: 3.500 m/s
+    Simulated 60 Hz movement timestep: 3.500 m/s
+    Simulated 120 Hz movement timestep: 3.500 m/s
+Passed ReTropica.Tests.PlayerMovementPlayModeTests.NarrowLaneRemainsTraversableAndGravityFindsGround (1.464 s)
+    Narrow lane local X/Z = 3.750/2.773 m, landing height 0.035 m
+Passed ReTropica.Tests.PlayerMovementPlayModeTests.PrefabHasIndependentVisualAnchorsAndCollision (0.404 s)
+Passed ReTropica.Tests.PlayerMovementPlayModeTests.StartsImmediatelyReversesAndSettlesWithoutIdleDrift (1.139 s)
+    First frame 0.0067 m, reversal turn 12.0°, release distance 0.163 m
+Passed ReTropica.Tests.PlayerMovementPlayModeTests.UncapturedFramePacingDoesNotChangeSteadyVelocity (2.987 s)
+    Requested 30 fps, observed 30.0 fps, speed 3.500 m/s
+    Requested 60 fps, observed 60.0 fps, speed 3.500 m/s
+    Requested 120 fps, observed 120.0 fps, speed 3.500 m/s
+Passed ReTropica.Tests.PlayerMovementPlayModeTests.WasdAndArrowsMoveInAllFourCameraDirections (2.340 s)
+    8 key directions, minimum camera alignment dot = 1.0000
+Passed ReTropica.Tests.ScanValidationPlayModeTests.AuthoredApproachesScanAllFiveSitesAndPreserveTheApprovedRig (0.748 s)
+    seedbed-01: 1.816 m, Scanned.
+    riverbank-02: 3.165 m, Scanned.
+    bridge-03: 3.971 m, Scanned.
+    culvert-04: 2.999 m, Scanned.
+    mangrove-05: 2.603 m, Scanned.
+Passed ReTropica.Tests.ScanValidationPlayModeTests.CulvertIsBlockedThenScansSuccessfullyAfterWalkingAroundTheBoulder (2.317 s)
+    Culvert blocked 5.260 m (Signal Obstruction Boulder); walked 6.492 m to scan at 3.204 m.
+Passed ReTropica.Tests.ScanValidationPlayModeTests.DrawsFocusBracketsShowsResultAndEndsTheMintPulse (0.716 s)
+    Brackets, result card and expanding 130-vertex/128-triangle pulse; duration 0.40 s.
+Passed ReTropica.Tests.ScanValidationPlayModeTests.FocusPrioritizesFacingResistsSmallChangesAndBreaksTiesByIdentifier (0.591 s)
+    Facing priority, distance contribution, switch margin, and ordinal identifier tie-break verified.
+Passed ReTropica.Tests.ScanValidationPlayModeTests.HoldingEOnlyScansOnceAndMovementContinuesThroughThePulse (0.923 s)
+    0.65 s E hold: one result and 2.107 m of movement; two re-presses made two additional results.
+Passed ReTropica.Tests.ScanValidationPlayModeTests.MeasuresExactRadiusAndShowsAnOutOfRangeFocusWithoutScanningBeyondIt (0.730 s)
+    Distance setup 5.95 m: Scanned.
+    Distance setup 6.00 m: Scanned.
+    Distance setup 6.01 m: OutOfRange.
+    Distance setup 7.50 m: OutOfRange.
+    Distance setup 8.10 m: NoTarget.
+Passed ReTropica.Tests.ScanValidationPlayModeTests.NoTargetShowsFeedbackAndIgnoresObjectsWithoutAScanTarget (0.480 s)
+    NoTarget feedback and fallback pulse, despite a collider in front.
+Passed ReTropica.Tests.ScanValidationPlayModeTests.ObstructionFiltersOwnershipTriggersAndDefaultLayerThenFindsNearestBlocker (0.573 s)
+    Ignored trigger, decoration, player, and 18 owned colliders; preserved nearest obstruction and scanner contact.
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.ArrowMovementContinuesWhileThePanelStaysOpen (1.215 s)
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.ChangedFocusStillConfirmsTheExactDisplayedTarget (0.573 s)
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.CloseButtonAndEscapeDismissThePanelThroughInputSystem (0.605 s)
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.DisabledTargetIsRejectedAtConfirmationBeforeTheNextPoll (0.634 s)
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.DisplaysAllDamageProfilesAndTheirAuthoredWorkDuration (0.632 s)
+    culvert-04 | Kerusakan ringan | 10 s | Repair focused.
+    bridge-03 | Kerusakan sedang | 20 s | Repair focused.
+    mangrove-05 | Kerusakan parah | 30 s | Repair focused.
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.EnterHeldAndRepeatedDoesNotResendOrCloseReceipt (0.928 s)
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.FailedScansReplaceAnOpenDiagnosis (0.717 s)
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.FreshScanTakesPrecedenceOverConfirmationQueuedInTheSameFrame (0.660 s)
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.HealthyShowsConditionAndExpiresWithoutRepair (1.245 s)
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.LineOfSightChangeIsCheckedAgainOnEnter (0.829 s)
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.LongDiagnosisScrollsWithoutClippingTheShellOrActions (0.592 s)
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.MouseDoubleClickDeliversOneRequestWithoutChangingTheEnvironment (0.578 s)
+    Mouse double click | delivered=1 | bridge-03 | 3.971 m.
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.MovingOutOfRangeDisablesRepairAndReturningRestoresAvailability (1.003 s)
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.RepeatedFreshScanCannotBeAcceptedTwiceByTheValidationReceiver (0.594 s)
+Passed ReTropica.Tests.ScanUIValidationPlayModeTests.RuntimeSeverityChangeRequiresARescan (0.564 s)
+    <b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+    Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/ReTropica\TestResults.xml
+
+Uji UI ulang setelah penyesuaian palet scene
+Unity MCP job ed8e3cd372a241fd9a47e4bce141babb | 15/15 lulus | 11.44 s
+
+Game View asli dan pemeriksaan layout
+Unity_01_Healthy_1080p | 1920x1080 | Scanned / Healthy | seedbed-01 | 1.816 m | panel=614x380px | right=32px bottom=32px | Petak bibit
+Unity_02_Light_1080p | 1920x1080 | Scanned / Damage | culvert-04 | 2.999 m | panel=614x426px | right=32px bottom=32px | Saluran air
+Unity_03_Medium_1080p | 1920x1080 | Scanned / Damage | bridge-03 | 3.971 m | panel=614x452px | right=32px bottom=32px | Jembatan desa
+Unity_04_Severe_1080p | 1920x1080 | Scanned / Damage | mangrove-05 | 2.603 m | panel=614x452px | right=32px bottom=32px | Alur pasang mangrove
+Unity_05_Blocked_1080p | 1920x1080 | Blocked / Notice | culvert-04 | 5.260 m | panel=614x193px | right=32px bottom=32px | Sinyal terhalang
+Unity_06_OutOfRange_1080p | 1920x1080 | OutOfRange / Notice | seedbed-01 | 7.127 m | panel=614x193px | right=32px bottom=32px | Target terlalu jauh
+Unity_07_Repair_Confirmed_1080p | 1920x1080 | Scanned / Confirmed | bridge-03 | 3.971 m | panel=614x193px | right=32px bottom=32px | Permintaan diterima
+Unity_08_Severe_720p | 1280x720 | Scanned / Damage | mangrove-05 | 2.603 m | panel=410x302px | right=21px bottom=21px | Alur pasang mangrove
+Unity_09_Severe_1440p | 2560x1440 | Scanned / Damage | mangrove-05 | 2.603 m | panel=819x601px | right=43px bottom=43px | Alur pasang mangrove
+Unity_10_Severe_16x10 | 1920x1200 | Scanned / Damage | mangrove-05 | 2.603 m | panel=614x502px | right=36px bottom=36px | Alur pasang mangrove
+Unity_11_Severe_21x9 | 2520x1080 | Scanned / Damage | mangrove-05 | 2.603 m | panel=664x452px | right=32px bottom=32px | Alur pasang mangrove
+GIF | 42 native frames | 1280x720 source | E then Enter | accepted culvert-04 | total session deliveries 2
+
+Profiler Unity
+AMD Ryzen 5 5600H with Radeon Graphics  | AMD Radeon(TM) Graphics | Direct3D11 | Unity Editor
+Steady 1080p | 165 frames | 0 fresh scans
+Steady layout | samples=0 | mean=0.00 us | p95=0.00 us
+Steady availability | samples=19 | mean=51.06 us | p95=88.10 us
+Repeated scan 1080p | 277 frames | 13 fresh scans
+Layout after new scans | samples=13 | mean=445.29 us | p95=586.40 us
+Availability with new scans | samples=37 | mean=31.76 us | p95=63.70 us
+Allocation, availability gate | 5 x 10000 calls | max=0 B per batch | ready=50000
+
+Kontras warna RGB berdasarkan luminans relatif
+#20382C / #F5EBDD 10,71:1 | Fokus Repair #F5EBDD / #305C46 6,49:1
+Teks severity #7E531C / #F5EBDD 5,67:1 | #8E4429 5,92:1 | #923939 6,21:1
+
+SHA-256 | 1019 file lama | 1017 cocok | Assets/Scripts/Scan/ScanController.cs, Assets/Scripts/Scan/ScanFeedback.cs
+Git HEAD 6ce6ddb77d360da988dfaf612214e0a839a70f2c

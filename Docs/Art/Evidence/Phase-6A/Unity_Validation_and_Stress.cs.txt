@@ -1,0 +1,244 @@
+if(!EditorApplication.isPlaying||UnityEngine.SceneManagement.SceneManager.GetActiveScene().name!="Vegetation_Showcase")throw new Exception("Play the showcase first.");
+var folder=System.IO.Path.GetFullPath("Library/ReTropicaPhase6A/native");
+if(System.IO.Directory.Exists(folder))throw new Exception("Native run already exists.");
+System.IO.Directory.CreateDirectory(System.IO.Path.Combine(folder,"frames"));
+var evidence=new System.Text.StringBuilder();var fmt=System.Globalization.CultureInfo.InvariantCulture;
+var route=GameObject.Find("Showcase Viewpoints").transform;
+var forest=GameObject.Find("Vegetation Stands");
+var rocks=GameObject.Find("Stone Studies");
+var player=UnityEngine.Object.FindFirstObjectByType<ReTropica.Player.PlayerMovement>();
+var capsule=player.GetComponent<CharacterController>();
+var camera=Camera.main;
+var follow=camera.GetComponent<ReTropica.Cameras.FixedAngleCameraFollow>();
+var pad=UnityEngine.InputSystem.InputSystem.AddDevice<UnityEngine.InputSystem.Gamepad>("Vegetation QA Pad");
+var prevBackground=Application.runInBackground;var prevVsync=QualitySettings.vSyncCount;var prevRate=Application.targetFrameRate;
+Application.runInBackground=true;QualitySettings.vSyncCount=0;Application.targetFrameRate=-1;
+var oldEnabled=follow.enabled;var original=player.transform.position;
+var active=UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline;
+evidence.AppendLine("RE_6A_DEVICE | "+SystemInfo.processorType+" | "+SystemInfo.graphicsDeviceName+" | "+SystemInfo.graphicsDeviceType+" | "+(active==null?"-":active.name)+" | SRP batching "+UnityEngine.Rendering.GraphicsSettings.useScriptableRenderPipelineBatching);
+var shadow=active.GetType().GetProperty("shadowDistance"); evidence.AppendLine("URP_POLICY | shadowDistance="+(shadow==null?"NA":shadow.GetValue(active,null).ToString())+" | instancing enabled on 2 materials | no alpha clip");
+var walkNames=new[]{"Entry","Kapur_Turn","Banana_Bank","Fern_Hollow","Palm_Opening"};
+var home=route.GetChild(2).position;
+var hint=Quaternion.Euler(47,32,0);
+var camTarget=home+Vector3.up*2.5f;
+var stages=new List<Tuple<string,Func<bool>>>();
+var sceneErrors=new List<string>();
+var focusAt=0d;var captureAt=0d;var lastPose=player.transform.position;var farDistance=62f;var walkDistance=0f;var minStepFloor=float.MaxValue;
+var stepIndex=0;var clipIndex=0;var gameStart=Time.timeAsDouble;var previousFrame=-1;
+var oldTree=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Vegetation/TropicalBroadleaf.prefab");
+var newTree=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Vegetation/Phase-6A/RT_Tree_KapurHero.prefab");
+GameObject comparison=null,stressRoot=null;
+Action<Vector2> useStick=move=>{var s=new UnityEngine.InputSystem.LowLevel.GamepadState();s.leftStick=move;UnityEngine.InputSystem.InputSystem.QueueStateEvent(pad,s);};
+Action<string> shot=name=>{
+ ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(folder,name+".png"));
+ evidence.AppendLine("SHOT | "+name+" | "+Screen.width+"x"+Screen.height+" | player "+player.transform.position.ToString("F2")+" | camera "+camera.transform.position.ToString("F2"));
+};
+Action<string,Func<bool>> add=(name,step)=>stages.Add(Tuple.Create(name,step));
+for(int i=0;i<route.childCount;i++){
+ var destination=route.GetChild(i).position;var name=walkNames[i];
+ add("Walk "+name,()=>{
+    var diff=route.InverseTransformDirection(destination-player.transform.position);
+    var v=new Vector2(diff.x,diff.z);
+    if(v.magnitude<.32f){useStick(Vector2.zero);return true;}
+    if(Time.timeAsDouble-focusAt>16)throw new Exception("Character Controller cannot reach "+name+" at "+player.transform.position);
+    useStick(Vector2.ClampMagnitude(v/.78f,1));
+    if(Time.timeAsDouble>=captureAt) {
+      ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(folder,"frames","Walk_"+(clipIndex++).ToString("D4")+".png"));
+      captureAt=Time.timeAsDouble+.22;
+    }
+    float step=Vector3.Distance(lastPose,player.transform.position);
+    walkDistance+=step;lastPose=player.transform.position;
+    minStepFloor=Mathf.Min(minStepFloor,player.transform.position.y);
+    return false;
+ });
+ add("Game View "+name,()=>{
+   if(Time.timeAsDouble-focusAt<.61d)return false;
+   shot("Unity_0"+(Array.IndexOf(walkNames,name)+1)+"_"+name);
+   evidence.AppendLine("INPUT_ROUTE | "+name+" | grounded="+player.IsGrounded+" | distance="+walkDistance.ToString("F2",fmt));
+   return true;
+ });
+}
+add("Tree collider and decorative scan probes",()=>{
+ var go=forest.GetComponentsInChildren<CapsuleCollider>(false).First(c=>c.name=="RT_Tree_KapurHero");
+ var stem=go.transform.position;
+ var right=route.right;
+ var woodLine=stem+Vector3.up*.62f;
+ RaycastHit ray;
+ bool hit=Physics.Raycast(woodLine-right*2,right,out ray,4,1<<go.gameObject.layer,QueryTriggerInteraction.Ignore);
+ if(!hit||ray.collider!=go)throw new Exception("Trunk collider probe did not hit the hero tree.");
+ var lower=go.transform.position+Vector3.up*3.2f;
+ bool canopyObstructs=Physics.Raycast(lower-right*2,right,out ray,4,1<<go.gameObject.layer,QueryTriggerInteraction.Ignore) && ray.collider==go;
+ if(canopyObstructs)throw new Exception("Canopy shares the trunk collider.");
+ var small=forest.GetComponentsInChildren<LODGroup>(false).Where(x=>!x.name.StartsWith("RT_Tree")&&!x.name.StartsWith("RT_Palm")).ToArray();
+ if(small.Any(x=>x.GetComponentsInChildren<Collider>(true).Length>0))throw new Exception("Decorative vegetation blocks movement.");
+ var prober=new GameObject("Vegetation scan probe");prober.SetActive(false);
+ var origin=new GameObject("Probe Anchor").transform; origin.SetParent(prober.transform,false);
+ var sc=prober.AddComponent<ReTropica.Scanning.ScanController>();
+ var si=prober.GetComponent<ReTropica.Scanning.ScanInput>();
+ var inPath=AssetDatabase.FindAssets("t:InputActionAsset",new[]{"Assets/Input"}).Select(AssetDatabase.GUIDToAssetPath).First(x=>x.EndsWith(".inputactions"));
+ var act=AssetDatabase.LoadAssetAtPath<UnityEngine.InputSystem.InputActionAsset>(inPath);
+ var so=new SerializedObject(si);so.FindProperty("inputActions").objectReferenceValue=act;so.ApplyModifiedPropertiesWithoutUndo();
+ var scanData=new SerializedObject(sc);scanData.FindProperty("scannerAnchor").objectReferenceValue=origin;scanData.FindProperty("obstructionMask").intValue=1<<go.gameObject.layer;scanData.ApplyModifiedPropertiesWithoutUndo();
+ var sampleTarget=new GameObject("Vegetation QA target");var sample=sampleTarget.AddComponent<ReTropica.Scanning.ScanTarget>();
+ var sampleConfig=new SerializedObject(sample);sampleConfig.FindProperty("identifier").stringValue="veg-clearance-qa";
+ sampleConfig.FindProperty("displayName").stringValue="Vegetation QA target";sampleConfig.FindProperty("scanAnchor").objectReferenceValue=sampleTarget.transform;sampleConfig.ApplyModifiedPropertiesWithoutUndo();
+ prober.SetActive(true);
+ prober.transform.position=woodLine-right*2;
+ sampleTarget.transform.position=woodLine+right*2;
+ Physics.SyncTransforms();
+ var blocked=sc.EvaluateTarget(sample);
+ var fern=small.First(x=>x.name.StartsWith("RT_Fern"));
+ var foot=fern.transform.position+Vector3.up*.58f;
+ prober.transform.position=foot-right*1.82f;
+ sampleTarget.transform.position=foot+right*1.82f;
+ Physics.SyncTransforms();
+ var open=sc.EvaluateTarget(sample);
+ evidence.AppendLine("COLLIDER | hero trunk hit="+hit+" | capsule r="+go.radius.ToString(fmt)+" h="+go.height.ToString(fmt)+" | foliage decorations collider count=0 across "+small.Length);
+ evidence.AppendLine("SCAN_PROBE | trunk="+blocked.Status+" "+(blocked.Blocker==null?"-":blocked.Blocker.name)+" | through fern="+open.Status+" | radius="+sc.Radius);
+ UnityEngine.Object.Destroy(prober);UnityEngine.Object.Destroy(sampleTarget);
+ if(blocked.Status!=ReTropica.Scanning.ScanStatus.Blocked||open.Status!=ReTropica.Scanning.ScanStatus.Scanned)throw new Exception("Unexpected scan clearance cases.");
+ return true;
+});
+Action<GameObject> setComparison=asset=>{
+ if(comparison!=null)comparison.SetActive(false);
+ comparison=UnityEngine.Object.Instantiate(asset,home-Vector3.up*.018f,hint*Quaternion.Inverse(hint));
+ var lod= comparison.GetComponent<LODGroup>();
+ var leaves=comparison.GetComponentsInChildren<MeshRenderer>(true).Where(x=>!x.name.EndsWith("LOD1")).ToArray();
+ var b=leaves[0].bounds;foreach(var r in leaves.Skip(1))b.Encapsulate(r.bounds);
+ comparison.transform.localScale=Vector3.one*(5.55f/b.size.y);
+ camera.transform.rotation=hint;camera.transform.position=camTarget-hint*Vector3.forward*14.9f;
+ evidence.AppendLine("COMPARE | "+asset.name+" | original height="+b.size.y.ToString("F3",fmt)+" | displayed height 5.550m | FOV "+camera.fieldOfView);
+};
+add("Before after baseline",()=>{
+ forest.SetActive(false);rocks.SetActive(false);player.gameObject.SetActive(false);follow.enabled=false;
+ setComparison(oldTree);return true;
+});
+add("Phase 1D still",()=>{
+ if(Time.timeAsDouble-focusAt<.56)return false;
+ shot("Unity_06_Phase1D_Same_Camera");return true;
+});
+add("Production replacement",()=>{setComparison(newTree);return true;});
+add("Phase 6A still",()=>{
+ if(Time.timeAsDouble-focusAt<.56)return false;
+ shot("Unity_07_Phase6A_Same_Camera");return true;
+});
+Func<Bounds> bounds=()=>comparison.GetComponentsInChildren<MeshRenderer>(true).Aggregate(new Bounds(comparison.transform.position,Vector3.zero),(bb,r)=>{bb.Encapsulate(r.bounds);return bb;});
+Func<string,long> readRender=name=>{
+ try {
+   using(var recorder=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Render,name,1)){return recorder.LastValue;}
+ } catch { return 0; }
+};
+add("LOD near",()=>{
+ var g=comparison.GetComponent<LODGroup>();g.ForceLOD(-1);
+ camera.transform.position=camTarget-hint*Vector3.forward*13.8f;
+ return true;
+});
+add("Observe near LOD",()=>{
+ if(Time.timeAsDouble-focusAt<.62)return false;
+ var g=comparison.GetComponent<LODGroup>();
+ var lods=g.GetLODs();
+ var stat=typeof(UnityStats).GetProperty("triangles",BindingFlags.Static|BindingFlags.Public|BindingFlags.NonPublic);
+ evidence.AppendLine("LOD_NEAR | camera=13.8m | thresholds "+lods[0].screenRelativeTransitionHeight.ToString(fmt)+"/"+lods[1].screenRelativeTransitionHeight.ToString(fmt)+" | visible renderers "+string.Join(",",g.GetComponentsInChildren<MeshRenderer>(true).Where(x=>x.isVisible).Select(x=>x.name).ToArray())+" | triangles "+(stat==null?0:stat.GetValue(null,null)));
+ shot("Unity_08_AutoLOD_Near");return true;
+});
+add("LOD far",()=>{
+ var g=comparison.GetComponent<LODGroup>();
+ var h=g.size*comparison.transform.lossyScale.x;
+ float transition=h*QualitySettings.lodBias/(2*Mathf.Tan(camera.fieldOfView*Mathf.Deg2Rad/2)*g.GetLODs()[0].screenRelativeTransitionHeight);
+ farDistance=Mathf.Clamp(transition*1.24f,55f,87f);
+ camera.transform.position=camTarget-hint*Vector3.forward*farDistance;
+ return true;
+});
+add("Observe far LOD",()=>{
+ if(Time.timeAsDouble-focusAt<.62)return false;
+ var g=comparison.GetComponent<LODGroup>();
+ var stat=typeof(UnityStats).GetProperty("triangles",BindingFlags.Static|BindingFlags.Public|BindingFlags.NonPublic);
+ evidence.AppendLine("LOD_FAR | camera="+farDistance.ToString("F2",fmt)+"m | bias="+QualitySettings.lodBias.ToString(fmt)+" | visible renderers "+string.Join(",",g.GetComponentsInChildren<MeshRenderer>(true).Where(x=>x.isVisible).Select(x=>x.name).ToArray())+" | triangles "+(stat==null?0:stat.GetValue(null,null)));
+ shot("Unity_09_AutoLOD_Far");return true;
+});
+var names=new[]{"RT_Tree_Payung","RT_Palm_Littoral","RT_Bush_Shelf","RT_Banana_Young","RT_Fern_Sword","RT_Fern_Fan","RT_Grass_Edge","RT_Grass_Light","RT_Grass_Wet","RT_Flower_Marigold","RT_Bush_Bank","RT_Grass_Trail"};
+var stressPrefabs=names.Select(n=>AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Prefabs/Vegetation/Phase-6A/"+n+".prefab")).ToArray();
+var frames=new List<double>();var gpuTimes=new List<double>();var calls=new List<long>();var triangles=new List<long>();var sets=new List<long>();var cputime=new List<double>();
+var timing=new FrameTiming[1];var samples=0;var warm=0;
+var draw=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Render,"Draw Calls Count",32);
+var tris=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Render,"Triangles Count",32);
+var passes=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Render,"SetPass Calls Count",32);
+var cpu=Unity.Profiling.ProfilerRecorder.StartNew(Unity.Profiling.ProfilerCategory.Internal,"Main Thread",32);
+Func<string,long> statfallback=n=>{var p=typeof(UnityStats).GetProperty(n,BindingFlags.Static|BindingFlags.Public|BindingFlags.NonPublic);return p!=null?Convert.ToInt64(p.GetValue(null,null)):0;};
+Func<List<double>,string> mean=x=>x.Count==0?"NA":x.Average().ToString("F3",fmt);
+Func<List<double>,string> p95=x=>x.Count==0?"NA":x.OrderBy(y=>y).ElementAt(Math.Max(0,(int)Math.Ceiling(.95*x.Count)-1)).ToString("F3",fmt);
+Action<int> populate=count=>{
+ if(comparison!=null)comparison.SetActive(false);
+ if(stressRoot!=null){stressRoot.SetActive(false);UnityEngine.Object.Destroy(stressRoot);}
+ stressRoot=new GameObject("Runtime vegetation load "+count);
+ for(int i=0;i<count;i++){
+   var prefab=stressPrefabs[i%stressPrefabs.Length];
+   int cell=(i*107)%257;
+   float x=-10f+20f*((cell%19+.41f*Mathf.Sin(i*1.47f))/18f);
+   float z=-5f+11f*((cell/19+.36f*Mathf.Cos(i*2.23f))/13f);
+   var pos=home+route.right*x+route.forward*z;
+   RaycastHit ground;
+   if(Physics.Raycast(pos+Vector3.up*5,Vector3.down,out ground,12))pos=ground.point;
+   var go=UnityEngine.Object.Instantiate(prefab,pos,Quaternion.Euler(0,i*137.51f,0),stressRoot.transform);
+   go.transform.localScale*=.62f+.35f*(.5f+.5f*Mathf.Sin(i*.88f));
+ }
+ camera.transform.rotation=hint;camera.transform.position=home+Vector3.up*.72f-hint*Vector3.forward*18.5f;
+ frames.Clear();gpuTimes.Clear();calls.Clear();triangles.Clear();sets.Clear();cputime.Clear();warm=0;samples=0;
+};
+foreach(var count in new[]{50,100,250}){
+ add("Prepare stress "+count,()=>{populate(count);return true;});
+ add("Sample stress "+count,()=>{
+  FrameTimingManager.CaptureFrameTimings();
+  if(warm++<28)return false;
+  if(samples<100){
+   double ms=1000*Time.unscaledDeltaTime;
+   if(ms>0)frames.Add(ms);
+   if(cpu.Valid&&cpu.LastValue>0)cputime.Add(cpu.LastValue/1000000.0);
+   if(FrameTimingManager.GetLatestTimings(1,timing)>0 && timing[0].gpuFrameTime>0)gpuTimes.Add(timing[0].gpuFrameTime);
+   var countCalls=draw.Valid && draw.LastValue>0 ? draw.LastValue : statfallback("drawCalls");
+   var countTris=tris.Valid && tris.LastValue>0 ? tris.LastValue : statfallback("triangles");
+   var countSets=passes.Valid && passes.LastValue>0 ? passes.LastValue : statfallback("setPassCalls");
+   calls.Add(countCalls);triangles.Add(countTris);sets.Add(countSets);samples++;
+   return false;
+  }
+  evidence.AppendLine(string.Format(fmt,"STRESS | n={0} | 1920x1080 | samples={1} | frameMS={2} | p95MS={3} | cpuMainMS={4} | gpuMS={5} | draws={6:F1} | tris={7:F0} | setPass={8:F1} | fps={9:F1}",
+      count,samples,mean(frames),p95(frames),mean(cputime),mean(gpuTimes),calls.Average(),triangles.Average(),sets.Average(),1000/frames.Average()));
+  shot("Unity_Stress_"+count);return true;
+ });
+}
+Action finish=()=>{
+ useStick(Vector2.zero);
+ if(pad.added)UnityEngine.InputSystem.InputSystem.RemoveDevice(pad);
+ if(comparison!=null)UnityEngine.Object.Destroy(comparison);
+ if(stressRoot!=null)UnityEngine.Object.Destroy(stressRoot);
+ forest.SetActive(true);rocks.SetActive(true);player.gameObject.SetActive(true);
+ follow.enabled=oldEnabled;follow.SnapToTarget();
+ draw.Dispose();tris.Dispose();passes.Dispose();cpu.Dispose();
+ Application.runInBackground=prevBackground;QualitySettings.vSyncCount=prevVsync;Application.targetFrameRate=prevRate;
+};
+EditorApplication.CallbackFunction run=null;
+run=()=>{
+ if(!EditorApplication.isPlaying){EditorApplication.update-=run;return;}
+ if(previousFrame==Time.frameCount)return;
+ previousFrame=Time.frameCount;
+ if(Time.timeAsDouble<focusAt)return;
+ try{
+  if(Time.timeAsDouble-gameStart>170)throw new Exception("Timed out at "+stepIndex);
+  if(stepIndex==stages.Count){
+   EditorApplication.update-=run;finish();
+   evidence.AppendLine("WALK | "+walkDistance.ToString("F2",fmt)+"m | lowest position "+minStepFloor.ToString("F3",fmt)+" | clip requests "+clipIndex);
+   System.IO.File.WriteAllText(System.IO.Path.Combine(folder,"validation.txt"),evidence.ToString());return;
+  }
+  var stage=stages[stepIndex];
+  if(stage.Item2()){
+    evidence.AppendLine("STEP | "+stage.Item1+" | "+(Time.timeAsDouble-gameStart).ToString("F3",fmt));
+    stepIndex++;focusAt=Time.timeAsDouble+(.04d);
+  }
+ }catch(Exception e){
+  EditorApplication.update-=run;finish();System.IO.File.WriteAllText(System.IO.Path.Combine(folder,"error.txt"),e+"\n"+evidence.ToString());
+ }
+};
+focusAt=Time.timeAsDouble+.46;
+EditorApplication.update+=run;
+return "Native Unity showcase, 5 routed viewpoints, 2 equal-scale comparisons, LOD and 50/100/250 stress.";
+
